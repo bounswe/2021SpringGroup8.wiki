@@ -1,5 +1,3 @@
-# Communication Plan
-
 ## Weekly Meetings
 - Tuesday @ 8:00 pm
 - On Discord and Slack apps
