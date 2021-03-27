@@ -20,6 +20,10 @@ I am a computer engineer and have been improving myself in this area for almost 
 - Playing Piano
 - Table Tennis and basketball
 
+[Github](https://github.com/faruknane)
+
+[LinkedIn](https://www.linkedin.com/in/akif-faruk-n-22698386/)
+
 # Time Tracking
 ## Week 1
 - bla bla
