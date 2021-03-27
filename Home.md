@@ -10,7 +10,7 @@
 - Selahaddin Şentop
 - Buğra Elmas
 - Akif Faruk Nane
-- Muhammet Çavuş
+- [Muhammet Çavuş](https://github.com/bounswe/2021SpringGroup8/wiki/Muhammet-%C3%87avu%C5%9F)
 - Güney İzol
 - Gökhan Uysal
 - Mustafa Can Aydın
