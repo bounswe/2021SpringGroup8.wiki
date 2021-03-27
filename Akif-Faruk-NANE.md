@@ -1,0 +1,25 @@
+Hi, my name is Faruk. 
+
+I am a computer engineer and have been improving myself in this area for almost ten years. I have been developing in C# for ten years and also have experience in a few other languages as well. 
+
+## My interests
+- Library/Project designing
+- Gpgpu computing
+- Robotics (PID feedback systems and general)
+- Deep Learning
+
+## Projects
+- [DeepLearningFramework](https://github.com/faruknane/DeepLearningFramework) (not continuing) 
+- [PerformanceWork](https://github.com/faruknane/PerformanceWork) (not continuing) 
+- [DronePID](https://github.com/faruknane/DronePID)
+- [ILDynamics](https://github.com/faruknane/ILDynamics)
+- [ChineseDraughts](https://www.microsoft.com/tr-tr/p/chinese-draughts/9mwvjwn1mtpr)
+
+## Hobies
+- Singing (it's not good actually 😅)
+- Playing Piano
+- Table Tennis and basketball
+
+# Time Tracking
+## Week 1
+- bla bla
