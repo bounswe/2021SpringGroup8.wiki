@@ -13,14 +13,14 @@ I am a computer engineer and have been improving myself in this area for almost 
 - [PerformanceWork](https://github.com/faruknane/PerformanceWork) (not continuing) 
 - [DronePID](https://github.com/faruknane/DronePID)
 - [ILDynamics](https://github.com/faruknane/ILDynamics)
-- [ChineseDraughts](https://www.microsoft.com/tr-tr/p/chinese-draughts/9mwvjwn1mtpr)
+- [Chinese Draughts](https://www.microsoft.com/tr-tr/p/chinese-draughts/9mwvjwn1mtpr)
 
-## Hobies
+## Hobbies
 - Singing (it's not good actually 😅)
 - Playing Piano
 - Table Tennis and basketball
 
-[Github](https://github.com/faruknane)
+[GitHub](https://github.com/faruknane)
 
 [LinkedIn](https://www.linkedin.com/in/akif-faruk-n-22698386/)
 
