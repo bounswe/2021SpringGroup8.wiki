@@ -26,4 +26,5 @@ I am a computer engineer and have been improving myself in this area for almost 
 
 # Time Tracking
 ## Week 1
-- bla bla
+- Created my personal wiki page
+- Broadcasted in the first meeting
