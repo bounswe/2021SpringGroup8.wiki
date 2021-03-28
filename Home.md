@@ -8,7 +8,7 @@
 - [Güney İzol](https://github.com/bounswe/2021SpringGroup8/wiki/Güney-İzol)
 - [Gökhan Uysal](https://github.com/bounswe/2021SpringGroup8/wiki/G%C3%B6khan-UYSAL)
 - Mustafa Can Aydın
-- Ezgi Batı
+- [Ezgi Batı](https://github.com/bounswe/2021SpringGroup8/wiki/Ezgi-Bat%C4%B1)
 - Utku Alhan (not avaliable)
 
 ## 📢 Communication Plan 
