@@ -1,0 +1,10 @@
+My name is Mustafa.
+
+I am a computer engineer at Boğaziçi University. I have been studying in the areas of computers, AI, automation and networks since high school and very interested on them. I have been developing in C++, Java, and python. As hobbies I like to swim, paint, and read books. 
+
+### Time-tracking
+
+#### Week 1
+
+- Created my personal wiki page
+- Broadcasted in the first meeting
