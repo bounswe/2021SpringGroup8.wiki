@@ -37,7 +37,7 @@
 - At the end of the meeting, tasks in the list were distributed to team members.
 - The tasks of repository search and creation of personal pages were assigned to all members with a deadline before the next meeting. 
 ## Task List
-| Task | Details | Person | Due | 
+| Task | Details | Assignee(s) | Due | 
 |:----:|:-------:|:------:| :--:|
 | Slack Management| Create workspace and manage slack channels | Muhammet Çavuş | - |
 | Meeting Notes | Take meeting notes and summarize on a wiki page | Ezgi Batı| 30.03.2021 @20.00|
