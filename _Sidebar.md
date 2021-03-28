@@ -2,7 +2,7 @@
 
 ## 👪 Team Members
 * Selahaddin Şentop
-* Buğra Elmas
+* [İbrahim Buğra Elmas][Bugra]
 * [Akif Faruk Nane][Akif]
 * [Muhammet Çavuş][Muhammet]
 * [Güney İzol][Güney]
@@ -25,5 +25,6 @@
 [Muhammet]: https://github.com/bounswe/2021SpringGroup8/wiki/Muhammet-%C3%87avu%C5%9F
 [Gökhan]: https://github.com/bounswe/2021SpringGroup8/wiki/G%C3%B6khan-UYSAL
 [Güney]: https://github.com/bounswe/2021SpringGroup8/wiki/Güney-İzol
+[Bugra]:https://github.com/bounswe/2021SpringGroup8/wiki/%C4%B0brahim-Bu%C4%9Fra-Elmas
 [comPlan]: https://github.com/bounswe/2021SpringGroup8/wiki/Communication-Plan
 [repos]: https://github.com/bounswe/2021SpringGroup8/wiki/Github-Repositories
