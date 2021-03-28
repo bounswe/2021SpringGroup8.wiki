@@ -29,7 +29,7 @@ And this is personal wiki page for Cmpe 352 course. I will update this page as w
 
 > Type of work : Research 
 ***
-> Task : Participated in our first weekly meeting to discuss our road map
+> Task : Participated in our first weekly meeting - [Meeting #1](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231-(27.03.2021))- to discuss our road map
 
 > Duration : 2 hour
 
