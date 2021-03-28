@@ -1,2 +1,2 @@
-We explored Github to discover repositories about sowftware engineering. You can find some of these repositories here:
+We explored Github to discover repositories about software engineering. You can find some of these repositories here:
 
