@@ -19,7 +19,7 @@ And this is personal wiki page for Cmpe 352 course. I will update this page as w
 ***
 > Task : Created my personal wiki page
 
-> Duration : 2 hour
+> Duration : 1 hour
 
 > Type of work : Documentation
  ***
