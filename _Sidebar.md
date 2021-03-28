@@ -7,7 +7,7 @@
 * [Muhammet Çavuş][Muhammet]
 * [Güney İzol][Güney]
 * [Gökhan Uysal][Gökhan]
-* [Mustafa Can Aydın](https://github.com/bounswe/2021SpringGroup8/wiki/Mustafa-Can-AYDIN)
+* [Mustafa Can Aydın][Mustafa]
 * [Ezgi Batı][Ezgi]
 * Utku Alhan
 
@@ -26,8 +26,10 @@
 [Gökhan]: https://github.com/bounswe/2021SpringGroup8/wiki/G%C3%B6khan-UYSAL
 [Güney]: https://github.com/bounswe/2021SpringGroup8/wiki/Güney-İzol
 [Bugra]:https://github.com/bounswe/2021SpringGroup8/wiki/%C4%B0brahim-Bu%C4%9Fra-Elmas
+[Ezgi]: https://github.com/bounswe/2021SpringGroup8/wiki/Ezgi-Bat%C4%B1
+[Selahaddin]: https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-Selahaddin-Şentop
+[Mustafa]: https://github.com/bounswe/2021SpringGroup8/wiki/Mustafa-Can-AYDIN
+
 [comPlan]: https://github.com/bounswe/2021SpringGroup8/wiki/Communication-Plan
 [repos]: https://github.com/bounswe/2021SpringGroup8/wiki/Github-Repositories
-[Ezgi]: https://github.com/bounswe/2021SpringGroup8/wiki/Ezgi-Bat%C4%B1
 [meet1]: https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231-(27.03.2021)
-[Selahaddin]: https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-Selahaddin-Şentop
