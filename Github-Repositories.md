@@ -16,3 +16,5 @@ By [Akif Faruk](https://github.com/bounswe/2021SpringGroup8/wiki/Akif-Faruk-NANE
 * It's a compiler for the Shakespeare Programming Language Written in Python. Compiles from SPL to C.
 * SPL is a dramatic language with assembly-like elements.
 * “To be compiled, or not to be compiled: that is the question."
+
+By Bugra Elmas
