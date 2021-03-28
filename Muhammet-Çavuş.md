@@ -23,7 +23,7 @@ And this is personal wiki page for Cmpe 352 course. I will update this page as w
 
 > Type of work : Documentation
  ***
-> Task : Take a look at one of my favorite GitHub repo [Algorithms Implemented with Python](https://github.com/TheAlgorithms/Python)
+> Task : Revisited one of my favorite GitHub repo [Algorithms Implemented with Python](https://github.com/TheAlgorithms/Python)
 
 > Duration : 2 hour
 
