@@ -6,3 +6,6 @@ Hi, I'm Ezgi. I'm a junior Computer Engineering student at Bogazici University. 
 * Contact Me: ezgibati@gmail.com 
 # Time Tracking
 ## Week 1 
+* created personal wiki page
+* wrote the meeting notes page for meeting 1.
+* researched repositories, explained a good one with short notes on research page
