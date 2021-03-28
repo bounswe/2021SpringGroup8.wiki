@@ -28,3 +28,4 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 ## Week 1
 - Created my personal wiki page
 - Broadcasted in the first meeting
+- Researched about [ILGPU project](https://github.com/m4rs-mt/ILGPU)
