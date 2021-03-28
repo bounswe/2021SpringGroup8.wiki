@@ -2,6 +2,12 @@ We explored Github to discover repositories about software engineering. You can 
 
 # [Algorithms Implemented with Python](https://github.com/TheAlgorithms/Python)
 
+* This repo contains lots of algorithms and implementations of them using Python
+* It is a really good informative source for those who are new to Python and algorithms
+* Everyone can contribute to repo, which makes is that great in my opinion
+
+   By [Muhammet Çavuş](https://github.com/bounswe/2021SpringGroup8/wiki/Muhammet-%C3%87avu%C5%9F)
+
 # [A Sudoku Solver](https://github.com/remi2257/sudoku-solver)  
 * Detailed explanation about how it works and how it was implemented  
 * Visual explanation with lots of photos and gifs
