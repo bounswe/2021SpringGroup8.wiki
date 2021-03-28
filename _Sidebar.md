@@ -1,7 +1,7 @@
 # Group 8
 
 ## 👪 Team Members
-* Selahaddin Şentop
+* [Mehmet Selahaddin Şentop][Selahaddin]
 * [İbrahim Buğra Elmas][Bugra]
 * [Akif Faruk Nane][Akif]
 * [Muhammet Çavuş][Muhammet]
@@ -30,3 +30,4 @@
 [repos]: https://github.com/bounswe/2021SpringGroup8/wiki/Github-Repositories
 [Ezgi]: https://github.com/bounswe/2021SpringGroup8/wiki/Ezgi-Bat%C4%B1
 [meet1]: https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231-(27.03.2021)
+[Selahaddin]: https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-Selahaddin-Şentop
