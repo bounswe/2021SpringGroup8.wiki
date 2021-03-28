@@ -46,3 +46,11 @@ By [_Mustafa Can Aydin_](https://github.com/bounswe/2021SpringGroup8/wiki/Mustaf
 * Overall great example for CMPE352 project.
 
 By [_Gökhan Uysal_](https://github.com/bounswe/2021SpringGroup8/wiki/G%C3%B6khan-UYSAL)
+
+# [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
+[freeCodeCamp.org](https://www.freecodecamp.org) is a novice-friendly learning platform for various programming and data science topics.
+* It includes a variety of certifications and learning paths.
+* Their GitHub repository is very well-documented and contains useful information about the platform.
+* Contributing to this platform is possible.
+
+By [*Güney İzol*](https://github.com/bounswe/2021SpringGroup8/wiki/Güney-İzol)
