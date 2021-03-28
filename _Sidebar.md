@@ -18,10 +18,11 @@
 * 
 
 ## 🔍 Research
-* 
+* [Github repositories][repos]
 
 
 [Akif]: https://github.com/bounswe/2021SpringGroup8/wiki/Akif-Faruk-NANE
 [Muhammet]: https://github.com/bounswe/2021SpringGroup8/wiki/Muhammet-%C3%87avu%C5%9F
 [Gökhan]: https://github.com/bounswe/2021SpringGroup8/wiki/G%C3%B6khan-UYSAL
 [comPlan]: https://github.com/bounswe/2021SpringGroup8/wiki/Communication-Plan
+[repos]: https://github.com/bounswe/2021SpringGroup8/wiki/Github-Repositories
