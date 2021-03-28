@@ -7,7 +7,7 @@
 * [Muhammet Çavuş][Muhammet]
 * [Güney İzol][Güney]
 * [Gökhan Uysal][Gökhan]
-* Mustafa Can Aydın
+* [Mustafa Can Aydın](https://github.com/bounswe/2021SpringGroup8/wiki/Mustafa-Can-AYDIN)
 * [Ezgi Batı][Ezgi]
 * Utku Alhan
 
