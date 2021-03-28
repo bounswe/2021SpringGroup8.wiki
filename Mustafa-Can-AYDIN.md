@@ -7,4 +7,4 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 #### Week 1
 
 - Created my personal wiki page
-- Broadcasted in the first meeting
+- Researched [Nodejs](https://github.com/nodejs/node/)
