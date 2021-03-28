@@ -1,6 +1,6 @@
 # Group 8
 
-## 👪 Team Members
+## 👥 Team Members
 * [Mehmet Selahaddin Şentop][Selahaddin]
 * [İbrahim Buğra Elmas][Bugra]
 * [Akif Faruk Nane][Akif]
