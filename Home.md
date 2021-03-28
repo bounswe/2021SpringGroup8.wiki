@@ -12,7 +12,7 @@
 - [Akif Faruk Nane](https://github.com/bounswe/2021SpringGroup8/wiki/Akif-Faruk-NANE)
 - [Muhammet Çavuş](https://github.com/bounswe/2021SpringGroup8/wiki/Muhammet-%C3%87avu%C5%9F)
 - Güney İzol
-- Gökhan Uysal
+- [Gökhan Uysal](https://github.com/bounswe/2021SpringGroup8/wiki/G%C3%B6khan-UYSAL)
 - Mustafa Can Aydın
 - Ezgi Batı
 - Utku Alhan (not avaliable)
