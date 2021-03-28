@@ -1,34 +1,35 @@
 We explored Github to discover repositories about software engineering. You can find some of these repositories here:
 
 # [Algorithms Implemented with Python](https://github.com/TheAlgorithms/Python)
-
 * This repo contains lots of algorithms and implementations of them using Python
 * It is a really good informative source for those who are new to Python and algorithms
 * Everyone can contribute to repo, which makes is that great in my opinion
 
-   By [Muhammet Çavuş](https://github.com/bounswe/2021SpringGroup8/wiki/Muhammet-%C3%87avu%C5%9F)
+By [_Muhammet Çavuş_](https://github.com/bounswe/2021SpringGroup8/wiki/Muhammet-%C3%87avu%C5%9F)
 
 # [A Sudoku Solver](https://github.com/remi2257/sudoku-solver)  
 * Detailed explanation about how it works and how it was implemented  
 * Visual explanation with lots of photos and gifs
 * Version history 
 
-By [Ezgi Batı](https://github.com/bounswe/2021SpringGroup8/wiki/Ezgi-Bat%C4%B1)
+By [_Ezgi Batı_](https://github.com/bounswe/2021SpringGroup8/wiki/Ezgi-Bat%C4%B1)
 
 # [ILGPU](https://github.com/m4rs-mt/ILGPU)
 ILGPU is an open-source project which is currently available on GitHub written by [m4rs-mt](https://github.com/m4rs-mt). ILGPU is a JIT compiler for GPU computing and supports a variety of backends. The best feature of this library is that it can compile GPU kernels on-the-fly. Users can define their needs at runtime, generate kernels and compile them for which backend they want to. It doesn't support dynamic method generation. This, I believe prevents it from unleashing its real power. So, I have come up with the idea of building an [extension library](https://github.com/faruknane/ILDynamics) for this project. It enables users to create fully-dynamic and semi-dynamic methods. You can check [this issue](https://github.com/m4rs-mt/ILGPU/issues/415) to see what the semi-dynamic method is. A part of it is compiled at the runtime and the remaining is compiled at compile time. With this way, you can generate dynamic kernels and optimize the flow of your compute graph by merging many kernels into one. Optimizing compute graphs is my next goal in the way of building a computing library. 
 
-By [Akif Faruk](https://github.com/bounswe/2021SpringGroup8/wiki/Akif-Faruk-NANE)
+By [_Akif Faruk Nane_](https://github.com/bounswe/2021SpringGroup8/wiki/Akif-Faruk-NANE)
 
 # [Shakespeare Compiler](https://github.com/drsam94/Spl/)
 * It's a compiler for the Shakespeare Programming Language Written in Python. Compiles from SPL to C.
 * SPL is a dramatic language with assembly-like elements.
 * “To be compiled, or not to be compiled: that is the question."
 
-By Bugra Elmas
+By [_Buğra Elmas_](https://github.com/bounswe/2021SpringGroup8/wiki/İbrahim-Buğra-Elmas)
 
 # [System Design Primer](https://github.com/donnemartin/system-design-primer)
 System Design Primer is, as the name suggests, a resource and a guide for designing large-scale systems. Several useful features include:
 * Step-by-step and visual explanations of working principals of subtopics.
 * Large set of collections of available open source resources.
 * Exercises to test learning efficiency.
+
+By [_Mehmet Selahaddin Şentop_](https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-Selahaddin-Şentop)
