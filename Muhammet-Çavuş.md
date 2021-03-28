@@ -38,6 +38,6 @@ And this is personal wiki page for Cmpe 352 course. I will update this page as w
 > Duration : 2 hour
 
 > Type of work : Meeting 
-
+***
 
 
