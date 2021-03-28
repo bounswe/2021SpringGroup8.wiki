@@ -11,3 +11,6 @@ Here are some links to see some of my previous works and contact me:
 
 # Time Tracking
 ## Week 1
+* Attended the first team meeting. 
+* Created [this](https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-Selahaddin-Şentop) personal wiki page.
+* Edited some wiki pages.
