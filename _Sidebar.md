@@ -8,14 +8,14 @@
 * [Güney İzol][Güney]
 * [Gökhan Uysal][Gökhan]
 * Mustafa Can Aydın
-* Ezgi Batı
+* [Ezgi Batı][Ezgi]
 * Utku Alhan
 
 ## 📖 Project Plans
 * [Communication Plans][comPlan]
 
 ## 📝 352 Meeting Notes
-* 
+* [Meeting #1][meet1]
 
 ## 🔍 Research
 * [Github repositories][repos]
@@ -28,3 +28,5 @@
 [Bugra]:https://github.com/bounswe/2021SpringGroup8/wiki/%C4%B0brahim-Bu%C4%9Fra-Elmas
 [comPlan]: https://github.com/bounswe/2021SpringGroup8/wiki/Communication-Plan
 [repos]: https://github.com/bounswe/2021SpringGroup8/wiki/Github-Repositories
+[Ezgi]: https://github.com/bounswe/2021SpringGroup8/wiki/Ezgi-Bat%C4%B1
+[meet1]: https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231-(27.03.2021)
