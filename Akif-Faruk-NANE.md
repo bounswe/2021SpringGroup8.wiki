@@ -1,6 +1,6 @@
 Hi, my name is Faruk. 
 
-I am a computer engineer and have been improving myself in this area for almost ten years. I have been developing in C# for ten years and also have experience in a few other languages as well. 
+I am a computer engineer from CmpE 352.01 course. I have been improving myself in the engineering area for almost ten years. I have been developing in C# for ten years and also have experience in a few other languages as well. This page will undergo many changes during the course. You can find the time-tracking section below.
 
 ## My interests
 - Library/Project designing
