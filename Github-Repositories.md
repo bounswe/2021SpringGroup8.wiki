@@ -26,3 +26,9 @@ By [Akif Faruk](https://github.com/bounswe/2021SpringGroup8/wiki/Akif-Faruk-NANE
 * “To be compiled, or not to be compiled: that is the question."
 
 By Bugra Elmas
+
+# [System Design Primer](https://github.com/donnemartin/system-design-primer)
+System Design Primer is, as the name suggests, a resource and a guide for designing large-scale systems. Several useful features include:
+* Step-by-step and visual explanations of working principals of subtopics.
+* Large set of collections of available open source resources.
+* Exercises to test learning efficiency.
