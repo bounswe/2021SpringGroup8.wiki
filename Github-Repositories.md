@@ -1,13 +1,13 @@
 We explored Github to discover repositories about software engineering. You can find some of these repositories here:
 
-[Algorithms Implemented with Python](https://github.com/TheAlgorithms/Python)
+# [Algorithms Implemented with Python](https://github.com/TheAlgorithms/Python)
 
-[A Sudoku Solver](https://github.com/remi2257/sudoku-solver)  
+# [A Sudoku Solver](https://github.com/remi2257/sudoku-solver)  
 * Detailed explanation about how it works and how it was implemented  
 * Visual explanation with lots of photos and gifs
 * Version history 
 
-# ILGPU
-[ILGPU](https://github.com/m4rs-mt/ILGPU) is an open-source project which is currently available on GitHub written by [m4rs-mt](https://github.com/m4rs-mt). ILGPU is a JIT compiler for GPU computing and supports a variety of backends. The best feature of this library is that it can compile GPU kernels on-the-fly. Users can define their needs at runtime, generate kernels and compile them for which backend they want to. It doesn't support dynamic method generation. This, I believe prevents it from unleashing its real power. So, I have come up with the idea of building an [extension library](https://github.com/faruknane/ILDynamics) for this project. It enables users to create fully-dynamic and semi-dynamic methods. You can check [this issue](https://github.com/m4rs-mt/ILGPU/issues/415) to see what the semi-dynamic method is. A part of it is compiled at the runtime and the remaining is compiled at compile time. With this way, you can generate dynamic kernels and optimize the flow of your compute graph by merging many kernels into one. Optimizing compute graphs is my next goal in the way of building a computing library. 
+# [ILGPU](https://github.com/m4rs-mt/ILGPU)
+ILGPU is an open-source project which is currently available on GitHub written by [m4rs-mt](https://github.com/m4rs-mt). ILGPU is a JIT compiler for GPU computing and supports a variety of backends. The best feature of this library is that it can compile GPU kernels on-the-fly. Users can define their needs at runtime, generate kernels and compile them for which backend they want to. It doesn't support dynamic method generation. This, I believe prevents it from unleashing its real power. So, I have come up with the idea of building an [extension library](https://github.com/faruknane/ILDynamics) for this project. It enables users to create fully-dynamic and semi-dynamic methods. You can check [this issue](https://github.com/m4rs-mt/ILGPU/issues/415) to see what the semi-dynamic method is. A part of it is compiled at the runtime and the remaining is compiled at compile time. With this way, you can generate dynamic kernels and optimize the flow of your compute graph by merging many kernels into one. Optimizing compute graphs is my next goal in the way of building a computing library. 
 
 By [Akif Faruk](https://github.com/bounswe/2021SpringGroup8/wiki/Akif-Faruk-NANE)
