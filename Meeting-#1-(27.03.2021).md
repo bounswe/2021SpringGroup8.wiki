@@ -34,6 +34,12 @@
 - All members assigned to create individual wiki page and link it to Home page.
 - 
 ##Tasks
-|
-|
-|
+| Task | Details | Person | Due | Done|
+|:----:|:-------:|:------:| :--:|:---:|
+| Slack Management| Create workspace and manage slack channels | Muhammet Çavuş |
+| Meeting Notes | Take meeting notes and summarize on a wiki page | Ezgi Batı|
+| Issue Customization| Customize issues, decide on tags | Güney İzol, Mustafa Can Aydın|
+|Meeting Moderation| Moderate the meeting, ensure attendance and address the agenda | Selahaddin Şentop, Akif Faruk Nane|
+|Wiki Editing| Edit the wiki pages and readme document, create sidebar and research page |Selahaddin Şentop, Gökhan Uysal, Buğra Elmas|
+|Personal Wiki Page| Create a personal page on wiki including information about self and time tracking| Everyone|
+|Repository Research| Find good repository examples, document why they're good | Everyone | 28.03.2021 Sunday Night | 
