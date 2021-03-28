@@ -15,7 +15,7 @@
 - You can find it [here](https://github.com/bounswe/2021SpringGroup8/wiki/Communication-Plan).
 
 ## 📝 352 Meeting Notes
--
+- [Meeting #1 - 27.03.2021](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231-(27.03.2021))
 
 ## 🔍 Research
 - [Github repositories](https://github.com/bounswe/2021SpringGroup8/wiki/Github-Repositories)
