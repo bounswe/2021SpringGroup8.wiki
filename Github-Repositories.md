@@ -40,3 +40,9 @@ By [_Mehmet Selahaddin Şentop_](https://github.com/bounswe/2021SpringGroup8/wik
 * Repository is really helpful to look at when node.js is needed to be deployed into different VMs.
 
 By [_Mustafa Can Aydin_](https://github.com/bounswe/2021SpringGroup8/wiki/Mustafa-Can-AYDIN)
+
+# [bounswe2019group7](https://github.com/bounswe/bounswe2019group7)
+* Very nicely organized communication plan.
+* Overall great example for CMPE352 project.
+
+By [_Gökhan Uysal_](https://github.com/bounswe/2021SpringGroup8/wiki/G%C3%B6khan-UYSAL)
