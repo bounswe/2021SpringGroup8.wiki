@@ -10,10 +10,6 @@ And this is personal wiki page for Cmpe 352 course. I will update this page as w
 # TIME TRACKING
 ## Week 1
 
-- Take a look at one of my favorite GitHub repo [Algorithms Implemented with Python](https://github.com/TheAlgorithms/Python)  
-- Participated in our first weekly meeting to discuss our road map
-
-
 ***
 > Task : Created slack workspace and added necessary channels for communication
 
