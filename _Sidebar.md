@@ -19,6 +19,7 @@
 
 ## 🔍 Research
 * [Github repositories][repos]
+* [Git As a Version Management System][gitvms]
 
 
 [Akif]: https://github.com/bounswe/2021SpringGroup8/wiki/Akif-Faruk-NANE
@@ -33,3 +34,4 @@
 [comPlan]: https://github.com/bounswe/2021SpringGroup8/wiki/Communication-Plan
 [repos]: https://github.com/bounswe/2021SpringGroup8/wiki/Github-Repositories
 [meet1]: https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231-(27.03.2021)
+[gitvms]: https://github.com/bounswe/2021SpringGroup8/wiki/Git-As-a-Version-Management-System
