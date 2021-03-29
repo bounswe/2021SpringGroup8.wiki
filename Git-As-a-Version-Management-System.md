@@ -23,7 +23,7 @@ First, one must have a local and a remote repository.
 * **SHA** (Secure Hash Algorithm) : An ID specific to and unique for each commit.
 * **Branch**: When you take the file at a state and start to work on a copy of that state, such that the changes you make do not affect the state before branching, i.e. the main line.
 
-## Basic Git Commands<sup>[4]</sup>
+## Basic Git Commands<sup>[5]</sup>
 
 |Git task|Notes|Git commands|
 |:----:|:-------:|:------:|
