@@ -51,9 +51,9 @@ Let’s try to understand some key terminologies over here:
 
 1. Version Control System: Different versions of the codes are maintained in this tool. Also, called as source code manager.
 2. Commit: When you make your changes, the changes should be saved in the local repository before it is being sent to staging area/staging Index and later remote repository. This saves your code into Git. If you want to know more about commit, please check this link [git commit](https://git-scm.com/docs/git-commit).
-4. Checkout: When content in the repository has been copied to the working directory.
-5. SHA (Secure Hash Algorithm) : A unique ID given to each commit.
-Branch: When you diverge from the main line of development and continue to do work without messing with the main development line.
+3. Checkout: When content in the repository has been copied to the working directory.
+4. SHA (Secure Hash Algorithm) : A unique ID given to each commit.
+5. Branch: When you diverge from the main line of development and continue to do work without messing with the main development line.
 
 ## Basic Git Commands
 
