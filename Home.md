@@ -18,5 +18,6 @@
 - [Meeting #1 (27.03.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231-(27.03.2021))
 
 ## 🔍 Research
-- [Github repositories](https://github.com/bounswe/2021SpringGroup8/wiki/Github-Repositories)
+- [Github Repositories](https://github.com/bounswe/2021SpringGroup8/wiki/Github-Repositories)
+- [Git As a Version Management System](https://github.com/bounswe/2021SpringGroup8/wiki/Git-As-a-Version-Management-System)
 
