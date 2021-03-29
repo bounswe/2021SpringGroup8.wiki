@@ -16,6 +16,6 @@ Here are some links to see some of my previous works and contact me:
 * Checked for the layout of our teams' wiki pages and edited some of them.
 * Looked for and examined the repositories of previous years' teams.
 * Searched for a repository I like and explained it.
-* Searched and collected resources on git as a version management system.
+* Searched, collected and edited resources on git as a version management system.
 
 In total these efforts took ~5-6 hours of my time.
