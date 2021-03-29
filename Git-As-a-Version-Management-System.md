@@ -1,37 +1,29 @@
 # About Version Control<sup>[1]</sup>
-Version control is a system that records changes to a file or set of files over time so that you can recall specific versions later. It allows you to revert selected files back to a previous state, revert the entire project back to a previous state, compare changes over time, see who last modified something that might be causing a problem, who introduced an issue and when, and more. Using a VCS also generally means that if you screw things up or lose files, you can easily recover. In addition, you get all this for very little overhead.
+Version Control is a system in which the entire version history of the files are recorded. Therefore, one can revert the files to any previous version in case of a later noticed mistake or compare the changes on the file over time. These recordings are kept with the date and the modifier, so that it allows one to see who made things wrong and when. Hence when you use VCS, it provides that you do not lose your progress when a problem arises.
 
-## Distributed Version Control Systems
-In a DVCS (such as Git, Mercurial, Bazaar or Darcs), clients don’t just check out the latest snapshot of the files; rather, they fully mirror the repository, including its full history. Thus, if any server dies, and these systems were collaborating via that server, any of the client repositories can be copied back up to the server to restore it. Every clone is really a full backup of all the data.
+## Distributed Version Control Systems<sup>[2]</sup>
+In a Distributed Version Control System, the entire repository, along with its full history, is mirrored on every users' device. This is a strong security measure since if a server malfunctions or even dies, the repository might be lost on this server but it can be restored from a client that has mirrored it. This feature provides that the system does not depend on a single server for backups and improves the ability to work offline.
 
 ![](https://git-scm.com/book/en/v2/images/distributed.png)
 
 _Figure: Distributed version control_
 
-Furthermore, many of these systems deal pretty well with having several remote repositories they can work with, so you can collaborate with different groups of people in different ways simultaneously within the same project. This allows you to set up several types of workflows such as hierarchical models.
+# Git<sup>[3][4]</sup>
+Git is a Distributed Version Control System (DVCS). It was created by Linus Torvalds in 2005 for development of the Linux kernel. It aims to provide speed, data integrity and distributed development. It uses command line and as a DVCS, it gives the option of swiftly reverting to previous versions and comparing the changes. It also optionally holds explanations for the changes that are made along with records of all the files in the repository.
 
-# Git<sup>[2]</sup>
-Git is a distributed version control system where each user can make changes to an entire repository on their system. It uses command line and with git it’s easy to undo changes back and forth with a precise explanation of the changes that are made. It has the ability of:
-1. Keeping a track of the changes i.e. different versions of the same file.
-2. It also keeps a record of all the files present in a project.
-3. Comparing and analyzing different codes with a detailed explanation.
+## How To Use It?
 
-_Now you know why Git but how to use it?_
-
-The basic steps to start working in a Git environment is to have a local repository and a remote repository.
-**Local repository** : A local repository is a path or a directory created by you on a local computer that is working directory. You write your code in this repository which is private to you until you push it to the remote repository.
-**Remote repository**: Remote repository is a public directory or is a public platform to host your websites such as Github, Bitbucket. Using Git, one could easily push a piece of code or an entire project to a remote directory.
+First, one must have a local and a remote repository.
+**Local repository** : A local repository is a working directory on a local device. The content in this repository is also local and private to this device until pushed to the remote repository.
+**Remote repository**: Remote repository is a public directory that hosts websites, e.g., GitHub. A work in a local repository can be pushed to a remote directory using Git.
 
 ## Key Concepts
-Let’s try to understand some key terminologies over here:
+* **Commit**: When you make changes in your local repository and save them, new version is stored only in your local repository until it is sent to staging area and later to remote repository. This process is called commit. For more about commit, please check [this link](https://git-scm.com/docs/git-commit).
+* **Checkout**: When content in the repository has been copied to the working directory.
+* **SHA** (Secure Hash Algorithm) : An ID specific to and unique for each commit.
+* **Branch**: When you take the file at a state and start to work on a copy of that state, such that the changes you make do not affect the state before branching, i.e. the main line.
 
-1. **Version Control System**: Different versions of the codes are maintained in this tool. Also, called as source code manager.
-2. **Commit**: When you make your changes, the changes should be saved in the local repository before it is being sent to staging area/staging Index and later remote repository. This saves your code into Git. If you want to know more about commit, please check this link [git commit](https://git-scm.com/docs/git-commit).
-3. **Checkout**: When content in the repository has been copied to the working directory.
-4. **SHA** (Secure Hash Algorithm) : A unique ID given to each commit.
-5. **Branch**: When you diverge from the main line of development and continue to do work without messing with the main development line.
-
-## Basic Git Commands<sup>[3]</sup>
+## Basic Git Commands<sup>[4]</sup>
 
 |Git task|Notes|Git commands|
 |:----:|:-------:|:------:|
@@ -70,5 +62,7 @@ Let’s try to understand some key terminologies over here:
 
 References: 
 1. https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
-2. https://towardsdatascience.com/git-version-control-system-666a1ffd85d3
-3. https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html
+2. https://en.wikipedia.org/wiki/Distributed_version_control
+3. https://towardsdatascience.com/git-version-control-system-666a1ffd85d3
+4. https://en.wikipedia.org/wiki/Git
+5. https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html 
