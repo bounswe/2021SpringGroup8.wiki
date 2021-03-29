@@ -13,4 +13,8 @@ Here are some links to see some of my previous works and contact me:
 ## Week 1
 * Started and attended the first team meeting. 
 * Created [this](https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-Selahaddin-Şentop) personal wiki page.
-* Edited some wiki pages.
+* Checked for the layout of our teams' wiki pages and edited some of them.
+* Looked for and examined the repositories of previous years' teams.
+* Searched for a repository I like and explained it.
+
+In total these efforts took ~4-5 hours of my time.
