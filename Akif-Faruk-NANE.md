@@ -30,3 +30,4 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 - Broadcasted in the first meeting
 - Editing readme and wiki pages in general
 - Researched [ILGPU project](https://github.com/m4rs-mt/ILGPU)
+- A little study about git
