@@ -15,7 +15,7 @@
 * [Communication Plans][comPlan]
 
 ## 📝 352 Meeting Notes
-* [Meeting #1][meet1]
+* [Meeting #1 (27.03.2021)][meet1]
 
 ## 🔍 Research
 * [Github Repositories][repos]
