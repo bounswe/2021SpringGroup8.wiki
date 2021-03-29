@@ -26,8 +26,8 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 
 # Time Tracking
 ## Week 1
-- Created my personal wiki page
-- Broadcasted in the first meeting
-- Editing readme and wiki pages in general
-- Researched [ILGPU](https://github.com/m4rs-mt/ILGPU) project
+- Created my personal wiki page - 1 hour of total editing.
+- Broadcasted in the first meeting - at least 1 hour of broadcasting.
+- Editing readme and wiki pages in general - 30 minutes.
+- Researched [ILGPU](https://github.com/m4rs-mt/ILGPU) project - 30 minutes.
 - A little study about git
