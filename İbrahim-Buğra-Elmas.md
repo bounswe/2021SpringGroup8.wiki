@@ -8,4 +8,6 @@ I am a junior student from Boğaziçi University Computer Eng. This page include
 
 # Time Tracking
 ## Week 1
-- 
+- Attended first team meeting
+- Created personal wiki page
+- Edited team's wiki page
