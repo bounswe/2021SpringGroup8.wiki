@@ -14,8 +14,8 @@ Git is a Distributed Version Control System (DVCS). It was created by Linus Torv
 ## How To Use It?
 
 First, one must have a local and a remote repository.
-**Local repository** : A local repository is a working directory on a local device. The content in this repository is also local and private to this device until pushed to the remote repository.
-**Remote repository**: Remote repository is a public directory that hosts websites, e.g., GitHub. A work in a local repository can be pushed to a remote directory using Git.
+* **Local repository** : A local repository is a working directory on a local device. The content in this repository is also local and private to this device until pushed to the remote repository.
+* **Remote repository**: Remote repository is a public directory that hosts websites, e.g., GitHub. A work in a local repository can be pushed to a remote directory using Git.
 
 ## Key Concepts
 * **Commit**: When you make changes in your local repository and save them, new version is stored only in your local repository until it is sent to staging area and later to remote repository. This process is called commit. For more about commit, please check [this link](https://git-scm.com/docs/git-commit).
