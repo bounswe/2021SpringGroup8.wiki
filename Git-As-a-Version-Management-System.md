@@ -1,4 +1,4 @@
-# About Version Control
+# About Version Control<sup>[1]</sup>
 Version control is a system that records changes to a file or set of files over time so that you can recall specific versions later. If you are a graphic or web designer and want to keep every version of an image or layout (which you would most certainly want to), a Version Control System (VCS) is a very wise thing to use. It allows you to revert selected files back to a previous state, revert the entire project back to a previous state, compare changes over time, see who last modified something that might be causing a problem, who introduced an issue and when, and more. Using a VCS also generally means that if you screw things up or lose files, you can easily recover. In addition, you get all this for very little overhead.
 
 ## Distributed Version Control Systems
@@ -10,7 +10,7 @@ _Figure: Distributed version control_
 
 Furthermore, many of these systems deal pretty well with having several remote repositories they can work with, so you can collaborate with different groups of people in different ways simultaneously within the same project. This allows you to set up several types of workflows such as hierarchical models.
 
-# Git
+# Git<sup>[2]</sup>
 Git is a distributed version control system where each user can make changes to an entire repository on their system. It uses command line and with git it’s easy to undo changes back and forth with a precise explanation of the changes that are made. It has the ability of:
 1. Keeping a track of the changes i.e. different versions of the same file.
 2. It also keeps a record of all the files present in a project.
@@ -31,7 +31,7 @@ Let’s try to understand some key terminologies over here:
 4. **SHA** (Secure Hash Algorithm) : A unique ID given to each commit.
 5. **Branch**: When you diverge from the main line of development and continue to do work without messing with the main development line.
 
-## Basic Git Commands
+## Basic Git Commands<sup>[3]</sup>
 
 |Git task|Notes|Git commands|
 |:----:|:-------:|:------:|
@@ -69,7 +69,6 @@ Let’s try to understand some key terminologies over here:
 
 
 References: 
-
-* https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html 
-* https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control 
-* https://towardsdatascience.com/git-version-control-system-666a1ffd85d3 
+1. https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
+2. https://towardsdatascience.com/git-version-control-system-666a1ffd85d3
+3. https://confluence.atlassian.com/bitbucketserver/basic-git-commands-776639767.html
