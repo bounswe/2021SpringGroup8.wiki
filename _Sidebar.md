@@ -18,7 +18,7 @@
 * [Meeting #1][meet1]
 
 ## 🔍 Research
-* [Github repositories][repos]
+* [Github Repositories][repos]
 * [Git As a Version Management System][gitvms]
 
 
