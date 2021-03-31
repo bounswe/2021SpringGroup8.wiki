@@ -1,6 +1,6 @@
 ## Weekly Meetings
 - 📆 Tuesdays 🕗 pm
-- 💻 On Discord and/or Zoom
+- 💻 On Discord or Zoom
 
 ### Purpose
 - 🎯 Weekly review and planning future goals.
