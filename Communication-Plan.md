@@ -1,12 +1,12 @@
 ## Weekly Meetings
-- Tuesdays @ 8:00 pm
-- On Discord and/or Zoom.
+- 📆 Tuesdays 🕗 pm
+- 💻 On Discord and/or Zoom
 
 ### Purpose
-- Weekly review and planning future goals.
+- 🎯 Weekly review and planning future goals.
 
 ### Participants
-- All members
+- 👥 All members
 
 ## Other Communication Options
-- Communication through WhatsApp is available 7/24.  
+- ✉️ Communication through WhatsApp is available 7/24.  
