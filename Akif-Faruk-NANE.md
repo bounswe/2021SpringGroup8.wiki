@@ -31,3 +31,6 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 - Editing readme and wiki pages in general - 30 minutes.
 - Researched [ILGPU](https://github.com/m4rs-mt/ILGPU) project - 30 minutes.
 - A little study about git
+
+## Week 2
+- Held a poll for determining the project. Attended the poll.
