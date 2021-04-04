@@ -12,7 +12,7 @@
 * Utku Alhan
 
 ## 📖 Project Plans
-* [Communication Plans][comPlan]
+* [Communication Plan][comPlan]
 
 ## 📝 352 Meeting Notes
 * [Meeting #1 (27.03.2021)][meet1]
