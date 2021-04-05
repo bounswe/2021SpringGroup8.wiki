@@ -1,1 +1,2 @@
-- 
+- In order to use software, does a user have to be registered?
+- Should there be a limit of number of communities that a user can join? 
