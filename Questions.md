@@ -1,3 +1,4 @@
 - In order to use software, does a user have to be registered?
 - Should there be a limit of number of communities that a user can join?
 - Should there be a limit on the number of members a community can have?
+- Should acceptance to all the communities be open to all users or invitation-only (or some of them are open to all and some of them are invitation-only)?
