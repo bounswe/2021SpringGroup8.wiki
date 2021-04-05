@@ -13,5 +13,5 @@ And they will use these unique username and password to login system.
 
 ### 1.2 Functional System Requirements
 * System shall provide notifications for users.
-* System shall have searchbox for users to search communities or other users in order to interaction.
+* System shall have searchbox in order for users to search communities or other users for interaction.
 ## 2. Non-Functional Requirements
