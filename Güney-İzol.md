@@ -13,3 +13,4 @@ GitHub: [github.com/guneyizol](https://github.com/guneyizol)
 ## Week 2
 - I specified some functional user and system reqiurements for the project.
 - I found a similar community application named aSmallWorld which is basically a social networking platform for the jet set.
+- I tought of some questions to ask customers.
