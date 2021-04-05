@@ -2,6 +2,7 @@
 
 Hello, I am Güney. I am a junior student and taking Cmpe352 Fundamentals of Software Engineering course at Boğaziçi University. This is my personal page for the tasks and accomplishments I have completed during the course.
 
+Personal GitHub page: [github.com/guneyizol](https://github.com/guneyizol)
 # Time Tracking
 
 ##  Week 1
