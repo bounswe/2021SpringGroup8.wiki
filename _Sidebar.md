@@ -17,6 +17,9 @@
 ## 📝 352 Meeting Notes
 * [Meeting #1 (27.03.2021)][meet1]
 
+## 💼  Project
+* [Requirements](https://github.com/bounswe/2021SpringGroup8/wiki/Requirements)
+
 ## 🔍 Research
 * [Github Repositories][repos]
 * [Git As a Version Management System][gitvms]
