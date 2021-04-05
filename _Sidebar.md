@@ -19,6 +19,7 @@
 
 ## 💼  Project
 * [Requirements](https://github.com/bounswe/2021SpringGroup8/wiki/Requirements)
+* [Questions](https://github.com/bounswe/2021SpringGroup8/wiki/Questions)
 
 ## 🔍 Research
 * [Github Repositories][repos]
