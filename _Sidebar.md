@@ -19,7 +19,8 @@
 
 ## 💼  Project
 * [Requirements](https://github.com/bounswe/2021SpringGroup8/wiki/Requirements)
-* [Questions](https://github.com/bounswe/2021SpringGroup8/wiki/Questions)
+* [Questions](https://github.com/bounswe/2021SpringGroup8/wiki/Questions)  
+* [Similar Softwares](https://github.com/bounswe/2021SpringGroup8/wiki/Similar-Softwares)
 
 ## 🔍 Research
 * [Github Repositories][repos]
