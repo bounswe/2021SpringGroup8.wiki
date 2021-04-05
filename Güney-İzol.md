@@ -9,3 +9,7 @@ GitHub: [github.com/guneyizol](https://github.com/guneyizol)
 
 - This week I started learning about GitHub with the help of the interactive tutorials on [lab.github.com](https://lab.github.com).
 - I created several issues for the tasks that need to be completed for the first week of the course.
+
+## Week 2
+- I specified some functional user and system reqiurements for the project.
+- I found a similar community application named aSmallWorld which is basically a social networking platform for the jet set.
