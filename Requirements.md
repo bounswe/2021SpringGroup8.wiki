@@ -10,8 +10,11 @@ And they will use these unique username and password to login system.
 * Each user should create community ,join an existing community or exit a joined community as they want.
 * Each user shall decide if they want notifications or not.
 * Users need to be accepted to a community according to a community-defined acceptance policy. (A community might be open to all users or it can accept only the users that got invitation from a member of the community.)
+* Each community has one or more administrators.
+* If a user wishes to join an invitation-only community, its application must be approved by an administrator.
 
 ### 1.2 Functional System Requirements
 * System shall provide notifications for users.
 * System shall have searchbox in order for users to search communities or other users for interaction.
+* System shall prohibit users from joining an invitation-only community without an approval.
 ## 2. Non-Functional Requirements
