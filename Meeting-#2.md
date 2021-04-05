@@ -35,6 +35,6 @@
 | Task | Details | Assignee(s) | Due | 
 |:----:|:-------:|:------:| :--:|
 | Customer Questions| Determine what could be the customer questions about project | Everone| 08.04.2021 |
-| Ambiguity Check| Remove ambiguous questions and edit customer questions| Everone| 08.04.2021 |
+| Ambiguity Check| Remove ambiguous questions and edit customer questions| Faruk Nane, Buğra Elmas| 08.04.2021 |
 | Meeting Notes | Take meeting notes and summarize on a wiki page | Ezgi Batı | 06.04.2021|
 |Weekly effort tracking| Add your weekly efforts to your wiki pages | Everyone | - |
