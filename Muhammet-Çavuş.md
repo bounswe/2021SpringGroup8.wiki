@@ -40,4 +40,32 @@ And this is personal wiki page for Cmpe 352 course. I will update this page as w
 > Type of work : Meeting 
 ***
 
+## Week 2
+
+***
+> Task : Studied about Requirement Engineering
+
+> Duration : 1.5 hour
+
+> Type of work : Research
+***
+> Task : Thought about project specific functional requirement and add them to [Requirement Wiki Page](https://github.com/bounswe/2021SpringGroup8/wiki/Requirements)
+
+> Duration : 1 hour
+
+> Type of work : Documentation
+ ***
+> Task : Created some issues
+
+> Duration : 0.5 hour
+
+> Type of work : Documentation
+***
+> Task : Participated in our second weekly meeting - [Meeting #2](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%232)
+
+> Duration : 1.5 hour
+
+> Type of work : Meeting 
+***
+
 
