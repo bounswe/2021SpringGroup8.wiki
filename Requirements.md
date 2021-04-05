@@ -13,7 +13,7 @@ And they will use these unique username and password to login system.
 * Each community has one or more administrators.
 * If a user wishes to join an invitation-only community, its application must be approved by an administrator.
 * Admins of a community can decide on who are able to share contents in the community (every member or some selected members).
-* Admins of a community should be able to monitor the posts against unethical and/or illegal contents and take actions accordingly.
+* Admins of a community should be able to monitor the posts against unethical and/or illegal contents and take actions accordingly (e.g. banning the member from the community).
 ### 1.2 Functional System Requirements
 * System shall provide notifications for users.
 * System shall have searchbox in order for users to search communities or other users for interaction.
