@@ -4,7 +4,6 @@ According to [Wikipedia](https://en.wikipedia.org/wiki/ASmallWorld):
 
 > The platform has an invitation system; membership requires an invitation from an existing member or approval by a membership committee. The company provides access to over 1,000 events per year in 150 cities worldwide, including wine tastings, art gallery openings, and weekend trips.
 
-[ASmallWorld](https://en.wikipedia.org/wiki/ASmallWorld)
 
 ### common features:
 - It allows people to organize events, meetings etc.
