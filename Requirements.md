@@ -7,8 +7,8 @@ And they will use these unique username and password to login system.
 * Each user should choose types of events that she/he is interested in.  
 * Each user should create a profile about them, that contains information about them.
 * Each user should reveal as much informations about them as they want.  
-* Each user should create community ,join an existing community or exit a joined community as they want.
 * Each user shall decide if they want notifications or not.
+* Each user should create community, join an existing community or exit a joined community as they want.
 * Users need to be accepted to a community according to a community-defined acceptance policy. (A community might be open to all users or it can accept only the users that got invitation from a member of the community.)
 * Each community has one or more administrators.
 * If a user wishes to join an invitation-only community, its application must be approved by an administrator.
