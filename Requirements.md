@@ -13,7 +13,7 @@ And they will use these unique username and password to login system.
 * Each user should create community, join an existing community or exit a joined community as they want.
 * Users need to be accepted to a community according to a community-defined acceptance policy. (A community might be open to all users or it can accept only the users that got invitation from a member of the community.)
 * Each community has one or more administrators.
-* If a user wishes to join an invitation-only community, its application must be approved by an administrator.
+* If a user wishes to join an invitation-only community, their application must be approved by an administrator.
 * Admins of a community can decide on who are able to share contents in the community (every member or some selected members).
 * Admins of a community should be able to monitor the posts against unethical and/or illegal contents and take actions accordingly (e.g. banning the member responsible for the post from the community).
 ### 1.2 Functional System Requirements
