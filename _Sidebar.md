@@ -1,5 +1,6 @@
 # Group 8
 
+
 ## 👥 Team Members
 * [Mehmet Selahaddin Şentop][Selahaddin]
 * [İbrahim Buğra Elmas][Bugra]
@@ -15,8 +16,13 @@
 * [Communication Plan][comPlan]
 
 ## 📝 352 Meeting Notes
+<details>
+<summary> Meeting Notes List </summary>
+
 * [Meeting #1 (27.03.2021)][meet1]
 * [Meeting #2 (03.04.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%232)
+
+</details>
 
 ## 💼  Project
 * [Requirements](https://github.com/bounswe/2021SpringGroup8/wiki/Requirements)
