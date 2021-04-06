@@ -16,6 +16,7 @@
 * [Communication Plan][comPlan]
 
 ## 📝 352 Meeting Notes
+* [Template][Temp]
 <details>
 <summary> <b> Meeting Notes List </b> </summary>
 
@@ -47,3 +48,4 @@
 [repos]: https://github.com/bounswe/2021SpringGroup8/wiki/Github-Repositories
 [meet1]: https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231-(27.03.2021)
 [gitvms]: https://github.com/bounswe/2021SpringGroup8/wiki/Git-As-a-Version-Management-System
+[Temp]: https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-Notes-Template
