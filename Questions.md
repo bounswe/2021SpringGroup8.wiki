@@ -14,8 +14,6 @@
 
 8- Is there specific info that should be shown on the profile page of users other than classical info (age, name, description)? For example, the communities that he or she subscribed to.
 
-9- In order to use software, does a user have to be registered?
+9- Should there be a limit on the number of communities that a user can join?
 
-10- Should there be a limit on the number of communities that a user can join?
-
-11- Should there be a limit on the number of members a community can have?
+10- Should there be a limit on the number of members a community can have?
