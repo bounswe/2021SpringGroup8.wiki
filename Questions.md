@@ -27,3 +27,5 @@
 14- How are events different from posts? Are there additional options such as attend, invite etc for events? 
 
 15- Can a community define restrictions for joining, such as minimum age?
+
+16- Will users be able to send direct messages to other users? If yes, will it be limited to the users a user follows (and/or is followed by)?
