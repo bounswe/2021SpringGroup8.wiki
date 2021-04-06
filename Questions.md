@@ -18,4 +18,4 @@
 
 10- Should there be a limit on the number of members a community can have?
 
-11- In the project description, it says that members will be able to create profiles. Thus, there will be a registration system, is that correct? Also, to which part of the app, can unregistered people access? For example, do unregistered users have access to view public communities?
+11- To which part of the app, can unregistered people access? For example, do unregistered users have access to view public communities?
