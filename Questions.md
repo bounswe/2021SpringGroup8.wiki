@@ -8,7 +8,7 @@
 
 5- What happens if a user subscribes to a community? Does subscribing to a community directly define who have the right to post?
 
-6- What if a user opens many communities suddenly when the app first released and dominates a big part of the app? A user who created a community first owns the whole community management, settings?
+6- What if a user opens many communities suddenly when the app first released and dominates a big part of the app? A user who created a community first owns the whole community management, settings? Is it really fair to the other users?
 
 7- How is the searching mechanism? (using heuristic approaches? Only tags?) If not only tags, how are we going to make use of tags?
 
