@@ -7,6 +7,8 @@ And they will use these unique username and password to login system.
 * Each user should choose types of events that she/he is interested in.  
 * Each user should create a profile about them, that contains information about them.
 * Each user should reveal as much informations about them as they want.  
+* Each user should be able to follow other users.
+* A private user should be seen only by its followers.
 * Each user shall decide if they want notifications or not.
 * Each user should create community, join an existing community or exit a joined community as they want.
 * Users need to be accepted to a community according to a community-defined acceptance policy. (A community might be open to all users or it can accept only the users that got invitation from a member of the community.)
@@ -18,4 +20,5 @@ And they will use these unique username and password to login system.
 * System shall provide notifications for users.
 * System shall have searchbox in order for users to search communities or other users for interaction.
 * System shall prohibit users from joining an invitation-only community without an approval.
+* System shall be able to recommend communities and other users to follow.
 ## 2. Non-Functional Requirements
