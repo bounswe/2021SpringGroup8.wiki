@@ -2,7 +2,7 @@
 
 2- Could you elaborate types of posts? Would tagging be well enough for this purpose?
 
-3- Is there a main page for a user where posts from the communities that she or he is interested in flow?
+3- Is there a main page for a user where posts from the communities that she or he is subscribed to flow?
 
 4- Does each community have a unique page? Is it appropriate to have a page for each community where posts are posted? Also, can you describe a post? What is it, like a tweet where the replies are structured and shown below the posts? Or more like a forum post (with no structure of who replies to whom)?
 
