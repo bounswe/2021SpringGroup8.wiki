@@ -1,4 +1,4 @@
-1- Do the users who have access to read the posts in a community also have the right to post? How many and what kind of permission types are there? (read, write, delete posts, is moderator)
+1- Do the users who have access to read the posts in a community also have the right to post? How many and what kind of permission types are there for a user? (read, write, delete posts, is moderator)
 
 2- Could you elaborate types of posts? Would tagging be well enough for this purpose?
 
