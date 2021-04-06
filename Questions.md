@@ -31,3 +31,5 @@
 16- Will users be able to send direct messages to other users? If yes, will it be limited to the users a user follows (and/or is followed by)?
 
 17- Can a user directly block another user or does (s)he need to report explaining the reason and blocking takes place only after the report is reviewed?
+
+18- Will there be private and public accounts, where the activities of the users choosing private account can only be seen by their followers and of the ones choosing public account can be seen by anyone? If yes, is anyone limited to registered users or are guests included as well?
