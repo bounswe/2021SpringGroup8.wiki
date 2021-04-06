@@ -4,7 +4,7 @@
 
 3- Is there a main page for a user where posts from the communities that she or he is subscribed to flow?
 
-4- Does each community have a unique page? Is it appropriate to have a page for each community where posts are posted? Also, can you describe a post? What is it, like a tweet where the replies are structured and shown below the posts? Or more like a forum post (with no structure of who replies to whom)?
+4- Does each community have a unique page? Is it appropriate to have a page for each community where posts are posted? Also, can you describe a post? What is it, like a tweet where the replies are structured and shown below the posts? Or more like a forum post (with no structure of threads, who replies to whom)?
 
 5- What happens if a user subscribes to a community? Does subscribing to a community directly define who have the right to post?
 
