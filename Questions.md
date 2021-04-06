@@ -19,3 +19,11 @@
 10- Should there be a limit on the number of members a community can have?
 
 11- To which part of the app, can unregistered people access? For example, do unregistered users have access to view public communities?
+
+12- When a member follows another member, will they be able to see posts from communities they're not a part of? 
+
+13- Will the system recommend content only from subscribed communities or will it also recommend similar communities or users to follow with common interests?
+
+14- How are events different from posts? Are there additional options such as attend, invite etc for events? 
+
+15- Can a community define restrictions for joining, such as minimum age?
