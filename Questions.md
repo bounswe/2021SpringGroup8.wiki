@@ -35,3 +35,7 @@
 18- Will there be private and public accounts, where the activities of the users choosing private account can only be seen by their followers and of the ones choosing public account can be seen by anyone? If yes, is anyone limited to registered users or are guests included as well?
 
 19- Do we have a chance to update our functional and non-functional requirements during implementation?
+
+20- Will the users have the option to save some content for reading offline?
+
+21- Will the user creating a community have the option to delete it with everything it includes?
