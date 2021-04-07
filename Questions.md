@@ -39,3 +39,5 @@
 20- Will the users have the option to save some content for reading offline?
 
 21- Will the user creating a community have the option to delete it with everything it includes?
+
+22- How will unrelated posts in a community be treated? Will they be removed by a moderator?
