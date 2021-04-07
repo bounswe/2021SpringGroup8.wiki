@@ -13,3 +13,21 @@ According to [Wikipedia](https://en.wikipedia.org/wiki/ASmallWorld):
 ### Missing features:
 - It is not inclusive, it is based on an invitation system to accept new members, who are mostly rich people.
 - Opportunity of meeting new people is limited due to its exclusive nature.
+
+
+***
+
+
+## EVENTBRITE  
+According to the its [Wikipedia page](https://en.wikipedia.org/wiki/Eventbrite)  
+> Eventbrite is an American event management and ticketing website. The service allows users to browse, create, and promote local events. The service charges a fee to event organizers in exchange for online ticketing services, unless the event is free.  
+
+### Common Features:  
+- It allows people to create events, and allows users to browse and attend present events.
+- Creators of events can decide if the event is private or public.
+- The software is free to use unless the event has paid ticket system.
+
+### Missing Features:  
+- It does not have user-to-user interaction system.
+- Altough it is possible to create all sorts of evetns, Eventbrite is mostly used to create concerts or some other musical events.
+
