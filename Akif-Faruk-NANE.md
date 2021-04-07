@@ -34,3 +34,4 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 
 ## Week 2
 - Held a poll for determining the project. Attended the poll.
+- Prepared many questions where there is ambiguity about the project description.
