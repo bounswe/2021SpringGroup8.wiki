@@ -1,12 +1,14 @@
 ## Weekly Meetings
-- 📆 Tuesdays 🕗 pm
-- 💻 On Discord or Zoom
+- 📆 Tuesdays @ 🕗 pm (Subject to change depending on the intensity of weekly work).
+- 💻 Online on Discord or Zoom.
 
 ### Purpose
-- 🎯 Weekly review and planning future goals.
+- 🎯 Updates on incomplete works.
+- 🎯 Assignment of new tasks to group members.
+- 🎯 Reviewing current progress considering the schedule.
 
 ### Participants
-- 👥 All members
+- 👥 All members are expected to participate.
 
 ## Other Communication Options
-- ✉️ Communication through WhatsApp is available 7/24.  
+- ✉️ Chat groups on WhatsApp and Slack.
