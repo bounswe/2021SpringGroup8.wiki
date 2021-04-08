@@ -48,7 +48,8 @@ And they will use these unique username and password to login system.
 * Passwords should be encrypted with necessary hash-algorithms before being stored in database. 
 * Database should be secure in case of cyber attacks.
 * In order for account to be activated confirmation email must be responded by user. 
-* New logins from unrecognized devices should be sent to user's email account in order to ensure that user's account is not stolen and that login is done by the owner of the account. 
+* New logins from unrecognized devices should be sent to user's email account in order to ensure that user's account is not stolen and that login is done by the owner of the account.
+* In case of password change requests, the user should be informed about the request via given contact details and the change is allowed only after the user approves the request.
 
 ### 2.3 Performance
 
