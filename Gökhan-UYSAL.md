@@ -46,7 +46,7 @@
 
 > Duration : 1 hour
 
-> Issue: here.
+> Issue: [here](https://github.com/bounswe/2021SpringGroup8/wiki/Requirements).
 
 ***
 
