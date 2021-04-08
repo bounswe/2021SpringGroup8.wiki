@@ -26,7 +26,7 @@ And they will use these unique username and password to login system.
 
 ### 2.1 Standards
 
-* Implementation should obey the guidelines of [W3C Activity Stream Standart 2.0](https://www.w3.org/TR/activitystreams-core/)
+* Implementation of the system should be in line with guidelines of [W3C Activity Stream Standart 2.0](https://www.w3.org/TR/activitystreams-core/)
 * The semantic tagging should be supported with [wikidata.org](https://www.wikidata.org/wiki/Wikidata:Main_Page).
 
 ### 2.2 Security
