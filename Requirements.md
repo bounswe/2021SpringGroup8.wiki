@@ -1,15 +1,15 @@
 # Project Requirements
 
 ## Glossary
-* Admin: 
+* Admin of a community: A person Who controls the community.
 * Basic user: A person who is registered the system and able to use functionalities of system.
 * Community: 
 * Each users: It can be a basic user or private user.
 * Event: 
-* Notification:
-* Policy: 
+* Notification: A message that is automatically sent to users about events.
+* Policy: a set of ideas or a plan of what to do in particular situations that has been agreed to officially by community or project members.
 * Post: 
-* Private user: 
+* Private user: in addition to basic user private users' post can't seen by other users whic are not follower of this person.
 * Profile: A page contains user informations.
 
 ## 1. Functional Requirements
