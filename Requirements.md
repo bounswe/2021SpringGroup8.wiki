@@ -23,3 +23,46 @@ And they will use these unique username and password to login system.
 * System shall prohibit users from joining an invitation-only community without an approval.
 * System shall be able to recommend communities and other users to follow.
 ## 2. Non-Functional Requirements
+
+### 2.1 Standards
+
+* Implementation should obey the guidelines of [W3C Activity Stream Standart 2.0](https://www.w3.org/TR/activitystreams-core/)
+* The semantic tagging should be supported with Wikipedia.org.
+
+### 2.2 Security
+
+* Each user's username and password needs to be valid.
+* Password length need to be in predefined range and passwords must not contain non-ASCII characters. 
+* Passwords should be encrypted with necessary hash-algorithms before being stored in database. 
+* Database should be secure in case of cyber attacks.
+* In order for account to be activated confirmation email must be responded by user. 
+* New logins from unrecognized devices should be sent to user's email account in order to ensure that user's account is not stolen and that login is done by the owner of the account. 
+
+### 2.3 Performance
+
+* Ideally system should respond to the user within 1 second in order for user's flow of thought to stay uninterrupted. 
+* System should respond to the user in maximum of 10 seconds. For longer delays users may want to perform other tasks while waiting for the system to finish so system should give feedback to users indicating when the system expects it to be done.
+
+
+### 2.4 Reliability
+
+* Supported number of concurrent users should be scalable as the registered user numbers grow.
+* Crash reports should be sent in case of crash if the user had not opted out. 
+* Maintenance schedule indicating unavailability of the system should be announced earlier.
+* Maintenance time should not be longer than an hour.
+
+### 2.5 Privacy
+
+* System should obey the laws concerning data privacy of its users defined by governments.  
+* System should provide means for detection and report of copyrighted material.
+* In case of false copyright claims systems should provide mechanism for users to appeal.
+* Users should agree to User Terms & Policy Agreement
+* Users may agree on Telemetry and Data Collection Agreement. 
+
+### 2.6 Accessibility
+
+* System will be available to access from desktop or mobile devices. 
+* System should be accessible using modern browsers.
+* System will be responsive to aspect ratios of devices used to access the system. 
+* Platform should support ASCII and UNICODE characters. 
+
