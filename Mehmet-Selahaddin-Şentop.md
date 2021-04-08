@@ -19,3 +19,11 @@ Here are some links to see some of my previous works and contact me:
 * Searched, collected and edited resources on git as a version management system.
 
 In total these efforts took ~5-6 hours of my time.
+
+## Week 2
+* Read the descriptions of available projects for our team and prioritized my personal preferences. Then decided together with the team on a method to determine our preferences and informed the TA about our resulting list.
+* Edited [Communication Plan](https://github.com/bounswe/2021SpringGroup8/wiki/Communication-Plan) page with our updated decisions.
+* Searched for non-functional requirements of our project.
+* Thought of some questions that should be answered by the costumer of our project.
+
+In total these efforts took ~4 hours of my time.
