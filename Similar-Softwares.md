@@ -20,5 +20,5 @@ According to [Wikipedia](https://en.wikipedia.org/wiki/Eventbrite)
 ||It has platforms for finding and exchanging information related to travel, business, roommate search, networking and investment opportunities...||
 ||||
 || It allows people to create events, and allows users to browse and attend present events. | It does not have user-to-user interaction system. |
-|eventbrite | Creators of events can decide if the event is private or public. | Altough it is possible to create all sorts of evetns, Eventbrite is mostly used to create concerts or some other musical events. |
+|eventbrite | Creators of events can decide if the event is private or public. | Although it is possible to create all sorts of events, eventbrite is mostly used to create concerts or some other musical events. |
 || The software is free to use unless the event has paid-ticket system. ||
