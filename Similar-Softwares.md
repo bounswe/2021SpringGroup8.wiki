@@ -4,30 +4,21 @@ According to [Wikipedia](https://en.wikipedia.org/wiki/ASmallWorld):
 
 > The platform has an invitation system; membership requires an invitation from an existing member or approval by a membership committee. The company provides access to over 1,000 events per year in 150 cities worldwide, including wine tastings, art gallery openings, and weekend trips.
 
-
-### Common features:
-- It allows people to organize events, meetings etc.
-- It includes private messaging service for people to communicate with each other.
-- It has platforms for finding and exchanging information related to travel, business, roommate search, networking and investment opportunities...
-
-### Missing features:
-- It is not inclusive, it is based on an invitation system to accept new members, who are mostly rich people.
-- Opportunity of meeting new people is limited due to its exclusive nature.
-
-
 ***
 
 
-## EVENTBRITE  
-According to the its [Wikipedia page](https://en.wikipedia.org/wiki/Eventbrite)  
+## eventbrite  
+According to [Wikipedia](https://en.wikipedia.org/wiki/Eventbrite)  
 > Eventbrite is an American event management and ticketing website. The service allows users to browse, create, and promote local events. The service charges a fee to event organizers in exchange for online ticketing services, unless the event is free.  
 
-### Common Features:  
-- It allows people to create events, and allows users to browse and attend present events.
-- Creators of events can decide if the event is private or public.
-- The software is free to use unless the event has paid ticket system.
+***
 
-### Missing Features:  
-- It does not have user-to-user interaction system.
-- Altough it is possible to create all sorts of evetns, Eventbrite is mostly used to create concerts or some other musical events.
-
+| Software | Common Features | Missing Features |
+| --- | --- | --- |
+|| It allows people to organize events, meetings etc. | It is not inclusive, it is based on an invitation system to accept new members, who are mostly rich people. |
+| ASAMLLWORLD | It includes private messaging service for people to communicate with each other. | Opportunity of meeting new people is limited due to its exclusive nature. |
+||It has platforms for finding and exchanging information related to travel, business, roommate search, networking and investment opportunities...||
+||||
+|| It allows people to create events, and allows users to browse and attend present events. | It does not have user-to-user interaction system. |
+|eventbrite | Creators of events can decide if the event is private or public. | Altough it is possible to create all sorts of evetns, Eventbrite is mostly used to create concerts or some other musical events. |
+|| The software is free to use unless the event has paid ticket system. ||
