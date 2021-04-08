@@ -31,7 +31,7 @@ And they will use these unique username and password to login system.
 
 ### 2.2 Security
 
-* Each user's username and password needs to be valid.
+* Each user's username and password need to be valid.
 * Password length need to be in predefined range and passwords must not contain non-ASCII characters. 
 * Passwords should be encrypted with necessary hash-algorithms before being stored in database. 
 * Database should be secure in case of cyber attacks.
