@@ -1,5 +1,17 @@
 # Project Requirements
 
+## Glossary
+* Admin: 
+* Basic user: A person who is registered the system and able to use functionalities of system.
+* Community: 
+* Each users: It can be a basic user or private user.
+* Event: 
+* Notification:
+* Policy: 
+* Post: 
+* Private user: 
+* Profile: A page contains user informations.
+
 ## 1. Functional Requirements
 ### 1.1  Functional User Requirements  
 * Each user shall have a unique username and password- that contains letters, digits, underscore and symbols- when sign into the system.
