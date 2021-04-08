@@ -15,3 +15,15 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 
 - Created my personal wiki page
 - Researched [Nodejs](https://github.com/nodejs/node/)
+
+These efforts took ~3 hours of my time. 
+
+
+#### Week 2
+
+- Read the available project descriptions and contemplated about them.
+- After choosing the project that I believed is the most interesting, I discussed it with other team members and heard other project preferences. As the end final choice of group project is determined by voting. 
+- Searched for non-functional requirements of the project, did some research about it.
+- Contemplated some questions concerned customers of the project. 
+
+These efforts took ~4 hours of my time.
