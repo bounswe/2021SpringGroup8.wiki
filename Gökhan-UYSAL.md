@@ -9,6 +9,51 @@
 ## 📄 Effort Tracking
 
 ### Week1
-- Personal wiki page created.
-- Designed some part of wiki page(Side Bar, general design of wiki) of group.
-- Researched old groups repositories like [bounswe2019group7](https://github.com/bounswe/bounswe2019group7).
+
+***
+> Task : Personal wiki page created.
+
+> Duration : 30min - 1 hour
+
+> Issue : [here](https://github.com/bounswe/2021SpringGroup8/issues/3).
+
+***
+> Task : Designed some part of wiki page(Side Bar, general design of wiki) of group.
+
+> Duration : 1 hour
+
+> Issue: [here](https://github.com/bounswe/2021SpringGroup8/issues/4).
+
+***
+> Task : Researched old groups repositories like [bounswe2019group7](https://github.com/bounswe/bounswe2019group7).
+
+> Duration : 30min - 1 hour
+
+> Issue: [here](https://github.com/bounswe/2021SpringGroup8/issues/5).
+
+***
+### Week2
+
+***
+> Task : Prepearing project functional requirements.
+
+> Duration : 1 hour
+
+> Issue: [here](https://github.com/bounswe/2021SpringGroup8/issues/8).
+
+***
+> Task : Prepearing glossary for requirements.
+
+> Duration : 1 hour
+
+> Issue: here.
+
+***
+
+> Task : Prepearing weekly effort.
+
+> Duration : 30 mins
+
+> Issue: [here](https://github.com/bounswe/2021SpringGroup8/issues/16).
+
+***
