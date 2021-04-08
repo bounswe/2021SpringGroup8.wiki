@@ -16,7 +16,7 @@ According to [Wikipedia](https://en.wikipedia.org/wiki/Eventbrite)
 | Software | Common Features | Missing Features |
 | --- | --- | --- |
 || It allows people to organize events, meetings etc. | It is not inclusive, it is based on an invitation system to accept new members, who are mostly rich people. |
-| ASAMLLWORLD | It includes private messaging service for people to communicate with each other. | Opportunity of meeting new people is limited due to its exclusive nature. |
+| ASMALLWORLD | It includes private messaging service for people to communicate with each other. | Opportunity of meeting new people is limited due to its exclusive nature. |
 ||It has platforms for finding and exchanging information related to travel, business, roommate search, networking and investment opportunities...||
 ||||
 || It allows people to create events, and allows users to browse and attend present events. | It does not have user-to-user interaction system. |
