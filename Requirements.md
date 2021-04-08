@@ -55,6 +55,7 @@ And they will use these unique username and password to login system.
 
 * Ideally system should respond to the user within 1 second in order for user's flow of thought to stay uninterrupted. 
 * System should respond to the user in maximum of 10 seconds. For longer delays users may want to perform other tasks while waiting for the system to finish so system should give feedback to users indicating when the system expects it to be done.
+* If a delay in response occurs during an operation using of a third party application, then the user should be informed about that.
 
 
 ### 2.4 Reliability
