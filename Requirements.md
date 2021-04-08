@@ -3,12 +3,12 @@
 ## Glossary
 * Admin of a community: A person Who controls the community.
 * Basic user: A person who is registered the system and able to use functionalities of system.
-* Community: 
+* Community: Area that all users of community can share posts or see other users posts in the community.
 * Each users: It can be a basic user or private user.
-* Event: 
+* Event: An activity that is planned for a special purpose.
 * Notification: A message that is automatically sent to users about events.
 * Policy: a set of ideas or a plan of what to do in particular situations that has been agreed to officially by community or project members.
-* Post: 
+* Post: The shared thing that other people can see.
 * Private user: in addition to basic user private users' post can't seen by other users whic are not follower of this person.
 * Profile: A page contains user informations.
 
