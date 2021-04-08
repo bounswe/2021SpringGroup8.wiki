@@ -38,7 +38,7 @@ And they will use these unique username and password to login system.
 
 ### 2.1 Standards
 
-* Implementation of the system should be in line with guidelines of [W3C Activity Stream Standart 2.0](https://www.w3.org/TR/activitystreams-core/)
+* Implementation of the system should be in line with guidelines of [W3C Activity Stream Standart 2.0](https://www.w3.org/TR/activitystreams-core/).
 * The semantic tagging should be supported with [wikidata.org](https://www.wikidata.org/wiki/Wikidata:Main_Page).
 
 ### 2.2 Security
@@ -49,7 +49,7 @@ And they will use these unique username and password to login system.
 * Database should be secure in case of cyber attacks.
 * In order for account to be activated confirmation email must be responded by user. 
 * New logins from unrecognized devices should be sent to user's email account in order to ensure that user's account is not stolen and that login is done by the owner of the account.
-* In case of password change requests, the user should be informed about the request via given contact details and the change is allowed only after the user approves the request.
+* In case of a password change request, the user should be informed about the request via given contact details and the change is allowed only after the user approves the request.
 
 ### 2.3 Performance
 
@@ -70,7 +70,7 @@ And they will use these unique username and password to login system.
 * System should obey the laws concerning data privacy of its users defined by governments.  
 * System should provide means for detection and report of copyrighted material.
 * In case of false copyright claims systems should provide mechanism for users to appeal.
-* Users should agree to User Terms & Policy Agreement
+* Users should agree to User Terms & Policy Agreement.
 * Users may agree on Telemetry and Data Collection Agreement. 
 
 ### 2.6 Accessibility
