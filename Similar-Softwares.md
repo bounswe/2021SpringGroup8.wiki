@@ -4,7 +4,7 @@ ASMALLWORLD is a social networking platform specifically designed for jet set pr
 
 The service is based on an invitation system, a person who wants to be a member of the platform needs either an invitation from an existing member or an approval by a membership committee. It operates on a paid-subscription structure, with 4 different types of membership: €80/year, €390/lifetime, €5,200/year, and €21,950/year.
 
-There are several ways to communicate on the platform. There are forums for users to share their experience and informations related to various kinds of topics and events. They can also communicate privately.
+There are several ways to communicate on the platform. There are forums for users to share their experience and information related to various kinds of topics and events. They can also communicate privately.
 
 Source: [Wikipedia](https://en.wikipedia.org/wiki/ASmallWorld)
 ***
