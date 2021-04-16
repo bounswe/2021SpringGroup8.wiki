@@ -1,9 +1,10 @@
 ## ASMALLWORLD
-According to [Wikipedia](https://en.wikipedia.org/wiki/ASmallWorld):
-> ASMALLWORLD (ASW) is a social networking service targeting jet set North Americans and Europeans who want to meet other travelers. The company operates a paid-subscription model, with 4 tiers of membership: €80/year, €390/lifetime, €5,200/year, and €21,950/year. Membership at the higher tiers includes miles from the frequent-flyer program of Etihad Airways and elite status at hotels.
 
-> The platform has an invitation system; membership requires an invitation from an existing member or approval by a membership committee. The company provides access to over 1,000 events per year in 150 cities worldwide, including wine tastings, art gallery openings, and weekend trips.
+ASMALLWORLD is a social networking platform specifically designed for jet set primarily living in North America and Europe. The service provides access to a large number of events every year. The members of the platform can meet and contact others to organize various events such as trips, wine tastings, art gallery openings etc.
 
+The service is based on an invitation system, a person who wants to be a member of the platform needs either an invitation from an existing member or an approval by a membership committee. It operates on a paid-subscription structure, with 4 different types of membership: €80/year, €390/lifetime, €5,200/year, and €21,950/year.
+
+Source: [Wikipedia](https://en.wikipedia.org/wiki/ASmallWorld
 ***
 
 
