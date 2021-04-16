@@ -10,7 +10,6 @@
 * [Gökhan Uysal][Gökhan]
 * [Mustafa Can Aydın][Mustafa]
 * [Ezgi Batı][Ezgi]
-* Utku Alhan
 
 ## 📖 Project Plans
 * [Communication Plan][comPlan]
