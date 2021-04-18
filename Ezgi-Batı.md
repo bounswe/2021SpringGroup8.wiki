@@ -1,12 +1,15 @@
+<img src="https://media.giphy.com/media/YrZECW1GgBkqat6F0B/giphy.gif" width="250">   
 
 # About Me
-Hi, I'm Ezgi. I'm a junior Computer Engineering student at Bogazici University. I like to code in C++, Python or Java. I'm interested in Machine LEarning and Theoretical Computer Science. This is my personal page for CMPE 352 and CMPE 451 courses. Here I will document the work I've done each week.  
+Hi, I'm Ezgi. I'm a junior Computer Engineering student at Bogazici University. I like to code in C++, Python or Java. I'm interested in Machine Learning and Theoretical Computer Science. This is my personal page for CMPE 352 and CMPE 451 courses. Here I will document the work I've done each week.  
 
 # Contact
+If you have any questions or need help with something you can reach me:
 * [Linkedin](https://www.linkedin.com/in/ezgi-aysel-bati/)
 * [Github](https://github.com/ezgy)
 * Contact Me: ezgibati@gmail.com 
-<img src="https://media.giphy.com/media/YrZECW1GgBkqat6F0B/giphy.gif" width="250">   
+<img src="https://media.giphy.com/media/1r91ZHqz5CzeOcDk5C/giphy.gif" width="300">
+
 
 # Time Tracking
 ## Week 1 
@@ -27,4 +30,4 @@ Hi, I'm Ezgi. I'm a junior Computer Engineering student at Bogazici University. 
 * looked up tools for mockup visuals
 
 ## Week 4
-## Weel 5
+## Week 5
