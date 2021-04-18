@@ -5,15 +5,16 @@
 - 60 years old
 - Politician
 - Democrat
-- Plays basketball
+- Enjoys watching TV Shows
+- Huge fan of Breaking Bad and Walter White.
 
 ## Story  
-- Barrack Hussein Obama is a politican in United States.  
+- Barack Hussein Obama is a politican in United States.  
 - He participated in the election of 2009, to be president of United States.  
 - He won the election and became first and only African-American president in the history of U.S.A .  
 - He served his country for 8 years, then he retired.  
 - Now, he wants to live a quiet life, and spare time for his hobbies.  
-- He wants to use purposeful community software, play basketball with basketball lovers.
+- He wants to use purposeful community software, to share critics with other people about his favorite TV Shows.
 - He want to hide his personal information from other users, but his friends in the software.
 
 ## Precondition  
@@ -39,4 +40,4 @@ They will use this unique username and password combination to log in system.
 5. Since he is a famous person, he decides to make personal informations private to avoid too much interest from other users.
 6. After he enters valid entries, he will be directed to main page of the software.  
 7. Since he is a first-time user, he will be recommended for some communities to get start with the software. He will be able to join to one of these recommended communities, or he can search one specific community.  
-8. He decides to search a community related to basketball.
+8. He decides to search a community related to TV Shows.
