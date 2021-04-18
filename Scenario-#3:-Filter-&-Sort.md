@@ -3,7 +3,7 @@
 - Louise Anna Nielsen  
 - 16 years old
 - Student at Denmark high school
-- Voleyball player
+- Volleyball player
 
 ## Story
 - Anna is a 10th-grade student at high school.
@@ -21,7 +21,12 @@
 - Anna wants to attend a volleyball tournament at Jutland.
 - Anna wants to find an active tournament posted from DenmarkVolleyball community with Jutland location attribute.
 
-## Acceptance Criteria 
+## Acceptance Criteria
+- Members of a community can view all posts in the community.
+- Users can filter community pages to see only posts of a specific Data Type.
+- Users can filter posts they see based on their attributes.
+- Users can choose how a feed of posts is sorted.   
+
 ## Scenario & Mockup
 1. Anna opens the home page from the mobile application.
 2. Anna clicks followed communities button.
