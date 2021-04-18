@@ -1,1 +1,1 @@
-### [Scenario #1: Set Privacy](https://github.com/bounswe/2021SpringGroup8/wiki/Scenario-%231:-Set-Privacy)
+### [Scenario #4: Set Privacy](https://github.com/bounswe/2021SpringGroup8/wiki/Scenario-%231:-Set-Privacy)
