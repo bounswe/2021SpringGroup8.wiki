@@ -59,6 +59,7 @@ First, one must have a local and a remote repository.
 |Undo local changes|Instead, to drop all your local changes and commits, fetch the latest history from the server and point your local master branch at it, do this:|git reset --hard origin/master|
 |Search|Search the working directory for foo():|git grep "foo()"|
 
+PS: This table is taken from the link [5] below.
 
 References: 
 1. https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
