@@ -6,7 +6,7 @@
 - Politician
 - Democrat
 - Enjoys watching TV Shows
-- Huge fan of Breaking Bad and Walter White.
+- Huge fan of Breaking Bad and Walter White
 
 ## Story  
 - Barack Hussein Obama is a politican in United States.  
