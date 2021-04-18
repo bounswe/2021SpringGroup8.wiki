@@ -8,7 +8,7 @@
 - Plays basketball
 
 ## Story  
-- Barrack Obama is a politican in United States.  
+- Barrack Hussein Obama is a politican in United States.  
 - He participated in the election of 2009, to be president of United States.  
 - He won the election and became first and only African-American president in the history of U.S.A .  
 - He served his country for 8 years, then he retired.  
