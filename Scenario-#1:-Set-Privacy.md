@@ -35,7 +35,8 @@ They will use this unique username and password combination to log in system.
 1. Barrack opens software.  
 2. At the first page he faces, he taps Sign-Up button.
 3. Then he starts to enter his personal informations such as username, name-surname, age, gender, phone number, mail, password.
-4. In every boxes that he enters his informations, there is a mini-box next to it, where he can choose this information is public or private.
-5. After he enters valid entries, he will be directed to main page of the software.  
-6. Since he is a first-time user, he will be recommended for some communities to get start with the software. He will be able to join to one of these recommended communities, or he can search one specific community.  
-7. He decides to search a community related to basketball.
+4. In every boxes that he enters his informations, there is a mini-box next to it, where he can choose this information is public or private.  
+5. Since he is a famous person, he decides to make personal informations private to avoid too much interest from other users.
+6. After he enters valid entries, he will be directed to main page of the software.  
+7. Since he is a first-time user, he will be recommended for some communities to get start with the software. He will be able to join to one of these recommended communities, or he can search one specific community.  
+8. He decides to search a community related to basketball.
