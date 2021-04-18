@@ -19,15 +19,17 @@ If you have any questions or need help with something you can reach me:
 * researched repositories, explained a good one with short notes on the research page (30 minutes)
 
 ## Week 2
-* team meeting on discord ()
-* wrote the meeting notes page for meeting 2. ()
+* team meeting on discord (1.5 hours)
+* wrote the meeting notes page for meeting 2. (30 minutes)
 * created a template for meeting notes (20 minutes)
-* 
+* thought of and added some customer questions (20 minutes)
 ## Week 3
+* attended TA meeting on zoom 
 * attended team meeting on discord
 * researched mockups, though about possible scenarios.
-* worked on mockup scenario about search and filtering 
-* looked up tools for mockup visuals
+* worked on mockup scenario about search and filtering. 
+* looked up tools for mockup visuals.
+* edited requirements page according to TA meeting.
 
 ## Week 4
 ## Week 5
