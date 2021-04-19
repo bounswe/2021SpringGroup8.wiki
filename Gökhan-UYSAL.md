@@ -57,3 +57,25 @@
 > Issue: [here](https://github.com/bounswe/2021SpringGroup8/issues/16).
 
 ***
+
+### Week3
+
+***
+
+> Task : Meeting with Customer and ask questions about project.
+
+> Duration : 1.5 hours
+
+***
+
+### Week4
+
+***
+
+> Task : Creating Scenario and mockup for scenario 3
+
+> Duration : 2 hours.
+
+> Issue : [here](https://github.com/bounswe/2021SpringGroup8/issues/24).
+
+***
