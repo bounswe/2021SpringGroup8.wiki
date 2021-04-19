@@ -12,9 +12,9 @@ This is the second scenario of this project where the user wants to create a com
 - The user is already logged in
 
 ## Goals
-- The user finds that there is no community for musical instruments.
+- The user realizes that there is no community for musical instruments.
 - The user creates a new community for musical instruments.
-- The user wants to create a guideline for community
+- The user creates a guideline for community
 
 ## Acceptance Criteria
 - A new community related to musical instruments is created by the user. 
