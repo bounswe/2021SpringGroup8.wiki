@@ -36,3 +36,6 @@
 6. The community page now shows only tournament posts. She selects filter again and filters the Location attribute to "Jutland-Odense".
 7. Then she clicks "Sort By" and from the options selects "Most recent".
 8. She clicks on a tournament and sees its content and comments.
+
+![](https://i.pinimg.com/originals/9d/13/c3/9d13c3fab10e809705496904400cbd4e.png)
+![](https://i.pinimg.com/originals/79/5c/21/795c21bfbd573b79a5a73547ff2e9594.png)
