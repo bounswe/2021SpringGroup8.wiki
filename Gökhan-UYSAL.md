@@ -72,7 +72,7 @@
 
 ***
 
-> Task : Creating Scenario and mockup for scenario 3
+> Task : Creating Scenario and mockup for [scenario3](https://github.com/bounswe/2021SpringGroup8/wiki/Scenario-%233:-Filter-&-Sort).
 
 > Duration : 2 hours.
 
