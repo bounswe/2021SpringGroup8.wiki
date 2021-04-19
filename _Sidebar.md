@@ -15,7 +15,7 @@
 * [Communication Plan][comPlan]
 
 ## 📝 352 Meeting Notes
-[Template][Temp]
+- [Template][Temp]
 <details>
 <summary> <b> Meeting Notes List </b> </summary>
 
