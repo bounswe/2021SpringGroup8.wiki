@@ -42,4 +42,4 @@ They will use this unique username and password combination to log in system.
 7. Since he is a famous person, he decides to make personal informations private to avoid too much interest from other users.
 8. After he enters valid entries, he will be directed to main page of the software.  
 9. Since he is a first-time user, he will be recommended for some communities to get start with the software. He will be able to join to one of these recommended communities, or he can search one specific community.  
-10. He decides to search a community related to TV Shows.
+10. He decides to join a community related to TV Shows.
