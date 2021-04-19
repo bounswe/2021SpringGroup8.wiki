@@ -27,3 +27,13 @@ In total these efforts took ~5-6 hours of my time.
 * Thought of some questions that should be answered by the costumer of our project.
 
 In total these efforts took ~4 hours of my time.
+
+## Week 3
+* Scheduled and attended a meeting with the TA and our team.
+* Attended our weekly team meeting where we decided on tasks and distributed them.
+* Reviewed scenario and mockup examples from previous years.
+* Worked on [Scenario #1](https://github.com/bounswe/2021SpringGroup8/wiki/Scenario-%231:-Out-of-Context-Content).
+* Created a mockup for the scenario.
+* Edited some wiki pages based on our updated decisions.
+
+In total these efforts took ~5 hours of my time.
