@@ -1,4 +1,3 @@
-# Scenario #2
 This is the second scenario of this project where the user wants to create a community for her purpose.
 
 ## Persona
