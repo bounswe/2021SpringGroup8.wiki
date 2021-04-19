@@ -32,7 +32,7 @@ They will use this unique username and password combination to log in system.
 * Each user should create a profile about them, that contains information about them.
 * Each user should reveal as much information about them as they want.  
  
-## Scenario & Mockup  
+## Scenario 
 1. Barrack opens software.  
 2. At the first page he faces, he taps Sign-Up button.
 3. He enters mail and a password to sign-up.
@@ -42,4 +42,11 @@ They will use this unique username and password combination to log in system.
 7. Since he is a famous person, he decides to make personal informations private to avoid too much interest from other users.
 8. After he enters valid entries, he goes to communities page in software.  
 9. Since he is a first-time user, he will be recommended for some communities to get start with the software. He will be able to join to one of these recommended communities, or he can search one specific community.  
-10. He decides to join a community related to TV Shows.
+10. He decides to join a community related to TV Shows.  
+
+## Mockup
+
+![](https://user-images.githubusercontent.com/55928183/115238725-ae4c5780-a126-11eb-9c53-2305407db9c0.png)
+![](https://user-images.githubusercontent.com/55928183/115238853-d76ce800-a126-11eb-8e05-4e273638e1d8.png) 
+![mockup3](https://user-images.githubusercontent.com/55928183/115238864-d936ab80-a126-11eb-8092-0c17abe20665.png)
+ 
