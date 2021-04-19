@@ -9,16 +9,16 @@
 - Anna is a 10th-grade student at high school.
 - She is in the volleyball team of her school.
 - She loves playing volleyball and plays regularly to stay on the team.
-- She went on vacation to Jutland with her family.
+- She went on vacation to Jutland - Odense with her family.
 - She wants to play volleyball on vacation but she doesn't have any friends around.
-- She decides to find a tournament from our platform by looking up posts from DenmarkVolleyball community for Jutland location.
+- She decides to find a tournament from our platform by looking up posts from DenmarkVolleyball community for Jutland-Odense location.
 
 ## Preconditions
 - Anna is a registered user of our platform.
 - She is a member of the DenmarkVolleyball community.
 
 ## Goals
-- Anna wants to attend a volleyball tournament at Jutland.
+- Anna wants to attend a volleyball tournament at Jutland-Odense.
 - Anna wants to find an active tournament posted from DenmarkVolleyball community with Jutland location attribute.
 
 ## Acceptance Criteria
@@ -33,6 +33,6 @@
 3. She finds the DenmarkVolleyball community from her followed community list and clicks.
 4. DenmarkVolleyball community page has lots of different types of posts.
 5. She selects filter and chooses the option "tournament" to only see posts of tournament data type.
-6. The community page now shows only tournament posts. She selects filter again and filters the Location attribute to "Jutland".
+6. The community page now shows only tournament posts. She selects filter again and filters the Location attribute to "Jutland-Odense".
 7. Then she clicks "Sort By" and from the options selects "Most recent".
 8. She clicks on a tournament and sees its content and comments.
