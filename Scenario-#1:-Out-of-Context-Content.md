@@ -40,3 +40,5 @@
 9. In a couple of hours many people see the post and three of them tell her about places where she can find such works.
 10. She visits these places and finds an art work that she likes. 
 11. She then shares the photo of this sculpture and thanks for the comments.
+
+![](https://user-images.githubusercontent.com/56365256/115308207-0a3ccd80-a173-11eb-8b5f-1f893be08d83.png)
