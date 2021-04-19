@@ -26,10 +26,11 @@ If you have any questions or need help with something you can reach me:
 ## Week 3
 * attended TA meeting on zoom 
 * attended team meeting on discord
-* researched mockups, though about possible scenarios.
+* researched mockups, came up with possible scenarios.
 * worked on mockup scenario about search and filtering. 
 * looked up tools for mockup visuals.
-* edited requirements page according to TA meeting.
+* prepared some of the mockup screens for scenario 3
+* minor editing of requirements page according to TA meeting.
 
 ## Week 4
 ## Week 5
