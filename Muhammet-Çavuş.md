@@ -66,6 +66,43 @@ And this is personal wiki page for Cmpe 352 course. I will update this page as w
 > Duration : 1.5 hour
 
 > Type of work : Meeting 
+***  
+
+## Week 3&4
+
 ***
+> Task : Studied about Mockup Tools
+
+> Duration : 1 hour
+
+> Type of work : Research
+***
+
+> Task : Participated in our third meeting - [Meeting #3](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%233)
+
+> Duration : 1.5 hour
+
+> Type of work : Meeting 
+***
+> Task : Set a meeting wiht TA about questions for requirements
+
+> Duration : 1.5 hour
+
+> Type of work : Meeting 
+***
+
+> Task : Document third meeting into a wiki page
+
+> Duration : 0.5 hour
+
+> Type of work : Documentation
+***
+> Task : Preapare a scenario and corresponding mockup for software, [Scenario #4: Set Privacy](https://github.com/bounswe/2021SpringGroup8/wiki/Scenario-%234:-Set-Privacy)
+
+> Duration : 4 hour
+
+> Type of work : Documentation
+***
+
 
 
