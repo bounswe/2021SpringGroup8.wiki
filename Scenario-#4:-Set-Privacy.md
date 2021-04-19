@@ -46,7 +46,7 @@ They will use this unique username and password combination to log in system.
 
 ## Mockup
 
-![](https://user-images.githubusercontent.com/55928183/115241497-8f9b9000-a129-11eb-9c6c-21860a13593c.png)
-![](https://user-images.githubusercontent.com/55928183/115238853-d76ce800-a126-11eb-8e05-4e273638e1d8.png) 
+![](https://user-images.githubusercontent.com/55928183/115242563-ad1d2980-a12a-11eb-864d-8ba6a370ce7d.png)
+![](https://user-images.githubusercontent.com/55928183/115243006-1d2baf80-a12b-11eb-8293-d712acf19891.png)
 ![](https://user-images.githubusercontent.com/55928183/115238864-d936ab80-a126-11eb-8092-0c17abe20665.png)
  
