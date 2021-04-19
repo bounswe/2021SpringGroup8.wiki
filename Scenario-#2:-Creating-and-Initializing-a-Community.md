@@ -31,4 +31,4 @@ This is the second scenario of this project where the user wants to create a com
 - Creates a guideline (as a pinned post? or a page?)
 - Creates a moderator role and edits the permissions.
 - Creates some data types for this community. 
-- PianoInstrument Data Type, Number of keys, Sensitivity level on the keys, sound quality, pictures and price.
+- PianoInstrument Data Type, Number of keys, Sensitivity level on the keys, sound quality, weight, pictures and price.
