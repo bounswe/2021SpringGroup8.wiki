@@ -5,6 +5,7 @@ This is the second scenario of this project where the user wants to create a com
 - Alicia
 - Age: 23, Female
 - Job: Student
+- Interested in musical instruments and their specifications.
 - Registered user with default permissions who wants to enjoy the app.
 
 ## Preconditions
