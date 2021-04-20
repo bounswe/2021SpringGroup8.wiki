@@ -1,9 +1,9 @@
 This is the second scenario of this project where the user wants to create a community for her purpose.
 
 ## Persona
-- Name, Surname
-- Age
-- Job
+- Alicia
+- Age: 23, Female
+- Job: Student
 - Registered user with default permissions who wants to enjoy the app.
 
 ## Preconditions
