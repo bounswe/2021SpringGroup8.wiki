@@ -1,6 +1,7 @@
 This is the second scenario of this project where the user wants to create a community for her purpose.
 
 ## Persona
+![https://www.dizifilmoyuncusu.com/cast/alicia/117842](https://www.dizifilmoyuncusu.com/oyuncu/aday/2020/10/06/alicia-150056.jpg)
 - Alicia
 - Age: 23, Female
 - Job: Student
