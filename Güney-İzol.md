@@ -20,6 +20,7 @@ This week's workload took me about 2 hours to complete.
 This week's workload took me about 2-3 hours to complete.
 
 ## Week 3-4
+- I attended the meeting with our TA to finalize the requirements of our project.
 - I created an issue about a user scenario where a user shares a post in a wrong community, and came up with a specific scenario.
 - I provided several ideas for the final versions of our user scenarios in our team meeting.
 
