@@ -13,24 +13,28 @@ If you have any questions or need help with something you can reach me:
 
 # Time Tracking
 ## Week 1 
-* team meeting on zoom (2 hours)
-* created personal wiki page (20 minutes)
-* wrote the meeting notes page for meeting 1. (1.5 hours)
-* researched repositories, explained a good one with short notes on the research page (30 minutes)
+* team meeting on zoom (2 hours) type: communication
+* created personal wiki page (20 minutes) type: documentation
+* wrote the meeting notes page for meeting 1. (1.5 hours) type: documentation
+* researched repositories, explained a good one with short notes on the research page (30 minutes) type: research, documentation
 
 ## Week 2
-* team meeting on discord (1.5 hours)
-* wrote the meeting notes page for meeting 2. (30 minutes)
-* created a template for meeting notes (20 minutes)
-* thought of and added some customer questions (20 minutes)
+* team meeting on discord (1.5 hours) type: communication
+* wrote the meeting notes page for meeting 2. (30 minutes) type: documentation
+* created a template for meeting notes (20 minutes) type: documentation/enhancement
+* thought of and added some customer questions (20 minutes) type: enhancement, planning
+
 ## Week 3
-* attended TA meeting on zoom 
-* attended team meeting on discord
-* researched mockups, came up with possible scenarios.
-* worked on mockup scenario about search and filtering. 
-* looked up tools for mockup visuals.
-* prepared some of the mockup screens for scenario 3
-* minor editing of requirements page according to TA meeting.
+* attended TA meeting on zoom type: communication
+* attended team meeting on discord type: communication
+* researched mockups, came up with possible scenarios. type: research,planning
+* worked on mockup scenario about search and filtering.  type: planning
+* attended team meeting for reviewing the scenarios and giving/receiving feedback. type: communication
+* looked up tools for mockup visuals. type: planning
+* prepared some of the mockup screens for scenario 3 type: design, planning
+* minor editing of requirements page according to TA meeting. type: documentation, fix
 
 ## Week 4
+* attended team meeting on zoom type: communication
+* reviewed and learned about class diagrams from lecture slides and other sources
 ## Week 5
