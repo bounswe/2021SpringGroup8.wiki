@@ -1,7 +1,7 @@
 <img src="https://media.giphy.com/media/YrZECW1GgBkqat6F0B/giphy.gif" width="250">   
 
 # About Me
-Hi, I'm Ezgi. I'm a junior Computer Engineering student at Bogazici University. I like to code in C++, Python or Java. I'm interested in Machine Learning and Theoretical Computer Science. This is my personal page for CMPE 352 and CMPE 451 courses. Here I will document the work I've done each week.  
+Hi, I'm Ezgi. I'm a junior Computer Engineering student at Bogazici University. I like to code in C++, Python or Java. I'm interested in Data Science and Theoretical Computer Science. This is my personal page for CMPE 352 and CMPE 451 courses. Here I will document the work I've done each week.  
 
 # Contact
 If you have any questions or need help with something you can reach me:
@@ -27,7 +27,7 @@ If you have any questions or need help with something you can reach me:
 ## Week 3
 * attended TA meeting on zoom type: communication
 * attended team meeting on discord type: communication
-* researched mockups, came up with possible scenarios. type: research,planning
+* researched mockups, came up with possible scenarios. type: research, planning
 * worked on mockup scenario about search and filtering.  type: planning
 * attended team meeting for reviewing the scenarios and giving/receiving feedback. type: communication
 * looked up tools for mockup visuals. type: planning
@@ -37,4 +37,6 @@ If you have any questions or need help with something you can reach me:
 ## Week 4
 * attended team meeting on zoom type: communication
 * reviewed and learned about class diagrams from lecture slides and other sources
+* attended 3-people meeting to work on class diagram type: communication, planning
+
 ## Week 5
