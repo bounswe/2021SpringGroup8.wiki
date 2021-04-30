@@ -24,7 +24,7 @@ If you have any questions or need help with something you can reach me:
 * created a template for meeting notes (20 minutes) type: documentation/enhancement
 * thought of and added some customer questions (20 minutes) type: enhancement, planning
 
-## Week 3
+## Weeks 3 & 4
 * attended TA meeting on zoom type: communication
 * attended team meeting on discord type: communication
 * researched mockups, came up with possible scenarios. type: research, planning
@@ -34,9 +34,9 @@ If you have any questions or need help with something you can reach me:
 * prepared some of the mockup screens for scenario 3 type: design, planning
 * minor editing of requirements page according to TA meeting. type: documentation, fix
 
-## Week 4
+## Week 5
 * attended team meeting on zoom type: communication
 * reviewed and learned about class diagrams from lecture slides and other sources
 * attended 3-people meeting to work on class diagram type: communication, planning
 
-## Week 5
+## Week 6
