@@ -84,7 +84,7 @@
 
 ***
 
-> Task : Creating [sequence diagrams].(https://github.com/bounswe/2021SpringGroup8/wiki/Sequence-Diagrams).
+> Task : Creating [sequence diagrams](https://github.com/bounswe/2021SpringGroup8/wiki/Sequence-Diagrams).
 
 > Duration : 3 hours.
 
