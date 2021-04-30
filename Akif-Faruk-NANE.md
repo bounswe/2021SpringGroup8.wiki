@@ -40,3 +40,8 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 - Attended two meetings this week. There were three meetings one of which I couldn't attend due to the matlab quiz.
 - All together, we asked the questions about the project to the TA.
 - Created the [scenario #2](https://github.com/bounswe/2021SpringGroup8/wiki/Scenario-%232:-Creating-and-Initializing-a-Community).
+
+## Week 6
+- Attended a group meeting for the assignment.
+- Worked on Use Case scenario with two people including myself. 
+- Created a picture corresponding to use case diagram.
