@@ -43,6 +43,7 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 
 ## Week 6
 - Attended a group meeting for the assignment.
+- Created an [issue](https://github.com/bounswe/2021SpringGroup8/issues/28) for use case diagram.
 - Worked on Use Case scenario with two people including myself. 
 - Created a picture corresponding to the use case diagram.
-- Attend two meetings for designing [use-case diagram](https://github.com/bounswe/2021SpringGroup8/wiki/Use-Case-Diagram).
+- Attend two meetings for designing [use case diagram](https://github.com/bounswe/2021SpringGroup8/wiki/Use-Case-Diagram).
