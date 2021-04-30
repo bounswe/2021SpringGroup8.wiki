@@ -47,4 +47,4 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 - Reviewed a few examples of use case diagrams.
 - Worked on Use Case diagram with two people including myself. 
 - Created a picture corresponding to the use case diagram.
-- Attend two meetings for designing [use case diagram](https://github.com/bounswe/2021SpringGroup8/wiki/Use-Case-Diagram).
+- Attend two meetings for designing [use case diagram](https://github.com/bounswe/2021SpringGroup8/wiki/Use-Case-Diagram). (~5 hours)
