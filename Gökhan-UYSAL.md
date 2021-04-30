@@ -79,3 +79,15 @@
 > Issue : [here](https://github.com/bounswe/2021SpringGroup8/issues/24).
 
 ***
+
+### Week5
+
+***
+
+> Task : Creating [sequence diagrams].(https://github.com/bounswe/2021SpringGroup8/wiki/Sequence-Diagrams).
+
+> Duration : 3 hours.
+
+> Issue : [here](https://github.com/bounswe/2021SpringGroup8/issues/30).
+
+***
