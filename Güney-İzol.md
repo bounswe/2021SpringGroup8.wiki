@@ -36,3 +36,9 @@ This week's workload took me about 3 hours.
 - I reviewed several different UML designs in order to obtain a better understanding about the specifics of diagrams.
 
 This week's workload took me about 2 hours.
+
+## Week 6
+- I inspected our use case and sequence diagrams designed by our team members and created an initial draft of our class diagram.
+- I met with two teammates online who were responsible for designing the class diagram. We designed the class diagram together.
+
+This week's workload took me about 4 hours.
