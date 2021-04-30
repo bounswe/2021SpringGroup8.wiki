@@ -28,7 +28,7 @@ In total these efforts took ~5-6 hours of my time.
 
 In total these efforts took ~4 hours of my time.
 
-## Week 3
+## Week 3&4
 * Scheduled and attended a meeting with the TA and our team, in which we asked the questions we previously prepared to decide on project specifications.
 * Attended our weekly team meeting where we decided on tasks and distributed them.
 * Reviewed scenario and mockup examples from previous years.
@@ -37,3 +37,12 @@ In total these efforts took ~4 hours of my time.
 * Edited some wiki pages based on our updated decisions.
 
 In total these efforts took ~5 hours of my time.
+
+## Week 5&6
+* Attended our weekly team meeting.
+* In the meeting we examined many examples of design diagrams from previous years' groups. 
+* We randomly distributed the team members into 3 groups of use case, design and sequence diagrams.
+* I worked on use case diagram with [Faruk](https://github.com/bounswe/2021SpringGroup8/wiki/Akif-Faruk-NANE).
+* After many editing and several meetings we created [this](https://github.com/bounswe/2021SpringGroup8/wiki/Use-Case-Diagram) Use Case Diagram.
+
+In total these efforts took ~6 hours of my time.
