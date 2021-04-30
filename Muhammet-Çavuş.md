@@ -104,5 +104,35 @@ And this is personal wiki page for Cmpe 352 course. I will update this page as w
 > Type of work : Documentation
 ***
 
+## Week 5
+
+***
+> Task : Studied about System Modeling
+
+> Duration : 1 hour
+
+> Type of work : Research
+***
+
+> Task : Participated in our fourth meeting - [Meeting #4](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%234)
+
+> Duration : 1.5 hour
+
+> Type of work : Meeting 
+***
+
+> Task : Document fourth meeting into a wiki page
+
+> Duration : 0.5 hour
+
+> Type of work : Documentation
+***
+> Task : Preapare 3 sequence diagrams, [Create Community, Join Community, Update Community](https://github.com/bounswe/2021SpringGroup8/wiki/Sequence-Diagrams)
+
+> Duration : 2 hour
+
+> Type of work : Documentation
+***
+
 
 
