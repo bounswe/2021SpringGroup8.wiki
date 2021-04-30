@@ -32,6 +32,7 @@
 * [Similar Softwares](https://github.com/bounswe/2021SpringGroup8/wiki/Similar-Softwares)  
 * [Scenario & Mockups](https://github.com/bounswe/2021SpringGroup8/wiki/Scenarios-&-Mockups)  
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup8/wiki/Sequence-Diagrams)
+* [Class Diagram](https://github.com/bounswe/2021SpringGroup8/wiki/Class-Diagram)
 
 ## 🔍 Research
 * [Github Repositories][repos]
