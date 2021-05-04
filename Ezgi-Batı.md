@@ -13,7 +13,6 @@ If you have any questions or need help with something you can reach me:
 
 # Time Tracking
 ## Week 1 
-
 * team meeting on zoom (2 hours) **type**: communication
 * created personal wiki page (20 minutes) **type**: documentation
 * wrote the meeting notes page for meeting 1. (1.5 hours) **type**: documentation
@@ -35,9 +34,10 @@ If you have any questions or need help with something you can reach me:
 * prepared some of the mockup screens for scenario 3 **type**: design, planning
 * minor editing of requirements page according to TA meeting. **type**: documentation, fix
 
-## Week 5
+## Week 5 & 6
 * attended team meeting on zoom **type**: communication
 * reviewed and learned about class diagrams from lecture slides and other sources **type**: research
 * attended 3-people meeting to work on class diagram **type**: communication, planning
 
-## Week 6
+## Week 7
+* attended ps
