@@ -12,7 +12,6 @@
 - [x] Muhammet Çavuş
 - [x] Mustafa Can Aydın
 - [x] Selahaddin Şentop
-- [ ] Utku Alhan
 
 ## Agenda
 1. Revise last week's tasks and suggestions from the lecture.
