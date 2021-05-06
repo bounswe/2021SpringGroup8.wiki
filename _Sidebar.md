@@ -23,6 +23,7 @@
 * [Meeting #2 (03.04.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%232)  
 * [Meeting #3 (17.04.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%233)  
 * [Meeting #4 (24.04.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%234)
+* [Meeting #5 (06.05.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%235)
 
 </details>
 
