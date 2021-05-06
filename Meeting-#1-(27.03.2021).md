@@ -12,7 +12,6 @@
 - [x] Muhammet Çavuş
 - [x] Mustafa Can Aydın
 - [x] Selahaddin Şentop
-- [ ] Utku Alhan
 
 ## Agenda
 1. Create a communication plan 
