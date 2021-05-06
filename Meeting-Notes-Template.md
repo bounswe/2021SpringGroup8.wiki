@@ -12,7 +12,6 @@
 - [ ] Muhammet Çavuş
 - [ ] Mustafa Can Aydın
 - [ ] Selahaddin Şentop
-- [ ] Utku Alhan
 - [x] Attended
 
 ## Agenda
