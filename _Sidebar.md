@@ -14,7 +14,7 @@
 ## 📖 Project Plans
 * [Communication Plan][comPlan]
 * [Project Plan]
-* [RAM]
+* [RAM](https://github.com/bounswe/2021SpringGroup8/wiki/RAM)
 
 ## 📝 352 Meeting Notes
 - [Template][Temp]
