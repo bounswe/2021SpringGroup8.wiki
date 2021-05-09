@@ -13,6 +13,8 @@
 
 ## 📖 Project Plans
 * [Communication Plan][comPlan]
+* [Project Plan]
+* [RAM]
 
 ## 📝 352 Meeting Notes
 - [Template][Temp]
