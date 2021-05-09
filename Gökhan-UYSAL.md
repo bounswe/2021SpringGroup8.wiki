@@ -91,3 +91,15 @@
 > Issue : [here](https://github.com/bounswe/2021SpringGroup8/issues/30).
 
 ***
+
+### Week6
+
+***
+
+> Task : Documentation of deliverables part of Milestone report.
+
+> Duration : 5 hours.
+
+> Issue : [here](https://github.com/bounswe/2021SpringGroup8/issues/33).
+
+***
