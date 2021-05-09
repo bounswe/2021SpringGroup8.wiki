@@ -35,3 +35,4 @@
 |Remaining editing|Other parts of the assignment that are not covered above & Validating the format|Faruk Nane & Gökhan Uysal|09.05.2021  @20.00|
 |Project Planning & Responsibility Assignment Matrix|Creating Project Planning table and Responsibility Assignment Matrix (RAM)|not yet assigned|09.05.2021  @20.00|
 |Editing project requirements|Editing and completing the missing parts that are not covered in the project requirements|not yet assigned|09.05.2021  @20.00|
+|Meeting Notes|Taking meeting notes and summarizing in a wiki page|Selahaddin Şentop|09.05.2021  @20.00|
