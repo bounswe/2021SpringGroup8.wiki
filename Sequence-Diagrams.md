@@ -15,3 +15,6 @@
 ### 5. Update Community
 
 ![](https://github.com/bounswe/2021SpringGroup8/blob/master/Imgs/updateComm.png?raw=true)
+
+### 6. Search Post
+![]
