@@ -35,9 +35,12 @@ If you have any questions or need help with something you can reach me:
 * minor editing of requirements page according to TA meeting. **type**: documentation, fix
 
 ## Week 5 & 6
-* attended team meeting on zoom **type**: communication
+* attended team meeting on discord **type**: communication
 * reviewed and learned about class diagrams from lecture slides and other sources **type**: research
 * attended 3-people meeting to work on class diagram **type**: communication, planning
 
 ## Week 7
 * attended ps
+* attended team meeting
+* wrote Looking Ahead / Future Plans part of the Milestone report.
+* attended meeting to work on RAM for Milestone report.
