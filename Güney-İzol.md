@@ -42,3 +42,12 @@ This week's workload took me about 2 hours.
 - I met with two teammates online who were responsible for designing the class diagram. We designed the class diagram together.
 
 This week's workload took me about 4 hours.
+
+## Week 7
+- This week we prepared our milestone report.
+- I wrote the parts of our report where it is summerized what we have done so far and what tools and processes were utilized.
+
+This week's workload took me about 3 hours.
+
+## Week 8
+Spring Break
