@@ -33,7 +33,7 @@ These efforts took ~4 hours of my time.
 
 - Attended meeting with group on discord
 - Attended meeting with teaching assistant on zoom
-- As
+- Studied and researched mockups and mockup scenerios
 
 #### Week 5 & 6
 
@@ -41,6 +41,7 @@ These efforts took ~4 hours of my time.
 - Studied and learned about class diagrams 
 - Attended 3-people group meeting to construct class diagrams 
 
-#### Week 7
+#### Week 7 & 8
 
 - Attended meeting with group on discord
+- Attended meeting with TA
