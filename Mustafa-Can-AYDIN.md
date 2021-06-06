@@ -27,3 +27,20 @@ These efforts took ~3 hours of my time.
 - Contemplated some questions concerned customers of the project. 
 
 These efforts took ~4 hours of my time.
+
+
+#### Week 3 & 4
+
+- Attended meeting with group on discord
+- Attended meeting with teaching assistant on zoom
+- As
+
+#### Week 5 & 6
+
+- Attended meeting with group on discord
+- Studied and learned about class diagrams 
+- Attended 3-people group meeting to construct class diagrams 
+
+#### Week 7
+
+- Attended meeting with group on discord
