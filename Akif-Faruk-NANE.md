@@ -54,10 +54,12 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 - Had many meetings with my group all of which I attended to.
 - I created the base project of the application and pushed it to GitHub.
 - I dockerized the app and registered for the docker with the id of assignmentm2.
-- I created two apis, "flag" and "currency" APIs. 
+- I helped and guide many people in this process. Such as how to use django and how to create URLs etc. 
+- I created two apis, "flag" and "currency" APIs. I used API of "https://www.countryflags.io/" and "https://free.currconv.com/api/v7/convert".
 - We reviewed conflicts of many PRs and resolve them. 
 - It was a lot of work to do, this is the last day and we achieved both dockerizing and deploying the app today. 
 - Deployed 4 times fixed the bugs!
+- We prepared the deliverables report with Buğra and Mustafa.
 - Cheers!
 
 
