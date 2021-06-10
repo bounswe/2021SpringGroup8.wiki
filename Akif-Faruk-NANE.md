@@ -50,7 +50,7 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 - Attend two meetings for designing [use case diagram](https://github.com/bounswe/2021SpringGroup8/wiki/Use-Case-Diagram). (~5 hours)
 
 ## Week x
-- Had a meeting with TA two times. Attended both of them.
+- Had a meeting with TA two times. Attended both of them. We had a fun conversation.
 - Had many meetings with my group all of which I attended to.
 - I created the base project of the application and pushed it to GitHub.
 - I dockerized the app and registered for the docker with the id of assignmentm2.
