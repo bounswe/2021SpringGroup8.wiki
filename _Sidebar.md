@@ -37,6 +37,7 @@
 * [Sequence Diagrams](https://github.com/bounswe/2021SpringGroup8/wiki/Sequence-Diagrams)
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup8/wiki/Class-Diagram)
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup8/wiki/Use-Case-Diagram)
+* [Practice app Documentation](https://github.com/bounswe/2021SpringGroup8/wiki/Practice-App-Documentation)
 
 ## 🔍 Research
 * [Github Repositories][repos]
