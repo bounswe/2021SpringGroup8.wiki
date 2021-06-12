@@ -56,3 +56,33 @@ meal_area: British<br>
 meal_recipe: For the carrot cake, preheat the oven to 160C/325F/Gas 3. Grease and line a 26cm/10in springform cake tin. Mix all of the ingredients for the carrot cake, except the carrots and walnuts, together in a bowl until well combined. Stir in the carrots and walnuts. Spoon the mixture into the cake tin and bake for 1 hour 15 minutes, or until a skewer inserted into the middle comes out clean. Remove the cake from the oven and set aside to cool for 10 minutes, then carefully remove the cake from the tin and set aside to cool completely on a cooling rack. Meanwhile, for the icing, beat the cream cheese, caster sugar and butter together in a bowl until fluffy. Spread the icing over the top of the cake with a palette knife.<br><br>
 ...
 </details>
+
+# 3./registeruser/
+## Definition:
+* This API is responsible for saving required data fields of user to the database. User data that includes name, username, email, and password is saved into database after retrieved by http POST/GET request which is done with the help of the user interface.  
+ 
+## Parameters:
+### name : Name of the user
+### username : username chosen by the user
+### email : email of the user
+### password : password of the user
+## Api URI:
+* http://52.15.179.49:8000/apis/registeruser
+
+## Example Return:
+* User registered
+
+# 4./searchuser/
+## Definition:
+* This API is responsible for searching for the user with the specified username and if any match found it will return all the available information about this user except password from the database. If there is no matching for specified username it will return a message indicating there is no matching.  
+
+## Parameters:
+### user_name : username chosen by the user
+## Example Usage:
+* http://52.15.179.49:8000/apis/searchuser?user_name=Mustafa
+* http://52.15.179.49:8000/apis/searchuser?user_name=a
+
+## Example Return:
+* [{"Name": "mustafa", "Username": "Mustafa", "Active User": true, "Email": "mustafa@mail.com"}]
+* User matching query does not exist.
+
