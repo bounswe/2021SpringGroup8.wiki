@@ -41,7 +41,21 @@ These efforts took ~4 hours of my time.
 - Studied and learned about class diagrams 
 - Attended 3-people group meeting to construct class diagrams 
 
-#### Week 7 & 8
+#### Week 7 
 
 - Attended meeting with group on discord
 - Attended meeting with TA
+
+#### Week 
+- I created register user and search user api. 
+- Contributed to enhancement of UI of the application by adding user register html files.
+- I created AWS EC2 instance and took part in deployment of the docker image to the server.
+- I helped Bugra and Faruk creating docker image.
+- Attended  meetings with TA.
+- Attended  meetings with group members.
+- Reviewed other group members’ api codes and make sure they are working and accepted some of pull requests.
+- Configured django and AWS firewall rules.
+* Offered apis:
+  * http://52.15.179.49:8000/apis/registeruser
+  * http://52.15.179.49:8000/apis/searchuser?user_name=demo 
+- Worked on writing of deliverables report and documentation with Bugra and Faruk
