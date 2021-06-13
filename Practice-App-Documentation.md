@@ -91,6 +91,8 @@ meal_recipe: For the carrot cake, preheat the oven to 160C/325F/Gas 3. Grease an
 * http://52.15.179.49:8000/apis/searchuser?user_name=Mustafa
 * http://52.15.179.49:8000/apis/searchuser?user_name=a
 
+<img width="260" alt="Screen Shot 2021-06-10 at 20 27 08" src="https://user-images.githubusercontent.com/47556889/121811089-e2964d00-cc6b-11eb-9717-b2f876bca0cd.png">
+
 ## Example Return:
 * [{"Name": "mustafa", "Username": "Mustafa", "Active User": true, "Email": "mustafa@mail.com"}]
 * User matching query does not exist.
