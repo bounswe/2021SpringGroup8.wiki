@@ -87,3 +87,22 @@ meal_recipe: For the carrot cake, preheat the oven to 160C/325F/Gas 3. Grease an
 * [{"Name": "mustafa", "Username": "Mustafa", "Active User": true, "Email": "mustafa@mail.com"}]
 * User matching query does not exist.
 
+# 5./create-event/
+## Definition: 
+* This API is responsible for saving details of created events in the database. Since this project is not final version of the app, I kept the event attributes simple. In order to create event, event title, event description and city that event is going to take place. After someone enters that fields, with POST request, the event is saved into database.  
+## Parameters:
+### Title : Title of the event
+### Description : Description of the event
+### City name : Name of the city that event is going to take place
+## Api URI:
+* http://52.15.179.49:8000/apis/create-event
+## Example Usage:
+* Users should fill the form in [Create Event Page](http://52.15.179.49:8000/apis/create-event) and click Save which will make a post request to the api in order to save the data filled in the form into database.
+## Example Return:
+* Your last event created successfully with given parameters displayed on the same page.
+## Weather Forecast API
+* When form in the [Create Event Page](http://52.15.179.49:8000/apis/create-event) is filled, the event city field is used to provide a weather forecast to user. I implemented this to inform user about what kind of a weather he/she should expect in his/her city.
+* I used [OpenWeather API](https://openweathermap.org/api) to get weather forecast for the city which is given in the [Create Event Page](http://52.15.179.49:8000/apis/create-event). After the event fields are filled and clicked on the Save button,in the back-end, I use that city to use it with GET request to get a dictionary with 'json' format in the python and extract the necessary weather forecast. And after that, along with the 'Your last event created successfully' response, weather forecast is returned in bottom most part of the same page.
+
+
+
