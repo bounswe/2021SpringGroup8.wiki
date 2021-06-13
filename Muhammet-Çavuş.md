@@ -133,6 +133,81 @@ And this is personal wiki page for Cmpe 352 course. I will update this page as w
 
 > Type of work : Documentation
 ***
+## Week 6 & 7
+***
+> Task : Re-Designed Sequence diagrams after discussed with my team-mates
+
+> Duration : 1 hour
+
+> Type of work : Research
+***
+
+> Task : Participated in our fifth meeting - [Meeting #5](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%235)
+
+> Duration : 1.5 hour
+
+> Type of work : Meeting 
+***
+
+> Task : Reviewed our deliverables for Milestone-1 and tried to update them
+
+> Duration : 1.5 hour
+
+> Type of work : Documentation
+***
+
+> Task : I helped to create Project Planning table and Responsibility Assignment Matrix (RAM) for Milestone-1
+
+> Duration : 1.5 hour
+
+> Type of work : Documentation
+***
+
+## Week 8 & 9
+***
+> Task : We discussed about which framework to use for our practice-app project and we decided to use Django
+
+> Duration : 1 hour
+
+> Type of work : Discussion
+***
+
+> Task : Studied to learn how to use Django and to learn its basics
+
+> Duration : 4 hour
+
+> Type of work : Research 
+***
+
+> Task : I searched for an external API to use in the project and with the help of [Faruk](https://github.com/bounswe/2021SpringGroup8/wiki/Akif-Faruk-NANE) I decided to use [OpenWeather API](https://openweathermap.org/api)
+
+> Duration : 1 hour
+
+> Type of work : Research
+***
+
+> Task : Implemented Weather Forecast API and Event-Create functionality to create event provide a weather forecast 
+
+> Duration : 2 hour
+
+> Type of work : Back-End Coding
+***
+
+> Task : Created front-end page for my API and get the fields that filled in the html page to the back-end and created a response html page
+and then pushed the code to git-hub in my branch
+
+> Duration : 2 hour
+
+> Type of work : Design
+***
+> Task : Created a pull request for to merge my branch with main and after everybody send their pull request, we reviewed all pull-requests resolved conflicts with 
+[Faruk](https://github.com/bounswe/2021SpringGroup8/wiki/Akif-Faruk-NANE), [Buğra](https://github.com/bounswe/2021SpringGroup8/wiki/%C4%B0brahim-Bu%C4%9Fra-Elmas) and [Gökhan](https://github.com/bounswe/2021SpringGroup8/wiki/G%C3%B6khan-UYSAL)
+
+> Duration : 2 hour
+
+> Type of work : Review
+***
+
 
 
 
