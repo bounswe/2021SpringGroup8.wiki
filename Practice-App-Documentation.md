@@ -191,12 +191,12 @@ Json object that contains the number of quotes for this person per page and in t
 * This is API finds the distance between two given addresses. 
  
 ## Parameters:
-### country_from : country of the user 
-### city_from : city of the user
-### county_from : county of the user
-### country_to : country of the event took place
-### city_to : city of the event
-### county_to : county of the event
+* country_from : country of the user 
+* city_from : city of the user
+* county_from : county of the user
+* country_to : country of the event took place
+* city_to : city of the event
+* county_to : county of the event
 
 ## Api URI:
 * http://52.15.179.49:8000/apis/finddistance 
