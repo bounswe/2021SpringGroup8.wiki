@@ -49,18 +49,18 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 - Created a picture corresponding to the use case diagram.
 - Attend two meetings for designing [use case diagram](https://github.com/bounswe/2021SpringGroup8/wiki/Use-Case-Diagram). (~5 hours)
 
-## Week x
+## Week 9
 - Had a meeting with TA two times. Attended both of them. We had a fun conversation.
-- Had many meetings with my group all of which I attended to. To determine which framework we are going to use, to dockerize the app etc.
+- Had many meetings with my group, all of which I attended. To determine which framework we are going to use, to dockerize the app etc.
 - I created the base project of the application with Django, created two apps, apis and ui. Then, I pushed it to GitHub.
 - I dockerized the app and registered for the docker with the id of assignmentm2.
 - I helped and guide many people in this process. Such as how to use django and how to create URLs etc. 
 - I created two apis, "flag" and "currency" APIs. I used API of "https://www.countryflags.io/" and "https://free.currconv.com/api/v7/convert".
 - We reviewed conflicts of many PRs and resolve them. 
-- It was a lot of work to do, this is the last day and we achieved both dockerizing and deploying the app today. 
 - Deployed 4 times the Docker image and fixed the bugs!
 - We prepared the deliverables report with Buğra and Mustafa.
 - I did 3 code reviews [1](https://github.com/bounswe/2021SpringGroup8/pull/48), [2](https://github.com/bounswe/2021SpringGroup8/pull/47), [3](https://github.com/bounswe/2021SpringGroup8/pull/46).
+- I contributed to the tools & processes part of the group report M2.
 - Cheers!
 
 
