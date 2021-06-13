@@ -104,5 +104,49 @@ meal_recipe: For the carrot cake, preheat the oven to 160C/325F/Gas 3. Grease an
 * When form in the [Create Event Page](http://52.15.179.49:8000/apis/create-event) is filled, the event city field is used to provide a weather forecast to user. I implemented this to inform user about what kind of a weather he/she should expect in his/her city.
 * I used [OpenWeather API](https://openweathermap.org/api) to get weather forecast for the city which is given in the [Create Event Page](http://52.15.179.49:8000/apis/create-event). After the event fields are filled and clicked on the Save button,in the back-end, I use that city to use it with GET request to get a dictionary with 'json' format in the python and extract the necessary weather forecast. And after that, along with the 'Your last event created successfully' response, weather forecast is returned in bottom most part of the same page.
 
+# 6./getflag/
 
+## Definition
+This is a web API that returns the flag of a country given as an image (64x64).
 
+## Parameters
+* country: corresponds to a country code which is tr for Turkey, us for United States.
+
+## API Url
+* http://52.15.179.49:8000/apis/getflag?country=tr
+* http://52.15.179.49:8000/apis/getflag?country=us
+
+## Example Usage
+You should fill the text area at the most bottom of the page http://52.15.179.49:8000/ which in the select your country section. Then please click submit button next to it. Here is the result!
+
+![image](https://user-images.githubusercontent.com/37745467/121800196-11470000-cc39-11eb-998c-ad5355b70a7c.png)
+
+![image](https://user-images.githubusercontent.com/37745467/121800216-33d91900-cc39-11eb-85d4-61ae7bec4364.png)
+
+## Return Object
+* Returns an image of a flag as in base64 HTML image form. 
+
+# 7./getcurrencies/
+
+## Definition
+This API helps to convert currency units from one to another. It's very simple to use. Just go to the API URL and get the result in json format.
+
+## Parameters
+* from: from which currency you want to convert. (Example: TRY EUR USD)
+* to: to which currency you want to convert.
+
+## API Url
+http://52.15.179.49:8000/apis/getcurrencies?from=TRY&to=EUR
+
+## Example Usage
+You should go to the Economy community. There will be a form which is for exchanging currencies. You can fill the text areas as specified in the Parameters section. Then click submit button. Here is the result!
+
+![image](https://user-images.githubusercontent.com/37745467/121800394-27a18b80-cc3a-11eb-93b4-922c798518bf.png)
+
+![image](https://user-images.githubusercontent.com/37745467/121800400-31c38a00-cc3a-11eb-80c2-87d6d805d35d.png)
+
+## Return Object
+Json object which contains one attribute.
+#### Example Returns
+* {"TRY_USD":0.119235}
+* {"TRY_EUR":0.098468}
