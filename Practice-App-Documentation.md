@@ -69,7 +69,10 @@ meal_recipe: For the carrot cake, preheat the oven to 160C/325F/Gas 3. Grease an
 ## Api URI:
 * http://52.15.179.49:8000/apis/registeruser
 ## Example Usage:
-* Users should fill the form in http://52.15.179.49:8000/registeruser and click submit which will make a http post request to the api in order to save the data filled in the form into database.
+* Users should fill the form in http://52.15.179.49:8000/registeruser and click to register user button which will make a http post request to the api in order to save the data filled in the form into database.
+
+<img width="401" alt="Screen Shot 2021-06-10 at 20 26 57" src="https://user-images.githubusercontent.com/47556889/121801189-bd3f1a00-cc3e-11eb-8f54-539a253f3e07.png">
+
 ## Example Return:
 * User registered
 
