@@ -208,7 +208,7 @@ and then pushed the code to git-hub in my branch
 > Type of work : Review
 ***
 
-## Week 8 & 9
+## Week 10
 ***
 > Task : Documenting Milestone Individual and Group Reports
 
