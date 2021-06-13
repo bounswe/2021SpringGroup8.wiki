@@ -51,15 +51,16 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 
 ## Week x
 - Had a meeting with TA two times. Attended both of them. We had a fun conversation.
-- Had many meetings with my group all of which I attended to.
-- I created the base project of the application and pushed it to GitHub.
+- Had many meetings with my group all of which I attended to. To determine which framework we are going to use, to dockerize the app etc.
+- I created the base project of the application with Django, created two apps, apis and ui. Then, I pushed it to GitHub.
 - I dockerized the app and registered for the docker with the id of assignmentm2.
 - I helped and guide many people in this process. Such as how to use django and how to create URLs etc. 
 - I created two apis, "flag" and "currency" APIs. I used API of "https://www.countryflags.io/" and "https://free.currconv.com/api/v7/convert".
 - We reviewed conflicts of many PRs and resolve them. 
 - It was a lot of work to do, this is the last day and we achieved both dockerizing and deploying the app today. 
-- Deployed 4 times fixed the bugs!
+- Deployed 4 times the Docker image and fixed the bugs!
 - We prepared the deliverables report with Buğra and Mustafa.
+- I did 3 code reviews [1](https://github.com/bounswe/2021SpringGroup8/pull/48), [2](https://github.com/bounswe/2021SpringGroup8/pull/47), [3](https://github.com/bounswe/2021SpringGroup8/pull/46).
 - Cheers!
 
 
