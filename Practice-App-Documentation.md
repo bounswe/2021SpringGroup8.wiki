@@ -71,7 +71,12 @@ meal_recipe: For the carrot cake, preheat the oven to 160C/325F/Gas 3. Grease an
 ## Example Usage:
 * Users should fill the form in http://52.15.179.49:8000/registeruser and click to register user button which will make a http post request to the api in order to save the data filled in the form into database.
 
-<img width="401" alt="Screen Shot 2021-06-10 at 20 26 57" src="https://user-images.githubusercontent.com/47556889/121801189-bd3f1a00-cc3e-11eb-8f54-539a253f3e07.png">
+ <img width="401" alt="Screen Shot 2021-06-10 at 20 26 57" src="https://user-images.githubusercontent.com/47556889/121801189-bd3f1a00-cc3e-11eb-8f54-539a253f3e07.png">
+
+
+
+
+ <img width="117" alt="Screen Shot 2021-06-13 at 12 03 05" src="https://user-images.githubusercontent.com/47556889/121801313-6c7bf100-cc3f-11eb-986d-cd15dc46a4d2.png">
 
 ## Example Return:
 * User registered
