@@ -203,5 +203,6 @@ Json object that contains the number of quotes for this person per page and in t
 
 ## Example Usage:
 * Users can be fill the form in http://52.15.179.49:8000/distance and submit to use API or they can use it directly from API URI with parameters.
-
+![input](https://github.com/bounswe/2021SpringGroup8/blob/master/Imgs/distance.png?raw=true)
 #### Example Returns
+331.2783855346241
