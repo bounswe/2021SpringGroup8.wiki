@@ -80,7 +80,7 @@
 
 ***
 
-### Week5
+### Week6
 
 ***
 
@@ -92,7 +92,7 @@
 
 ***
 
-### Week6
+### Week7
 
 ***
 
@@ -101,5 +101,82 @@
 > Duration : 5 hours.
 
 > Issue : [here](https://github.com/bounswe/2021SpringGroup8/issues/33).
+
+***
+
+### Week9
+
+***
+> Task : Attending a meeting with group we decide what to research for project.
+
+> Duration : 1.5 hours.
+
+***
+
+> Task : I researched about Django, Django.test, Django.models, Django.Forms and Unittest. I learned most of the necessary things.
+
+> Duration : 1 hour per day about 6 days.
+
+***
+
+### Week10
+
+***
+
+> Task : Attending a meeting with group we decided to research about apis which we are found during previous week.
+
+> Duration : 1.5 hours.
+
+***
+
+> Task : I researched [TheMealDB](https://www.themealdb.com/api.php) and learned how to use it.
+
+> Duration : 1 hour.
+
+***
+
+> Task : Attending another meeting with group and we decide how to implement the project. Akif Faruk nane opened a base project in github.
+
+> Duration : 2 hours.
+
+*** 
+
+### Week11
+
+***
+
+> Task : I implemented getmealrecipebyname() and getrandommealrecipe() functions in my branch and created issues for these functions.
+
+> Duration : 5 hours.
+
+> Pull Request : [here](https://github.com/bounswe/2021SpringGroup8/pull/46)
+
+*** 
+
+> Task : AFter my code was reviewed I implemented a model in models.py with Meal name and made necessary changes in my code to add data to database.
+
+> Duration : 1 hour.
+
+> Pull request : [here](https://github.com/bounswe/2021SpringGroup8/pull/55).
+
+***
+
+> Task : Attending a group meeting. We met in discord and I sstarted a share screen to fix bugs in code and merging the branches. After we finished I made a pull request for final version of our group project.
+
+> Duration : 3 hours.
+
+> Pull request: [here](https://github.com/bounswe/2021SpringGroup8/pull/67).
+
+***
+
+> Task : I made my individual report about project.
+
+> Duration : 5 hours.
+
+***
+
+> Task : Attending a group meeting for prepearing Milestone 2 report. I fill my own individual part in milestone report and I write some parts of summary.
+
+> Duration : 4 hours.
 
 ***
