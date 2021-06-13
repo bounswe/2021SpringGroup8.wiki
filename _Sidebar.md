@@ -38,6 +38,7 @@
 * [Class Diagram](https://github.com/bounswe/2021SpringGroup8/wiki/Class-Diagram)
 * [Use Case Diagram](https://github.com/bounswe/2021SpringGroup8/wiki/Use-Case-Diagram)
 * [Practice app Documentation](https://github.com/bounswe/2021SpringGroup8/wiki/Practice-App-Documentation)
+* [Project Plan M2](https://github.com/bounswe/2021SpringGroup8/wiki/Project-Plan-M2)
 
 ## 🔍 Research
 * [Github Repositories][repos]
