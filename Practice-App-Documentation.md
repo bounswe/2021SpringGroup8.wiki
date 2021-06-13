@@ -185,3 +185,21 @@ You will see two fields reserved for input, namely first name and last name. Onc
 Json object that contains the number of quotes for this person per page and in total, current page and number of pages, index of last item which is null by default and lastly the results, which contains the tags, id, content, author and the length in characters of the quote.
 #### An Example Return
 * {"count":15,"totalCount":15,"page":1,"totalPages":1,"lastItemIndex":null,"results":[{"tags":["famous-quotes","wisdom"],"_id":"2C-BAEVx44Os","content":"I walk slowly, but I never walk backward.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":41},{"tags":["famous-quotes"],"_id":"2cApxEvjmdRN","content":"Truth is generally the best vindication against slander.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":56},{"tags":["famous-quotes","history","politics"],"_id":"8KhiOIoj_W","content":"A house divided against itself cannot stand.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":44},{"tags":["famous-quotes","wisdom"],"_id":"9QIEsBMqVJOt","content":"Character is like a tree and reputation like a shadow. The shadow is what we think of it; the tree is the real thing.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":117},{"tags":["famous-quotes","history","politics","friendship"],"_id":"Ckh_FdZYHyf","content":"I destroy my enemies when I make them my friends.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":49},{"tags":["famous-quotes","wisdom"],"_id":"DmBSFmjwZukB","content":"Give me six hours to chop down a tree and I will spend the first four sharpening the axe.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":89},{"tags":["famous-quotes","wisdom","inspirational"],"_id":"HQbv3qLFz1cL","content":"Always bear in mind that your own resolution to succeed is more important than any one thing.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":93},{"tags":["famous-quotes","wisdom"],"_id":"YgSlmT0zyMwE","content":"When you have got an elephant by the hind legs and he is trying to run away, it's best to let him run.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":102},{"tags":["famous-quotes","inspirational"],"_id":"c1krnKmkNc","author":"Abraham Lincoln","content":"I'll prepare and some day my chance will come.","authorSlug":"abraham-lincoln","length":46},{"tags":["famous-quotes","life","wisdom"],"_id":"f1aZRYvKb7Ga","content":"You have to do your own growing no matter how tall your grandfather was.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":72},{"tags":["famous-quotes","life","wisdom","happiness"],"_id":"fZA1DYvIimJ_","content":"Most people are about as happy as they make up their minds to be","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":64},{"tags":["famous-quotes","wisdom"],"_id":"jGNbZBKJFhRZ","content":"Be sure you put your feet in the right place, then stand firm.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":62},{"tags":["famous-quotes","inspirational"],"_id":"x8zoyRtfIPRg","content":"I will prepare and some day my chance will come.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":48},{"tags":["famous-quotes"],"_id":"x9kAYDPv-Rz","content":"Important principles may, and must, be inflexible.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":50},{"tags":["famous-quotes","life"],"_id":"zOivJtHmwWgt","content":"The best thing about the future is that it only comes one day at a time.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":72}]}
+
+# 9./finddistance/
+## Definition:
+* This is API finds the distance between two given addresses. 
+ 
+## Parameters:
+### country_from : country of the user 
+### city_from : city of the user
+### county_from : county of the user
+### country_to : country of the event took place
+### city_to : city of the event
+### county_to : county of the event
+
+## Api URI:
+* http://52.15.179.49:8000/apis/finddistance 
+
+## Example Usage:
+* Users can be fill the form in http://52.15.179.49:8000/distance and submit to use API or they can use it directly from API URI with parameters.
