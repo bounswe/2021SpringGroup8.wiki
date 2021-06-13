@@ -60,4 +60,5 @@ These efforts took ~4 hours of my time.
   * http://52.15.179.49:8000/apis/searchuser?user_name=demo 
 - Worked on writing of deliverables report and documentation with Bugra and Faruk
 - Contributed to the writing of M2 report, writing parts of tools & process, how to run application, parts of executive summary, and parts of challenges. 
+- Updated the README.md file of project. 
 
