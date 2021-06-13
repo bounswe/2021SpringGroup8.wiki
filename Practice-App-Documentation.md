@@ -158,3 +158,28 @@ Json object which contains one attribute.
 #### Example Returns
 * {"TRY_USD":0.119235}
 * {"TRY_EUR":0.098468}
+
+# 8./getquote/
+
+## Definition
+* This API receives the first and last names of a famous person as input and returns the quotes registered to this person.
+* [quotable API](https://github.com/lukePeavey/quotable) is used to get the data. The quotes are returned from this database.
+
+## Parameters
+* first_name: first name of the person. (e.g.: abraham)
+* last_name: last name of the person. (e.g.: Lincoln)
+
+## API Url
+http://52.15.179.49:8000/apis/getquote?first_name=abraham&last_name=Lincoln
+
+## Example Usage
+You will see two fields reserved for input, namely first name and last name. Once you enter those fields and the entered first and last name combination corresponds to a person whose quotes have been registered to the database, then the output displays the quotes of this person.
+
+![image](https://user-images.githubusercontent.com/56365256/121805357-a8b94c80-cc53-11eb-907c-12f8571164c5.png)
+
+![image](https://user-images.githubusercontent.com/56365256/121805400-cd152900-cc53-11eb-9b5d-7f44141d95c7.png)
+
+## Return Object
+Json object that contains the number of quotes for this person per page and in total, current page and number of pages, index of last item which is null by default and lastly the results, which contains the tags, id, content, author and the length in characters of the quote.
+#### An Example Return
+* {"count":15,"totalCount":15,"page":1,"totalPages":1,"lastItemIndex":null,"results":[{"tags":["famous-quotes","wisdom"],"_id":"2C-BAEVx44Os","content":"I walk slowly, but I never walk backward.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":41},{"tags":["famous-quotes"],"_id":"2cApxEvjmdRN","content":"Truth is generally the best vindication against slander.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":56},{"tags":["famous-quotes","history","politics"],"_id":"8KhiOIoj_W","content":"A house divided against itself cannot stand.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":44},{"tags":["famous-quotes","wisdom"],"_id":"9QIEsBMqVJOt","content":"Character is like a tree and reputation like a shadow. The shadow is what we think of it; the tree is the real thing.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":117},{"tags":["famous-quotes","history","politics","friendship"],"_id":"Ckh_FdZYHyf","content":"I destroy my enemies when I make them my friends.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":49},{"tags":["famous-quotes","wisdom"],"_id":"DmBSFmjwZukB","content":"Give me six hours to chop down a tree and I will spend the first four sharpening the axe.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":89},{"tags":["famous-quotes","wisdom","inspirational"],"_id":"HQbv3qLFz1cL","content":"Always bear in mind that your own resolution to succeed is more important than any one thing.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":93},{"tags":["famous-quotes","wisdom"],"_id":"YgSlmT0zyMwE","content":"When you have got an elephant by the hind legs and he is trying to run away, it's best to let him run.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":102},{"tags":["famous-quotes","inspirational"],"_id":"c1krnKmkNc","author":"Abraham Lincoln","content":"I'll prepare and some day my chance will come.","authorSlug":"abraham-lincoln","length":46},{"tags":["famous-quotes","life","wisdom"],"_id":"f1aZRYvKb7Ga","content":"You have to do your own growing no matter how tall your grandfather was.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":72},{"tags":["famous-quotes","life","wisdom","happiness"],"_id":"fZA1DYvIimJ_","content":"Most people are about as happy as they make up their minds to be","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":64},{"tags":["famous-quotes","wisdom"],"_id":"jGNbZBKJFhRZ","content":"Be sure you put your feet in the right place, then stand firm.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":62},{"tags":["famous-quotes","inspirational"],"_id":"x8zoyRtfIPRg","content":"I will prepare and some day my chance will come.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":48},{"tags":["famous-quotes"],"_id":"x9kAYDPv-Rz","content":"Important principles may, and must, be inflexible.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":50},{"tags":["famous-quotes","life"],"_id":"zOivJtHmwWgt","content":"The best thing about the future is that it only comes one day at a time.","author":"Abraham Lincoln","authorSlug":"abraham-lincoln","length":72}]}
