@@ -1,5 +1,3 @@
-### Q1
-
 ## 1.1 What went well?
 
 * All members done what their assigment was.
