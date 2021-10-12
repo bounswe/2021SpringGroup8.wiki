@@ -1,15 +1,21 @@
 # Welcome to Group 8 of CmpE 352.01 2021 Spring
 
 ## Team Members
-- [Mehmet Selahaddin Şentop (Communicator)](https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-Selahaddin-Şentop)
-- [İbrahim Buğra Elmas](https://github.com/bounswe/2021SpringGroup8/wiki/%C4%B0brahim-Bu%C4%9Fra-Elmas)
-- [Akif Faruk Nane](https://github.com/bounswe/2021SpringGroup8/wiki/Akif-Faruk-NANE)
-- [Muhammet Çavuş](https://github.com/bounswe/2021SpringGroup8/wiki/Muhammet-%C3%87avu%C5%9F)
-- [Güney İzol](https://github.com/bounswe/2021SpringGroup8/wiki/Güney-İzol)
-- [Gökhan Uysal](https://github.com/bounswe/2021SpringGroup8/wiki/G%C3%B6khan-UYSAL)
-- [Mustafa Can Aydın](https://github.com/bounswe/2021SpringGroup8/wiki/Mustafa-Can-AYDIN)
-- [Ezgi Batı](https://github.com/bounswe/2021SpringGroup8/wiki/Ezgi-Bat%C4%B1)
+
+#### Frontend 
+- [Mehmet Selahaddin Şentop ](https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-Selahaddin-Şentop)
 - [M. Emre Demir](https://github.com/bounswe/2021SpringGroup8/wiki/Emre)
+
+
+#### Backend
+
+- [Gökhan Uysal](https://github.com/bounswe/2021SpringGroup8/wiki/G%C3%B6khan-UYSAL)
+- [Akif Faruk Nane](https://github.com/bounswe/2021SpringGroup8/wiki/Akif-Faruk-NANE)
+- [Mustafa Can Aydın(Communicator)](https://github.com/bounswe/2021SpringGroup8/wiki/Mustafa-Can-AYDIN)
+
+#### Android
+- [Muhammet Çavuş](https://github.com/bounswe/2021SpringGroup8/wiki/Muhammet-%C3%87avu%C5%9F)
+- [İbrahim Buğra Elmas](https://github.com/bounswe/2021SpringGroup8/wiki/%C4%B0brahim-Bu%C4%9Fra-Elmas)
 
 ## 📢 Communication Plan 
 - You can find it [here](https://github.com/bounswe/2021SpringGroup8/wiki/Communication-Plan).
