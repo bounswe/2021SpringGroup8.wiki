@@ -55,7 +55,7 @@
 [Ezgi]: https://github.com/bounswe/2021SpringGroup8/wiki/Ezgi-Bat%C4%B1
 [Selahaddin]: https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-Selahaddin-Şentop
 [Mustafa]: https://github.com/bounswe/2021SpringGroup8/wiki/Mustafa-Can-AYDIN
-
+[Emre]: https://github.com/bounswe/2021SpringGroup8/wiki/Emre
 [comPlan]: https://github.com/bounswe/2021SpringGroup8/wiki/Communication-Plan
 [repos]: https://github.com/bounswe/2021SpringGroup8/wiki/Github-Repositories
 [meet1]: https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231-(27.03.2021)
