@@ -9,6 +9,7 @@
 - [Gökhan Uysal](https://github.com/bounswe/2021SpringGroup8/wiki/G%C3%B6khan-UYSAL)
 - [Mustafa Can Aydın](https://github.com/bounswe/2021SpringGroup8/wiki/Mustafa-Can-AYDIN)
 - [Ezgi Batı](https://github.com/bounswe/2021SpringGroup8/wiki/Ezgi-Bat%C4%B1)
+- [M. Emre Demir](https://github.com/bounswe/2021SpringGroup8/wiki/Emre)
 
 ## 📢 Communication Plan 
 - You can find it [here](https://github.com/bounswe/2021SpringGroup8/wiki/Communication-Plan).
