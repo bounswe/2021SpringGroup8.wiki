@@ -11,6 +11,7 @@
 * [Mustafa Can Aydın][Mustafa]
 * [Ezgi Batı][Ezgi]
 * [M. Emre Demir][Emre]
+* [Mehmet TEMİZEL][Mehmet]
 
 ## 📖 Project Plans
 * [Communication Plan][comPlan]
@@ -56,6 +57,7 @@
 [Selahaddin]: https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-Selahaddin-Şentop
 [Mustafa]: https://github.com/bounswe/2021SpringGroup8/wiki/Mustafa-Can-AYDIN
 [Emre]: https://github.com/bounswe/2021SpringGroup8/wiki/Emre
+[Mehmet]: https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-TEM%C4%B0ZEL
 [comPlan]: https://github.com/bounswe/2021SpringGroup8/wiki/Communication-Plan
 [repos]: https://github.com/bounswe/2021SpringGroup8/wiki/Github-Repositories
 [meet1]: https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231-(27.03.2021)
