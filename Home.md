@@ -5,7 +5,7 @@
 #### Frontend 
 - [Mehmet Selahaddin Şentop ](https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-Selahaddin-Şentop)
 - [M. Emre Demir](https://github.com/bounswe/2021SpringGroup8/wiki/Emre)
-
+- [Mehmet TEMİZEL](https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-TEM%C4%B0ZEL)
 
 #### Backend
 
