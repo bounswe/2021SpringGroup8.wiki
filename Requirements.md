@@ -15,19 +15,27 @@
 
 ## 1. Functional Requirements
 ### 1.1  Functional User Requirements  
-* Each user shall have a unique username and password- that contains letters, digits, underscore and symbols- to sign into the system.
-They will use this unique username and password combination to log in system.  
-* Each user should be able to choose the communities that they are interested in.  
-* Each user should create a profile about them, that contains information about them.
-* Each user should reveal as much information about them as they want.  
-* Each user should be able to follow other users.
-* Each user shall decide if they want notifications or not.
-* Each user shall create a community, join an existing community or exit a joined community as they want.
-* Users need to be accepted to a community according to a community-defined acceptance policy. (A community might be open to all users or it can accept only the users that got invitation from a member of the community.)
-* Each community has an admin and can have multiple moderators.
-* Community admin or moderators can create special Data Types for the community, which can contain fields of string, number, location or image. 
-* If a user wishes to join an invitation-only community, their application must be approved by an administrator.
-* Admins of a community should be able to monitor the posts against unethical and/or illegal contents and take actions accordingly (e.g. banning the member responsible for the post from the community).
+* 1.1.1 Sign Up
+  * 1.1.1.1 Guests shall be able to sign up as a customer by providing their name, surname, e-mail address, choosing a password and a unique user name.
+  * 1.1.1.2 Each user shall have a unique username and password- that contains letters, digits, underscore and symbols-
+* 1.1.2
+  * 1.1.2.1 Users will use this unique username and password combination to log in system.
+  * 1.1.2.2  There shall be a "forgotten password" button in case the user forgets the password.
+* 1.1.3 Profile  
+  * 1.1.3.1 Users shall have a profile page.
+  * 1.1.3.2 Each user should be able to choose the communities that they are interested in.  
+  * 1.1.3.3 Each user should create a profile about them, that contains information about them.
+  * 1.1.3.4 Each user should reveal as much information about them as they want.
+* 1.1.4 User Interactions   
+  * 1.1.4.1 Each user should be able to follow other users.
+  * 1.1.4.2 Each user shall decide if they want notifications or not.
+* 1.1.5 Communities
+  * 1.1.5.1 Each user shall create a community, join an existing community or exit a joined community as they want.
+  * 1.1.5.2 Users need to be accepted to a community according to a community-defined acceptance policy. (A community might be open to all users or it can accept only the users that got invitation from a member of the community.)
+  * 1.1.5.3 Each community has an admin and can have multiple moderators.
+  * 1.1.5.4 Community admin or moderators can create special Data Types for the community, which can contain fields of string, number, location or image. 
+  * 1.1.5.5 If a user wishes to join an invitation-only community, their application must be approved by an administrator.
+  * 1.1.5.6Admins of a community should be able to monitor the posts against unethical and/or illegal contents and take actions accordingly (e.g. banning the member responsible for the post from the community).
 
 ### 1.2 Functional System Requirements
 * System shall provide notifications for users.
