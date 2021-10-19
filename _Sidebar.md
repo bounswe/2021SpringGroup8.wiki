@@ -31,6 +31,13 @@
 
 </details>
 
+## 📝 451 Meeting Notes
+- [Template][Temp]
+<details>
+<summary> <b> Meeting Notes List </b> </summary>
+* [Meeting #1 (27.03.2021)][meet1]
+</details>
+
 ## 💼  Project
 * [Requirements](https://github.com/bounswe/2021SpringGroup8/wiki/Requirements)
 * [Questions](https://github.com/bounswe/2021SpringGroup8/wiki/Questions)  
