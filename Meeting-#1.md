@@ -19,6 +19,7 @@
 ## Meeting Notes
 ### Communication plan  
 - Date and time for weekly meetings will be decided using Whatsapp
+- Communication channels has been updated and new group members has been added to channels.
 ### Frontend Decisions
 - React shall be the framework of choice for the project.
 - Three members of the group will be mainly responsible for react development.
