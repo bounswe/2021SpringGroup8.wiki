@@ -6,7 +6,19 @@
 - [github](https://github.com/uysalGokhan)
 - [uysal.gokhan.2017@gmail.com](mailto:uysal.gokhan.2017@gmail.com) 
 
-## 📄 Effort Tracking
+## 📄 Effort Tracking for CMPE 451
+
+### Week1
+
+***
+
+> Attended after class meeting.
+
+> updated personal wiki page.
+
+***
+
+## 📄 Effort Tracking for CMPE 352
 
 ### Week1
 
