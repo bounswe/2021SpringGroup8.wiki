@@ -12,7 +12,7 @@
 
 ***
 
-> Attended after class meeting.
+> Attended after class lab meeting(only 1 hour due to internet connection loss).
 
 > updated personal wiki page.
 
