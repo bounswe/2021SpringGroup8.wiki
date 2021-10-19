@@ -18,7 +18,7 @@
 * 1.1.1 Sign Up
   * 1.1.1.1 Guests shall be able to sign up as a customer by providing their name, surname, e-mail address, choosing a password and a unique user name.
   * 1.1.1.2 Each user shall have a unique username and password- that contains letters, digits, underscore and symbols-
-* 1.1.2
+* 1.1.2 Sign In
   * 1.1.2.1 Users will use this unique username and password combination to log in system.
   * 1.1.2.2  There shall be a "forgotten password" button in case the user forgets the password.
 * 1.1.3 Profile  
