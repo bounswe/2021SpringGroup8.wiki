@@ -1,7 +1,7 @@
 # About Me
 Hi, I am Selahaddin. 
 
-I am a junior Computer Engineering & Mathematics student @ Boğaziçi University. This page presents my personal effort in CMPE 352 course throughout 2021 Spring semester.
+I am a senior Computer Engineering & Mathematics student @ Boğaziçi University. This page presents my personal effort in CMPE 451 and CMPE 352 courses throughout 2021 Spring and Fall semesters.
 
 ## Contact
 Here are some links to see some of my previous works and contact me: 
@@ -9,7 +9,14 @@ Here are some links to see some of my previous works and contact me:
 * [Linkedin](https://www.linkedin.com/in/mssentop/)
 * mselahaddinsentop@gmail.com
 
-# Time Tracking
+## 📄 Effort Tracking for CMPE 451
+
+## Week1
+
+*
+
+## 📄 Effort Tracking for CMPE 352
+
 ## Week 1
 * Started and attended the first team meeting. 
 * Created [this](https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-Selahaddin-Şentop) personal wiki page.
