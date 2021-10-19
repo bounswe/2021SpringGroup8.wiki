@@ -9,7 +9,20 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - [Github](https://github.com/aydinmustafacan)
 - [LinkedIn](https://www.linkedin.com/in/mustafa-can-aydin-2b4903150/)
 
-### Time-tracking
+### Time-tracking for Cmpe451
+
+#### Week 1
+
+- Allocated tasks of the week as communicator of the group
+- Updated my personal wiki page
+- Updated functional system requirements wiki page
+- Created weekly meeting notes for the first week
+- Reviewed functional user requirements wiki page's update.
+
+
+
+
+### Time-tracking for Cmpe352
 
 #### Week 1
 
