@@ -17,23 +17,22 @@
 
 ## Agenda
 1. Update the communication plan 
-2. Update the wiki page 
+2. Update the wiki page for the new mock ups of the web application
 3. Determine tasks for the week and assign them to team members
-4. Update the functional and non functional requirements of the project
-5. Update the mock-ups 
+4. Update non functional requirements of the project
+
 
 ## Meeting Notes
-### Communication plan  
-- Date and time for weekly meetings will be decided using Whatsapp
-- Communication channels has been updated and new group members has been added to channels.
-### Frontend Decisions
-- React shall be the framework of choice for the project.
-- Three members of the group will be mainly responsible for react development.
-### Backend Decisions
-- Python-Django shall be the framework of choice for the project.
-- Two members of the group will be mainly responsible for react development.
-### Mobile Decisions
-- Three members of the group will be mainly responsible for android development of the project.
+### Deployment
+- AWS or Azure is allowed
+- Heroku is forbidden
+### Mobile
+- Flutter is forbidden 
+### Updates
+- Weekly meeting time has been updated 
+- Task allocation has been made 
+
+
 
 ### Tasks
 - Tasks to be done have been determined and corresponding issues have been created.
