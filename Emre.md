@@ -17,5 +17,10 @@ Contact me:
 [Linkedin](https://www.linkedin.com/in/muhammedemredemir/)
 
 ### Weekly Efort
+
+#### Week 1
 * Updated Functional Requirements (1.1)
 * Updated Personal Wiki Page 
+* Revised Other Requirements
+* Login and Sign Up Mockups added to mockups
+* Joined to communication channels
