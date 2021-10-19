@@ -3,17 +3,17 @@
 ## Team Members
 
 #### Frontend 
-- [Mehmet Selahaddin Şentop ](https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-Selahaddin-Şentop)
+- [Mustafa Can Aydın(Communicator)](https://github.com/bounswe/2021SpringGroup8/wiki/Mustafa-Can-AYDIN)
 - [M. Emre Demir](https://github.com/bounswe/2021SpringGroup8/wiki/Emre)
 - [Mehmet TEMİZEL](https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-TEM%C4%B0ZEL)
 
 #### Backend
-
 - [Gökhan Uysal](https://github.com/bounswe/2021SpringGroup8/wiki/G%C3%B6khan-UYSAL)
 - [Akif Faruk Nane](https://github.com/bounswe/2021SpringGroup8/wiki/Akif-Faruk-NANE)
-- [Mustafa Can Aydın(Communicator)](https://github.com/bounswe/2021SpringGroup8/wiki/Mustafa-Can-AYDIN)
+
 
 #### Android
+- [Mehmet Selahaddin Şentop ](https://github.com/bounswe/2021SpringGroup8/wiki/Mehmet-Selahaddin-Şentop)
 - [Muhammet Çavuş](https://github.com/bounswe/2021SpringGroup8/wiki/Muhammet-%C3%87avu%C5%9F)
 - [İbrahim Buğra Elmas](https://github.com/bounswe/2021SpringGroup8/wiki/%C4%B0brahim-Bu%C4%9Fra-Elmas)
 
