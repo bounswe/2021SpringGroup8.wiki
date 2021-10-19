@@ -9,7 +9,6 @@
 * [Güney İzol][Güney]
 * [Gökhan Uysal][Gökhan]
 * [Mustafa Can Aydın][Mustafa]
-* [Ezgi Batı][Ezgi]
 * [M. Emre Demir][Emre]
 * [Mehmet TEMİZEL][Mehmet]
 
