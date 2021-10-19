@@ -38,10 +38,15 @@
   * 1.1.5.6Admins of a community should be able to monitor the posts against unethical and/or illegal contents and take actions accordingly (e.g. banning the member responsible for the post from the community).
 
 ### 1.2 Functional System Requirements
-* System shall provide notifications for users.
-* System shall have searchbox in order for users to search communities or other users for interaction.
-* System shall prohibit users from joining an invitation-only community without an approval.
-* System shall be able to recommend communities and other users to follow.
+* 1.2.1 Notifications
+  * 1.2.1.1 System shall provide notifications for users.
+* 1.2.2 Search
+  * 1.2.2.1 System shall have search box in order for users to search communities or other users for interaction.
+* 1.2.3 Community Authorization
+  * 1.2.3.1 System shall prohibit users from joining an invitation-only community without an approval.
+  * 1.2.3.2 System shall prevent users from accessing a community if their access rights were to be suspended.
+* 1.2.4 Recommendation
+  * 1.2.4.1 System shall be able to recommend communities and other users to follow based on the interest of the users of the application.
 
 ## 2. Non-Functional Requirements
 
