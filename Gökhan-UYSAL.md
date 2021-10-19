@@ -16,6 +16,8 @@
 
 > updated personal wiki page.
 
+> non-functional requirements are revised and updated to prevent missunderstanding.
+
 ***
 
 ## 📄 Effort Tracking for CMPE 352
