@@ -27,7 +27,7 @@
 - [Meeting #4 (24.04.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%234)
 
 ## 📝 451 Meeting Notes
-- [Meeting #1 (27.03.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231)
+- [Meeting #1 (12.10.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231)
 
 
 ## 🔍 Research
