@@ -52,45 +52,45 @@
 
 ### 2.1 Standards
 
-* Implementation of the system should be in line with guidelines of [W3C Activity Stream Standart 2.0](https://www.w3.org/TR/activitystreams-core/).
-* The semantic tagging should be supported with [wikidata.org](https://www.wikidata.org/wiki/Wikidata:Main_Page).
+* Implementation of the system shall be in line with guidelines of [W3C Activity Stream Standart 2.0](https://www.w3.org/TR/activitystreams-core/).
+* The semantic tagging shall supported with [wikidata.org](https://www.wikidata.org/wiki/Wikidata:Main_Page).
 
 ### 2.2 Security
 
 * Each user's username and password need to be valid.
-* Password length should be in the predefined range and passwords must not contain non-ASCII characters. 
-* Passwords should be encrypted with necessary hash-algorithms before being stored in the database. 
-* Database should be secure in case of cyber attacks.
+* Password length shall be in the predefined range and passwords must not contain non-ASCII characters. 
+* Passwords shall be encrypted with necessary hash-algorithms before being stored in the database. 
+* Database shall be secure in case of cyber attacks.
 * In order for an account to be activated, the confirmation email must be responded to by the user. 
-* New logins from unrecognized devices should be sent to the user's email account in order to ensure that the user's account is not stolen and that login is done by the owner of the account.
-* In case of a password change request, the user should be informed about the request via given contact details and the change is allowed only after the user approves the request.
+* New logins from unrecognized devices shall be sent to the user's email account in order to ensure that the user's account is not stolen and that login is done by the owner of the account.
+* In case of a password change request, the user shall be informed about the request via given contact details and the change is allowed only after the user approves the request.
 
 ### 2.3 Performance
 
-* Ideally system should respond to the user within 1 second in order for the user's flow of thought to stay uninterrupted. 
-* System should respond to the user in maximum of 10 seconds. For longer delays, users may want to perform other tasks while waiting for the system to finish so the system should give feedback to users indicating when the system expects it to be done.
-* If a delay in response occurs during an operation using a third party application, then the user should be informed about that.
+* Ideally system shall respond to the user within 1 second in order for the user's flow of thought to stay uninterrupted. 
+* System shall respond to the user in maximum of 10 seconds. For longer delays, users may want to perform other tasks while waiting for the system to finish so the system should give feedback to users indicating when the system expects it to be done.
+* If a delay in response occurs during an operation using a third party application, then the user shall be informed about that.
 
 
 ### 2.4 Reliability
 
-* Supported number of concurrent users should be scalable as the registered user numbers grow.
-* Crash reports should be sent in case of crash if the user had not opted out. 
-* Maintenance schedule indicating unavailability of the system should be announced earlier.
-* Maintenance time should not be longer than an hour.
+* Supported number of concurrent users shall be scalable as the registered user numbers grow.
+* Crash reports shall be sent in case of crash if the user had not opted out. 
+* Maintenance schedule indicating unavailability of the system shall be announced earlier.
+* Maintenance time shall not be longer than an hour.
 
 ### 2.5 Privacy
 
-* System should obey the laws concerning data privacy of its users defined by governments.  
-* System should provide means for detection and report of copyrighted material.
-* In case of false copyright claims systems should provide a mechanism for users to appeal.
-* Users should agree to the User Terms & Policy Agreement.
+* System shall obey the laws concerning data privacy of its users defined by governments.  
+* System shall provide means for detection and report of copyrighted material.
+* In case of false copyright claims systems shall provide a mechanism for users to appeal.
+* Users shall agree to the User Terms & Policy Agreement.
 * Users may agree on Telemetry and Data Collection Agreement. 
 
 ### 2.6 Accessibility
 
 * System will be available to access from desktop or mobile devices. 
-* System should be accessible using modern browsers.
+* System shall be accessible using modern browsers.
 * System will be responsive to aspect ratios of devices used to access the system. 
-* Platform should support ASCII and UNICODE characters. 
+* Platform shall support ASCII and UNICODE characters. 
 
