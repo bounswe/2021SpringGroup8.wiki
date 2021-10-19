@@ -8,6 +8,7 @@
 - [x] Emre Demir
 - [x] Mustafa Can Aydın
 - [x] Selahaddin Şentop
+- [x] Mehmet Temizel
 
 ## Agenda
 1. Update the communication plan 
