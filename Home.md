@@ -1,4 +1,4 @@
-# Welcome to Group 8 of CmpE 352.01 2021 Spring
+# Welcome to Group 8 of CmpE 451.02 2021 Spring
 
 ## Team Members
 
