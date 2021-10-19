@@ -35,7 +35,7 @@
 - [Template][Temp]
 <details>
 <summary> <b> Meeting Notes List </b> </summary>
-* [Meeting #1 (27.03.2021)][meet1]
+* [Meeting #1 (12.10.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231)
 </details>
 
 ## 💼  Project
