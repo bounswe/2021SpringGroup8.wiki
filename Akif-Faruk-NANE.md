@@ -24,7 +24,19 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 
 [LinkedIn](https://www.linkedin.com/in/akif-faruk-n-22698386/)
 
-# Time Tracking
+# Time Tracking for 451
+## Week 2
+- Attended to the lab.
+- Determined our jobs.
+
+## Week 2
+- Attended to the lab.
+- Updated my profile.
+
+
+updated personal wiki page.
+
+# Time Tracking for 352
 ## Week 1
 - Created my personal wiki page - 1 hour of total editing.
 - Broadcasted in the first meeting - at least 1 hour of broadcasting.
