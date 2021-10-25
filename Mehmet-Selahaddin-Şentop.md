@@ -13,7 +13,10 @@ Here are some links to see some of my previous works and contact me:
 
 ## Week1
 
-*
+* Attended the first team meeting.
+* Revised and edited my personal wiki page.
+* Examined the repositories of the previous years' groups.
+* Got the task of editing standards of non-functional requirements.
 
 ## 📄 Effort Tracking for CMPE 352
 
