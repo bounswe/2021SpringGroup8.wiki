@@ -66,11 +66,13 @@
 * In case of a password change request, the user shall be informed about the request via given contact details and the change is allowed only after the user approves the request.
 
 ### 2.3 Performance
-
-* Ideally system shall respond to the user within 1 second in order for the user's flow of thought to stay uninterrupted. 
-* System shall respond to the user in maximum of 10 seconds. For longer delays, users may want to perform other tasks while waiting for the system to finish so the system should give feedback to users indicating when the system expects it to be done.
-* If a delay in response occurs during an operation using a third party application, then the user shall be informed about that.
-
+* 2.3.1 Response
+   * System response time shall be under 1 second in order for the user's flow of thought to stay uninterrupted. 
+   * System shall respond to the user in a maximum of 10 seconds. For longer delays, users may want to perform other tasks while waiting for the system to finish so the system should give feedback to users indicating when the system expects it to be done.
+   * If a delay in response occurs during an operation using a third-party application, then the user shall be informed about that.
+* 2.3.2 Efficiency
+   * The system should be able to serve up to 1000 concurrent users.
+   * At least, %20 of the system's processing capacity will be available during peak load hours.
 
 ### 2.4 Reliability
 
