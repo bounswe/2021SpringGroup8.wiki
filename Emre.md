@@ -27,7 +27,7 @@ Contact me:
 
 
 #### Week 2
-* Revised Non-Functional Requirements and gave feedback
+* Revised Non-Functional Requirements (2.3 and 2.5) and gave feedback
 * Updated Personal Wiki Page 
 * Feed Mockup for web added to mockups
 * Created Figma Page for team
