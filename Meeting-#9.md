@@ -37,4 +37,13 @@
 ### Tasks
 - Tasks to be done have been determined and corresponding issues have been created.
 
+### Task List
+| Task | Details | Assignee(s) | Due | 
+|:----:|:-------:|:------:| :--:|
+| Writing Meeting Notes|  Take meeting notes and summarize on a wiki page  | Mustafa Can Aydin | - |
+| Web Mockups for community | Creating mock up page for community pages | Mustafa Can Aydin| - |
+| Web mock ups for main feed | Creating mock up page for main feed page | Emre Demir | - |
+| Web mock ups for privacy functionality | Set privacy functionality should be added to as mock-up | Muhammet Çavuş | - |
+|Frontend Technology research| React should be researched and studied  |Frontend Team||
+|Mobile Technology research| Mobile application technology that will be used in application should be researched and studied| Mobile Team| |
 
