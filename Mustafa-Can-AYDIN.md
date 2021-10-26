@@ -19,6 +19,15 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Created weekly meeting notes for the first week
 - Reviewed functional user requirements wiki page's update.
 
+#### Week 2
+
+- Allocated tasks of the week as communicator of the group
+- Updated my personal wiki page
+- Updated mockup page with a new mock up of community page for web application
+- Created weekly meeting notes for the second week
+- Reviewed newly added main feed mock up for web application
+- Created issues related to tasks of  group members and assigned them with suitable labels. 
+- Studied react to use in the frontend development of the web application
 
 
 
