@@ -28,6 +28,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Reviewed newly added main feed mock up for web application
 - Created issues related to tasks of  group members and assigned them with suitable labels. 
 - Studied react to use in the frontend development of the web application
+- Updated on the non functional requirements have been reviewed. 
 
 
 
