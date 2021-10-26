@@ -4,3 +4,4 @@
 ### [Scenario #4: Set Privacy](https://github.com/bounswe/2021SpringGroup8/wiki/Scenario-%234:-Set-Privacy)
 
 ### [Mockup #1: Login and Sign up for Web](https://github.com/bounswe/2021SpringGroup8/wiki/Login-and-Sing-up-Mockups-For-Web)
+### [Mockup #2: Feed for Web](https://github.com/bounswe/2021SpringGroup8/wiki/Feed-Mock-Up-For-Web)
