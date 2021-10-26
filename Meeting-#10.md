@@ -16,7 +16,7 @@
 ## Agenda
 1. Project plan has to be created
 2. Login and sign up pages for frontend and mobile application
-3. 
+3. Database design decision has to be made.
 
 ## Meeting Notes
 
