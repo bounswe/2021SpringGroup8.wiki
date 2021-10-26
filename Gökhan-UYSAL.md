@@ -20,6 +20,20 @@
 
 ***
 
+### Week2
+
+***
+
+> Attended after class lab meeting.
+
+> updated personal wiki page.
+
+> Started to research about django framework.
+
+> I am overload at this time, but I will try to arrange some more time to this course.
+
+***
+
 ## 📄 Effort Tracking for CMPE 352
 
 ### Week1
