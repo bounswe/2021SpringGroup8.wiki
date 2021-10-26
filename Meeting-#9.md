@@ -44,6 +44,7 @@
 | Web Mockups for community | Creating mock up page for community pages | Mustafa Can Aydin| - |
 | Web mock ups for main feed | Creating mock up page for main feed page | Emre Demir | - |
 | Web mock ups for privacy functionality | Set privacy functionality should be added to as mock-up | Muhammet Çavuş | - |
-|Frontend Technology research| React should be researched and studied  |Frontend Team||
-|Mobile Technology research| Mobile application technology that will be used in application should be researched and studied| Mobile Team| |
+|Frontend Technology research| React should be researched and studied  |Mustafa Can Aydın,M. Emre Demir, Mehmet TEMİZEL||
+|Mobile Technology research| Mobile application technology that will be used in application should be researched and studied| Mehmet Selahaddin Şentop, Muhammet Çavuş, İbrahim Buğra Elmas| |
+|Backend Technology research| Django framework should be researched and studied| Gökhan Uysal, Akif Faruk Nane| |
 
