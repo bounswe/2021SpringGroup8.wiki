@@ -24,3 +24,10 @@ Contact me:
 * Revised Other Requirements
 * Login and Sign Up Mockups added to mockups
 * Joined to communication channels
+
+
+#### Week 2
+* Revised Non-Functional Requirements and gave feedback
+* Updated Personal Wiki Page 
+* Feed Mockup for web added to mockups
+* Created Figma Page for team
