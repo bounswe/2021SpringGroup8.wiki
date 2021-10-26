@@ -31,3 +31,4 @@ Contact me:
 * Updated Personal Wiki Page 
 * Feed Mockup for web added to mockups
 * Created Figma Page for team
+* Read W3C Activity Stream Standart 2.0
