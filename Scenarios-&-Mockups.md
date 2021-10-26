@@ -5,3 +5,4 @@
 
 ### [Mockup #1: Login and Sign up for Web](https://github.com/bounswe/2021SpringGroup8/wiki/Login-and-Sing-up-Mockups-For-Web)
 ### [Mockup #2: Feed for Web](https://github.com/bounswe/2021SpringGroup8/wiki/Feed-Mock-Up-For-Web)
+### [Mockup #3: Community Pages for Web](https://github.com/bounswe/2021SpringGroup8/wiki/community-page-for-web)
