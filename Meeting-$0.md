@@ -29,3 +29,7 @@
 |:----:|:-------:|:------:| :--:|
 | Writing Meeting Notes|  Take meeting notes and summarize on a wiki page  | Mustafa Can Aydin | - |
 | Creation of project plan  | Project plan will be created and updated according to decisions made during meetings | Gokhan Uysal | - |
+| Login page & Sign up page for frontend |  Login and sign up pages should be created | Mustafa Can Aydın, M. Emre Demir, Mehmet TEMİZEL | - |
+| Login page & Sign up page for mobile app |  Login and sign up pages should be created | Mehmet Selahaddin Şentop, Muhammet Çavuş,İbrahim Buğra Elmas| - |
+| Database design decision |  NoSQL or SQL database selection will be made according to application's needs | Gökhan Uysal, Akif Faruk Nane| -|
+
