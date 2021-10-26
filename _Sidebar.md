@@ -12,7 +12,12 @@
 * [M. Emre Demir][Emre]
 * [Mehmet TEMİZEL][Mehmet]
 
-## 📖 Project Plans
+## 📖 Project Plans of Cmpe451
+* [Communication Plan][comPlan]
+* [Project Plan](https://github.com/bounswe/2021SpringGroup8/wiki/Project-Plan1)
+* [RAM](https://github.com/bounswe/2021SpringGroup8/wiki/RAM1)
+
+## 📖 Project Plans of Cmpe352
 * [Communication Plan][comPlan]
 * [Project Plan](https://github.com/bounswe/2021SpringGroup8/wiki/Project-Plan)
 * [RAM](https://github.com/bounswe/2021SpringGroup8/wiki/RAM)
