@@ -21,9 +21,9 @@
 - You can find it [here](https://github.com/bounswe/2021SpringGroup8/wiki/Communication-Plan).
 
 ## 📝 451 Meeting Notes
-- [Meeting #1 (12.10.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231)
-- [Meeting #2 (19.10.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%239)
-- [Meeting #3 (26.10.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%2310)
+- [Meeting #1 (12.10.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231(12.10.2021))
+- [Meeting #2 (19.10.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%232-(19.10.2021))
+- [Meeting #3 (26.10.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%233-(26.10.2021))
 
 ## 📝 352 Meeting Notes
 - [Meeting #1 (27.03.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231-(27.03.2021))
