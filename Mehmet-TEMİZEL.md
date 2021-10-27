@@ -35,3 +35,24 @@ Hi, I'm Mehmet. I'm a senior computer engineering student at Boğaziçi Universi
 * [**Linkedin**](https://www.linkedin.com/in/mehmet-temizel-779b2814b/)
 * [**Mail**](meehmettemizel80@gmail.com)
 * [**GitHub**](https://github.com/MEHMETTEMIZEL)
+
+## Weekly Effort for CMPE 451
+
+## Week1
+
+* Attended the first team meeting and met my team.
+* Generated and edited my personal wiki page.
+* Understood the revision of non-functional requirements.
+* Examined the repository of my old team.
+* Added a member list for an issue.
+
+## Week2
+
+* Attended the meeting.
+* Generated an issue about my task.
+* Updated my personal wiki page.
+
+## Week3
+
+* Revised and corrected some meeting notes.
+* Updated my personal wiki page.
