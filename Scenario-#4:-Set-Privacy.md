@@ -44,9 +44,17 @@ They will use this unique username and password combination to log in system.
 9. Since he is a first-time user, he will be recommended for some communities to get start with the software. He will be able to join to one of these recommended communities, or he can search one specific community.  
 10. He decides to join a community related to TV Shows.  
 
-## Mockup
+## Mockup For Android
 
 ![](https://user-images.githubusercontent.com/55928183/115242563-ad1d2980-a12a-11eb-864d-8ba6a370ce7d.png)
 ![](https://user-images.githubusercontent.com/55928183/115243006-1d2baf80-a12b-11eb-8293-d712acf19891.png)
 ![](https://user-images.githubusercontent.com/55928183/115238864-d936ab80-a126-11eb-8092-0c17abe20665.png)
  
+## Mockup For Web
+
+![](https://user-images.githubusercontent.com/55928183/139739385-7ecc01f5-d7c8-4327-b607-1dbee9e2ffdb.png)
+![](https://user-images.githubusercontent.com/55928183/139739396-1f3b4508-f192-40f1-a0b9-25361be78074.png)
+![](https://user-images.githubusercontent.com/55928183/139739402-b0409355-836d-4213-bbe7-1020c37e5ed4.png)
+
+
+
