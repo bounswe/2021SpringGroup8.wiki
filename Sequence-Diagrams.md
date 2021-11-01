@@ -14,7 +14,7 @@
 
 ### 5. Update Community
 #### Muhammet Çavuş
-![](https://github.com/bounswe/2021SpringGroup8/blob/master/Imgs/updateComm.png?raw=true)
+![](https://user-images.githubusercontent.com/55928183/139742797-eea462c6-5a3d-4bad-ac45-cb10bcc7d979.png)
 
 ### 6. Search Post
 ![](https://camo.githubusercontent.com/7c7eba851cf515a3ca21ece78b6fdf77c73f175a5a4605f5e6d2e4d8fdf7edf2/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3833353539333536343335363437363937382f3833373338393738343232303935383734302f5365617263685f506f73742e6a706567)
