@@ -5,15 +5,15 @@
 ![](https://user-images.githubusercontent.com/56603776/116736343-6ec01e00-a9f8-11eb-8a1d-0dc045ff627b.png)
 
 ### 3. Create Community  
-
-![](https://github.com/bounswe/2021SpringGroup8/blob/master/Imgs/createComm.png?raw=true)
+#### Muhammet Çavuş
+![](https://user-images.githubusercontent.com/55928183/139741037-8de34b91-a716-4802-a016-a40fe10e4a3b.png)
 
 ### 4. Join Community  
-
+#### Muhammet Çavuş
 ![](https://github.com/bounswe/2021SpringGroup8/blob/master/Imgs/joinComm.png?raw=true)
 
 ### 5. Update Community
-
+#### Muhammet Çavuş
 ![](https://github.com/bounswe/2021SpringGroup8/blob/master/Imgs/updateComm.png?raw=true)
 
 ### 6. Search Post
