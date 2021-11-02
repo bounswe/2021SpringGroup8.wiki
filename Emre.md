@@ -40,3 +40,4 @@ Contact me:
 * Added a css file to have a single design architecture and added some basic styles to the file
 * Updated Personal Wiki Page 
 * Updated Functional User Requirements
+* Researched on web frontend technologies
