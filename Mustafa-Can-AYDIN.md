@@ -35,6 +35,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Allocated tasks of the week as communicator of the group
 - Created weekly meeting notes for the third week
 - Reviewed functional user requirements' update. 
+- Shared some of the knowledge that I think are important for the react study with teammates. 
 - Created issues related to tasks of group members and assigned them with suitable labels. 
 - Created login page using react and committed my code for the review of the frontend team. 
 - Reviewed the code of the frontend teammate which included the sign up page for the application.
