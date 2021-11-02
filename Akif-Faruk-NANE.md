@@ -33,6 +33,10 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 - Attended to the lab.
 - Updated my profile.
 
+## Week 3
+- Attended to the lab.
+- Created Backend project.
+- MongoDB installation.
 
 updated personal wiki page.
 
