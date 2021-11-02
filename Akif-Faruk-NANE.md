@@ -25,7 +25,7 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 [LinkedIn](https://www.linkedin.com/in/akif-faruk-n-22698386/)
 
 # Time Tracking for 451
-## Week 2
+## Week 1
 - Attended to the lab.
 - Determined our jobs.
 
@@ -36,6 +36,7 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 ## Week 3
 - Attended to the lab.
 - Created Backend project.
+- MongoDB free registration.
 - MongoDB installation.
 
 updated personal wiki page.
