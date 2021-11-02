@@ -32,3 +32,11 @@ Contact me:
 * Feed Mockup for web added to mockups
 * Created Figma Page for team
 * Read W3C Activity Stream Standart 2.0
+
+
+#### Week 3
+* Implement Sign up for web with validations
+* Reviewed Log in implementation and gave feedback how it can be clearer
+* Added a css file to have a single design architecture and added some basic styles to the file
+* Updated Personal Wiki Page 
+* Updated Functional User Requirements
