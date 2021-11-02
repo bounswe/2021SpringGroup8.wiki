@@ -30,6 +30,18 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Studied react to use in the frontend development of the web application
 - Updated on the non functional requirements have been reviewed. 
 
+#### Week 3
+
+- Allocated tasks of the week as communicator of the group
+- Created weekly meeting notes for the third week
+- Reviewed functional user requirements' update. 
+- Created issues related to tasks of group members and assigned them with suitable labels. 
+- Created login page using react and committed my code for the review of the frontend team. 
+
+
+#### Week 4 
+- Allocated tasks of the week as communicator of the group
+- Created weekly meeting notes for the fourth week
 
 
 ### Time-tracking for Cmpe352
