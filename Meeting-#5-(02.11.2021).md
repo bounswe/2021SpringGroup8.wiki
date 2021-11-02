@@ -1,4 +1,19 @@
 ## Meeting Notes 
+## Details
+📆 Date: 02.11.2021  
+🕣 Time : 15:00-17:00
+💻 Platform: Zoom
+
+## Attendees  
+- [x] Akif Faruk Nane  
+- [x] Emre Demir
+- [x] Mustafa Can Aydın
+- [x] Selahaddin Şentop
+- [x] Mehmet Temizel
+- [x] Muhammet Cavus
+- [] Gokhan Uysal
+- [x] Ibrahim Bugra Elmas
+
 
 ### Tasks 
 
