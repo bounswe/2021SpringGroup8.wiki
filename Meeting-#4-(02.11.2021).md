@@ -17,7 +17,7 @@
 
 ## Agenda
 * Task allocation has to be made for the features that are needed to be implemented
-
+* Name and logo of the application needs discussion
 
 
 ## Meeting Notes 
