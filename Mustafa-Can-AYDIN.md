@@ -37,7 +37,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Reviewed functional user requirements' update. 
 - Created issues related to tasks of group members and assigned them with suitable labels. 
 - Created login page using react and committed my code for the review of the frontend team. 
-
+- Reviewed the code of the frontend which included the sign up page for the application.
 
 #### Week 4 
 - Allocated tasks of the week as communicator of the group
