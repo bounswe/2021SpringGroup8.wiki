@@ -57,13 +57,16 @@
 
 ### 2.2 Security
 
-* Each user's username and password need to be valid.
-* Password length shall be in the predefined range and passwords must not contain non-ASCII characters. 
-* Passwords shall be encrypted with necessary hash-algorithms before being stored in the database. 
-* Database shall be secure in case of cyber attacks.
-* In order for an account to be activated, the confirmation email must be responded to by the user. 
-* New logins from unrecognized devices shall be sent to the user's email account in order to ensure that the user's account is not stolen and that login is done by the owner of the account.
-* In case of a password change request, the user shall be informed about the request via given contact details and the change is allowed only after the user approves the request.
+* 2.2.1 User Information security
+    * 2.2.1.1 Password length shall be in the predefined range (8-16) and passwords must not contain non-ASCII characters.
+    * 2.2.1.2 Passwords shall be encrypted with SHA256 hash-algorithms before being stored in the database. 
+    * 2.2.1.3 Passwords shall include at least one upper case letter.
+* 2.2.2 Account Security
+    * 2.2.2.1 Respond of confirmation mail is necessary for activating account. 
+    * 2.2.2.2 New logins from unrecognized devices shall be sent to the user's email account in order to ensure that the user's account is not 
+      stolen and that login is done by the owner of the account.
+    * 2.2.2.3 In case of a password change request, the user shall be informed about the request via given contact details and the change is 
+      allowed only after the user approves the request.
 
 ### 2.3 Performance
 * 2.3.1 Response
