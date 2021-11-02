@@ -11,7 +11,7 @@
 - [x] Selahaddin Şentop
 - [x] Mehmet Temizel
 - [x] Muhammet Cavus
-- [] Gokhan Uysal
+- [ ] Gokhan Uysal
 - [x] Ibrahim Bugra Elmas
 
 
