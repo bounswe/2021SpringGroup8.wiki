@@ -1,6 +1,6 @@
 Hi, my name is Faruk. 
 
-I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I have been improving myself in the engineering area for almost ten years. I have been developing in C# for ten years and also have experiences in a few other languages as well. This page will undergo many changes during the course. You can find the time-tracking section below.
+I am a computer engineer from CmpE 451 course at Boğaziçi University. I have been improving myself in the engineering area for almost ten years. I have been developing in C# for ten years and also have experience in a few other languages as well. This page will undergo many changes during the course. You can find the time-tracking section below.
 
 ## My interests
 - Library/Project designing
@@ -36,10 +36,9 @@ I am a computer engineer from CmpE 352.01 course at Boğaziçi University. I hav
 ## Week 3
 - Attended to the lab.
 - Created Backend project.
-- MongoDB free registration.
-- MongoDB installation.
-
-updated personal wiki page.
+- Created basic server example.
+- Signed Up for MongoDB (free registration).
+- Created MongoDB Database & installation and practised code (https://www.w3schools.com/python/python_mongodb_query.asp)
 
 # Time Tracking for 352
 ## Week 1
