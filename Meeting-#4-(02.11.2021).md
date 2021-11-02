@@ -15,6 +15,13 @@
 - [x] Ibrahim Bugra Elmas
 
 
+## Agenda
+* Task allocation has to be made for the features that are needed to be implemented
+
+
+
+## Meeting Notes 
+
 ### Tasks 
 
 #### Frontend 
