@@ -20,7 +20,9 @@
   * 1.1.1.2 Each user shall have a unique username and password- that contains letters, digits, underscore and symbols-
 * 1.1.2 Sign In
   * 1.1.2.1 Users will use this unique username and password combination to log in system.
-  * 1.1.2.2  There shall be a "forgotten password" button in case the user forgets the password.
+  * 1.1.2.2  Users shall be able to reset their password in case they forget their password. 
+    * 1.1.2.2.1 There shall be a "forgotten password" button which will redirect to the page where the user email has been requested.
+    * 1.1.2.2.2 Users shall receive an email with the user specific password recreation link, hence they shall be able to create their new password.
 * 1.1.3 Profile  
   * 1.1.3.1 Users shall have a profile page.
   * 1.1.3.2 Each user should be able to choose the communities that they are interested in.  
@@ -28,7 +30,7 @@
   * 1.1.3.4 Each user should reveal as much information about them as they want.
 * 1.1.4 User Interactions   
   * 1.1.4.1 Each user should be able to follow other users.
-  * 1.1.4.2 Each user shall decide if they want notifications or not.
+  * 1.1.4.2 Each user shall decide if they want to recieve notifications or not.
 * 1.1.5 Communities
   * 1.1.5.1 Each user shall create a community, join an existing community or exit a joined community as they want.
   * 1.1.5.2 Users need to be accepted to a community according to a community-defined acceptance policy. (A community might be open to all users or it can accept only the users that got invitation from a member of the community.)
