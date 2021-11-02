@@ -79,10 +79,12 @@
 
 ### 2.4 Reliability
 
-* Supported number of concurrent users shall be scalable as the registered user numbers grow.
-* Crash reports shall be sent in case of crash if the user had not opted out. 
-* Maintenance schedule indicating unavailability of the system shall be announced earlier.
-* Maintenance time shall not be longer than an hour.
+* 2.4.1 Response Reliability
+    * 2.4.1.1 Supported number of concurrent users(1000) shall be scalable as the registered user numbers grow to (100 000).
+    * 2.4.1.2 If Crash happens the system shall response with error message.
+* 2.4.2 Maintenance Relability    
+    * 2.4.2.1 Maintenance schedule indicating unavailability of the system shall be announced at least 1 day before.
+    * 2.4.2.2 Maintenance time shall not be longer than an hour.
 
 ### 2.5 Privacy
 
