@@ -46,56 +46,12 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Created a commit template for more readable commits and informed my teammates about the template and how to use it. 
 - Made research about how branches should be organized and shared it with my teammates.
 
-### Time-tracking for Cmpe352
-
-#### Week 1
-
-- Created my personal wiki page
-- Researched [Nodejs](https://github.com/nodejs/node/)
-
-These efforts took ~3 hours of my time. 
 
 
-#### Week 2
-
-- Read the available project descriptions and contemplated about them.
-- After choosing the project that I believed is the most interesting, I discussed it with other team members and heard other project preferences. As the end final choice of group project is determined by voting. 
-- Searched for non-functional requirements of the project, did some research about it.
-- Contemplated some questions concerned customers of the project. 
-
-These efforts took ~4 hours of my time.
 
 
-#### Week 3 & 4
 
-- Attended meeting with group on discord
-- Attended meeting with teaching assistant on zoom
-- Studied and researched mockups and mockup scenerios
 
-#### Week 5 & 6
 
-- Attended meeting with group on discord
-- Studied and learned about class diagrams 
-- Attended 3-people group meeting to construct class diagrams 
 
-#### Week 7 & 8
-
-- Attended meeting with group on discord
-- Attended meeting with TA
-
-#### Week 9
-- I created register user and search user api. 
-- Contributed to enhancement of UI of the application by adding user register html files.
-- I created AWS EC2 instance and took part in deployment of the docker image to the server.
-- I helped Bugra and Faruk creating docker image.
-- Attended  meetings with TA.
-- Attended  meetings with group members.
-- Reviewed other group members’ api codes and make sure they are working and accepted some of pull requests.
-- Configured django and AWS firewall rules to allow web application to be accessed by whole internet. 
-* Offered apis:
-  * http://52.15.179.49:8000/apis/registeruser
-  * http://52.15.179.49:8000/apis/searchuser?user_name=demo 
-- Worked on writing of deliverables report and documentation with Bugra and Faruk
-- Contributed to the writing of M2 report, writing parts of tools & process, how to run application, parts of executive summary, and parts of challenges. 
-- Updated the README.md file of project. 
 
