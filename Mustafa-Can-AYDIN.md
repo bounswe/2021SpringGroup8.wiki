@@ -43,7 +43,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 #### Week 4 
 - Allocated tasks of the week as communicator of the group
 - Created weekly meeting notes for the fourth week
-
+- Created a commit template for more readable commits and informed my teammates about the template and how to use it. 
 
 ### Time-tracking for Cmpe352
 
