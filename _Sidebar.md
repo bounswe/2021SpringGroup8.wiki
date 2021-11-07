@@ -6,7 +6,6 @@
 * [İbrahim Buğra Elmas][Bugra]
 * [Akif Faruk Nane][Akif]
 * [Muhammet Çavuş][Muhammet]
-* [Güney İzol][Güney]
 * [Gökhan Uysal][Gökhan]
 * [Mustafa Can Aydın][Mustafa]
 * [M. Emre Demir][Emre]
