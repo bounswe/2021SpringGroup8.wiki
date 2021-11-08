@@ -18,6 +18,7 @@
 ## Agenda
 * Name of the application needs discussion
 * Name of the team needs discussion
+* Project plan's development
 * Frontend progress discussion
 * Backend progress discussion
 * Mobile progress discussion
@@ -25,7 +26,7 @@
 ## Meeting Notes 
 * Application's name is decided to be FaceSpace
 * Team's name is decided to be CommuniTeam
-* 
+* Project plan has not been done so it became priority for the group to complete
 
 
 
