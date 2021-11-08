@@ -45,7 +45,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Created weekly meeting notes for the fourth week
 - Created a commit template for more readable commits and informed my teammates about the template and how to use it. 
 - Made research about how branches should be organized and shared it with my teammates.
-
+- Created community page of the frontend which includes dynamically fetched posts for a specific community. Push the code and created a pull request demanding its review.
 
 
 
