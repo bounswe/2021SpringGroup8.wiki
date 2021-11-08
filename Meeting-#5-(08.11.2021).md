@@ -27,7 +27,8 @@
 * Application's name is decided to be FaceSpace
 * Team's name is decided to be CommuniTeam
 * Project plan has not been done so it became priority for the group to complete
-
+* For backend node js is proposed to be used as MVP.
+* Deployment process and pipeline has been discussed for the project.
 
 
 ### Tasks 
