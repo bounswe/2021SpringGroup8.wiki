@@ -23,7 +23,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 
 - Allocated tasks of the week as communicator of the group
 - Updated my personal wiki page
-- Updated mockup page with a new mock up of community page for web application
+- Updated mockup page with a new mock up of community page for web application. Link to it can be found [here](https://github.com/bounswe/2021SpringGroup8/wiki/community-page-for-web)
 - Created weekly meeting notes for the second week
 - Reviewed newly added main feed mock up for web application
 - Created issues related to tasks of  group members and assigned them with suitable labels. 
