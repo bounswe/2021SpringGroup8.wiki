@@ -71,11 +71,10 @@ and added a WEB UI for a scenario [Set Privacy](https://github.com/bounswe/2021S
 ***
 
 > Task : Changed and improved login and signup pages for android, to make it similar to mockup in here
-
 [Set Privacy](https://github.com/bounswe/2021SpringGroup8/wiki/Scenario-%234:-Set-Privacy). Added it to github repo on
 [feature/signup-login-android branch](https://github.com/bounswe/2021SpringGroup8/tree/feature/signup-login-android).
 Screenshot of the app is here:
-[Sign In](https://github.com/bounswe/2021SpringGroup8/blob/feature/signup-login-android/screenshots/signin.jpeg) 
+[Sign In](https://github.com/bounswe/2021SpringGroup8/blob/feature/signup-login-android/screenshots/signin.jpeg) and 
 [Sign Up](https://github.com/bounswe/2021SpringGroup8/blob/feature/signup-login-android/screenshots/signup.jpeg)
 
 > Duration : 3 hours
