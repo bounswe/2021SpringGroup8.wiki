@@ -11,7 +11,79 @@ And this is personal wiki page for Cmpe 352 course. I will update this page as w
 
 - muhammet.cavus@boun.edu.tr
 
-# TIME TRACKING
+
+# TIME TRACKING FOR 451
+## Week 1
+
+***
+> Task : Attended the lab
+
+> Duration : 1 hour
+
+> Type of work : Communication 
+***
+> Task : Updated slack channel
+
+> Duration : 0.5 hour
+
+> Type of work : Communication
+ ***
+> Task : Revisited Requirements to refresh my memory about the projectç
+
+> Duration : 1 hour
+
+> Type of work : Research 
+
+***
+
+## Week 2
+***
+> Task : Attended the lab
+
+> Duration : 2 hours
+
+> Type of work : Communication 
+
+***
+> Task : Revisited our Sequence Diagrams and mockups. And by the instructions from TA, I updated Sequence diagrams 
+[Create-Join-Update Community](https://github.com/bounswe/2021SpringGroup8/wiki/Sequence-Diagrams)
+and added a WEB UI for a scenario [Set Privacy](https://github.com/bounswe/2021SpringGroup8/wiki/Scenario-%234:-Set-Privacy)
+
+> Duration : 2.5 hours
+
+> Type of work : Enhancement
+***
+> Task : Start to study kotlin, as I am in the Android team. And created first draft of login and signup pages.
+
+> Duration : 5 hours
+
+> Type of work : Study and Design
+ ***
+
+## Week 3
+
+***
+> Task : Attended the lab
+
+> Duration : 2 hours
+
+> Type of work : Communication 
+***
+
+> Task : Changed and improved login and signup pages for android, to make it similar to mockup in here
+
+[Set Privacy](https://github.com/bounswe/2021SpringGroup8/wiki/Scenario-%234:-Set-Privacy). Added it to github repo on
+[feature/signup-login-android branch](https://github.com/bounswe/2021SpringGroup8/tree/feature/signup-login-android).
+Screenshot of the app is here:
+[Sign In](https://github.com/bounswe/2021SpringGroup8/blob/feature/signup-login-android/screenshots/signin.jpeg) 
+[Sign Up](https://github.com/bounswe/2021SpringGroup8/blob/feature/signup-login-android/screenshots/signup.jpeg)
+
+> Duration : 3 hours
+
+> Type of work : Enhancement and Design
+***
+
+# TIME TRACKING FOR 352
 ## Week 1
 
 ***
