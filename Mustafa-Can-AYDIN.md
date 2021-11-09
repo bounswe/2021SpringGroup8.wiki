@@ -49,8 +49,15 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Created a Dockerfile for the deployment of the frontend and written necessary instruction for other teammates to dockerize the application in their local machine and check the code.
 - Attended to fifth meeting in which I contribute to selection of name of the application and name of the team. Also, deployment process and pipeline extensively discussed. I took part in proposing backend implementation and development plan. 
 - Created weekly meeting notes for the fifth meeting.
+- Did reviewed the frontend code for home feed page's frontend implementation. Did gave my feedback in related [issue 1](https://github.com/bounswe/2021SpringGroup8/issues/107), [issue 2](https://github.com/bounswe/2021SpringGroup8/issues/106) and [pull request](https://github.com/bounswe/2021SpringGroup8/pull/108) 
+- Did resolved the conflicts about packages that we use in frontend page with Emre Demir. We resolved the conflicts and rewrote the code accordingly and push the changes to master branch. Related commit can be found [here](https://github.com/bounswe/2021SpringGroup8/commit/85530d1e834911b48617edc7dd4e9d5f433938f7)
+- Did review the mobile improvements and implementations for login and sign up page. Gave my feedback about improvements and questions in a related [issue](https://github.com/bounswe/2021SpringGroup8/issues/96)
 
-
+#### Week 5
+- Allocated tasks of the week as communicator of the group
+- Created weekly meeting notes for the sixth meeting
+- Gave my feedback for the backend code after i did check it out and saw omitted features that needs implementation. Related issue [here](https://github.com/bounswe/2021SpringGroup8/issues/104)
+- 
 
 
 
