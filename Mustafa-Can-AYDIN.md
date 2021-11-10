@@ -57,7 +57,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Allocated tasks of the week as communicator of the group
 - Created weekly meeting notes for the sixth meeting
 - Gave my feedback for the backend code after i did check it out and saw omitted features that needs implementation. Related issue [here](https://github.com/bounswe/2021SpringGroup8/issues/104)
-- Did change the backend code in these commits b4cb76562ca39f50fd1fa98842bbe00f761a432f, 8343f2ce0542f08dc77e867e3b2992b89c0a01cd . Also i reviewed the code and found some areas to improve which are discussed in related [issue](https://github.com/bounswe/2021SpringGroup8/issues/104) in which i discussed with other team members about the possible improvements and problems.
+- Did change the backend code in these commits [b4cb76562ca39f50fd1fa98842bbe00f761a432f](https://github.com/bounswe/2021SpringGroup8/commit/b4cb76562ca39f50fd1fa98842bbe00f761a432f), [8343f2ce0542f08dc77e867e3b2992b89c0a01cd](https://github.com/bounswe/2021SpringGroup8/commit/8343f2ce0542f08dc77e867e3b2992b89c0a01cd) . Also i reviewed the code and found some areas to improve which are discussed in related [issue](https://github.com/bounswe/2021SpringGroup8/issues/104) in which i discussed with other team members about the possible improvements and problems.
 
 
 
