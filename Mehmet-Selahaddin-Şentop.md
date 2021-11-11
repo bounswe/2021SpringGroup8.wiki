@@ -11,12 +11,37 @@ Here are some links to see some of my previous works and contact me:
 
 ## 📄 Effort Tracking for CMPE 451
 
-## Week1
+## Week 1
 
 * Attended the first team meeting.
 * Revised and edited my personal wiki page.
 * Examined the repositories of the previous years' groups.
 * Got the task of editing standards of non-functional requirements.
+
+## Week 2
+
+* Attended the team meeting.
+* Reviewed the requirements that have been updated.
+* Started research on mobile application development in Android.
+
+## Week 3
+
+* Attended the team meeting.
+* Started studying Kotlin for Android app development.
+* Reviewed example projects of previous years for insights on what can be created.
+
+## Week 4
+
+* Attended the team meeting.
+* Started [this](https://developer.android.com/kotlin?gclid=CjwKCAiAm7OMBhAQEiwArvGi3BxvCA0YJ_cpIFvNlgXwA549RL-h-E0nFO3I5MADdcaXX_8v4ucnbxoCT5oQAvD_BwE&gclsrc=aw.ds) course on Android development in Kotlin.
+* Worked on the design choices for android applications which can be suitable for our project.
+* Decided on meeting as the mobile development team.
+
+## Week 5
+
+* Attended the team meeting.
+* Created issues for [community page creation](https://github.com/bounswe/2021SpringGroup8/issues/110) and [mobile team coordination](https://github.com/bounswe/2021SpringGroup8/issues/111).
+* Downloaded Android Studio and started to work on it.
 
 ## 📄 Effort Tracking for CMPE 352
 
