@@ -59,7 +59,13 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Gave my feedback for the backend code after i did check it out and saw omitted features that needs implementation. Related issue [here](https://github.com/bounswe/2021SpringGroup8/issues/104)
 - Did change the backend code in these commits [b4cb76562ca39f50fd1fa98842bbe00f761a432f](https://github.com/bounswe/2021SpringGroup8/commit/b4cb76562ca39f50fd1fa98842bbe00f761a432f), [8343f2ce0542f08dc77e867e3b2992b89c0a01cd](https://github.com/bounswe/2021SpringGroup8/commit/8343f2ce0542f08dc77e867e3b2992b89c0a01cd) . Also i reviewed the code and found some areas to improve which are discussed in related [issue](https://github.com/bounswe/2021SpringGroup8/issues/104) in which i discussed with other team members about the possible improvements and problems.
 - Did review Emre Demir's changes to fix home page's style. Related commit can be found [here](https://github.com/bounswe/2021SpringGroup8/commit/8f227c1488fd3039e1ba8248b9b82062bffef3c4)
-
-
+- Did implement the sign up and login page's axios post request functionalities. After the implementation when the users click on sign up and login buttons it will send post requests to backend with the help of axios send direct the user to his/her profile page. Related [issue](https://github.com/bounswe/2021SpringGroup8/issues/115) and 
+[commit](https://github.com/bounswe/2021SpringGroup8/commit/a6dc224964dfd4c593a12ba9e8f17fadbd8cf6bf) here.
+- Did implement welcome page for frontend. Related [issue](https://github.com/bounswe/2021SpringGroup8/issues/115) and 
+[commit](https://github.com/bounswe/2021SpringGroup8/commit/a6dc224964dfd4c593a12ba9e8f17fadbd8cf6bf) here.
+- Did implement navigation bar for frontend. Related [issue](https://github.com/bounswe/2021SpringGroup8/issues/115) and 
+[commit](https://github.com/bounswe/2021SpringGroup8/commit/a6dc224964dfd4c593a12ba9e8f17fadbd8cf6bf) here.
+- Did review the backend code and found out collision of markdown files with the same names in non-case sensitive OS. So I did change the the names appropriately. Related [commit](https://github.com/bounswe/2021SpringGroup8/commit/a6dc224964dfd4c593a12ba9e8f17fadbd8cf6bf) here. 
+- I did inform my teammates about the need for discussion related to deployments options and responsibilities. Related [issue](https://github.com/bounswe/2021SpringGroup8/issues/112) can be found here.
 
 
