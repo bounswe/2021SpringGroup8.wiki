@@ -65,7 +65,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 [commit](https://github.com/bounswe/2021SpringGroup8/commit/a6dc224964dfd4c593a12ba9e8f17fadbd8cf6bf) here.
 - Did implement navigation bar for frontend. Related [issue](https://github.com/bounswe/2021SpringGroup8/issues/115) and 
 [commit](https://github.com/bounswe/2021SpringGroup8/commit/a6dc224964dfd4c593a12ba9e8f17fadbd8cf6bf) here.
-- Did review the backend code and found out collision of markdown files with the same names in non-case sensitive OS. So I did change the the names appropriately. Related [commit](https://github.com/bounswe/2021SpringGroup8/commit/a6dc224964dfd4c593a12ba9e8f17fadbd8cf6bf) here. 
+- Did review the backend code and found out collision of markdown files with the same names in non-case sensitive OS. So I did change the the names appropriately. Related [commit1](https://github.com/bounswe/2021SpringGroup8/commit/59403bd683e4578641e5c18954a9bb74e1b10f98), [commit2](https://github.com/bounswe/2021SpringGroup8/commit/c1d2361cb01c0e74e025a82c0044b075ed63d11a), [commit3](https://github.com/bounswe/2021SpringGroup8/commit/bd0d90b3283e88e4bcef827aea58aae222ba15cd) here. 
 - I did inform my teammates about the need for discussion related to deployments options and responsibilities. Related [issue](https://github.com/bounswe/2021SpringGroup8/issues/112) can be found here.
 
 
