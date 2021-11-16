@@ -55,4 +55,4 @@ Contact me:
 * Worked on cors policy issues and tried to solve this for hours. It couldn'be fixed. Since the backend team did not help to solve the issue, we decided to write our backend server with node.js with Mustafa Can Aydın.
 * Fixed unneccesary fields on signup page and implement the backend integration.
 * Attending weekly meeting with Mustafa Can Aydın and Muhammed Çavuş.
-* Reviewed issues and codes implemented.
+* Reviewed issues and codes implemented. Gave neccessary feedbacks ([Issue](https://github.com/bounswe/2021SpringGroup8/issues/115))
