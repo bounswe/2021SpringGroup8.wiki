@@ -49,3 +49,10 @@ Contact me:
 * Attended to fifth meeting in which I contribute to selection of name of the application and name of the team. Also, deployment process and pipeline extensively discussed. I took part in proposing backend implementation and development plan. 
 * Did reviewed the frontend code for community feed page's frontend implementation. Did gave my feedback in related [issue 1](https://github.com/bounswe/2021SpringGroup8/issues/101), [issue 2](https://github.com/bounswe/2021SpringGroup8/issues/107) and [pull request](https://github.com/bounswe/2021SpringGroup8/pull/105) 
 * Did resolved the conflicts about packages that we use in frontend page with Mustafa Can Aydın. We resolved the conflicts and rewrote the code accordingly and push the changes to master branch. Related commit can be found [here](https://github.com/bounswe/2021SpringGroup8/commit/85530d1e834911b48617edc7dd4e9d5f433938f7)
+
+### Week 5
+* Deployed backend and frontend applications on AWS
+* Worked on cors policy issues and tried to solve this for hours. It couldn'be fixed. Since the backend team did not help to solve the issue, we decided to write our backend server with node.js with Mustafa Can Aydın.
+* Fixed unneccesary fields on signup page and implement the backend integration.
+* Attending weekly meeting with Mustafa Can Aydın and Muhammed Çavuş.
+* Reviewed issues and codes implemented.
