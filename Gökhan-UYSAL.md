@@ -34,6 +34,79 @@
 
 ***
 
+### Week3
+
+***
+
+> Couldn't attend after class lab meeting due to fact that I had meeting with company.
+
+> updated personal wiki page.
+
+> pulled basic server on backend and tried some MongoDB features.
+
+> Rsearched about MongoDB
+
+> created project plan
+
+
+***
+
+### Week4
+
+***
+
+> Attended after class lab meeting.
+
+> updated personal wiki page.
+
+> updated project plan.
+
+> Reviewed Akif Faruk Nane's code and when found bug reported.
+
+> I added Login functionality implementation
+
+> I added Signup functionality implementation
+
+> I added find user functionality implementation
+
+> I added get user preview functionality implementation
+
+> I added create community functionality implementation
+
+> I added subscribe community functionality implementation
+
+> I added Unsubscribe Community functionality Implementation
+
+> I added get all communities functioanlity implementation
+
+> I added get community functioanlity implementation
+
+> I added Delete community functionality implementation
+
+> I added create post functionality implementation
+
+> I added find post functionality implementation
+
+> I added Delete post functionality 
+
+***
+
+### Week5
+
+***
+
+> Attended after class lab meeting.
+
+> updated personal wiki page.
+
+> updated project plan to final version.
+
+> Prepared project plan in Milestone 1.
+
+> Updated RAM in Milestone1.
+
+***
+
 ## 📄 Effort Tracking for CMPE 352
 
 ### Week1
