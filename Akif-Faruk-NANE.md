@@ -36,9 +36,39 @@ I am a computer engineer from CmpE 451 course at Boğaziçi University. I have b
 ## Week 3
 - Attended to the lab.
 - Created Backend project.
-- Created basic server example.
+- Created a basic server example.
 - Signed Up for MongoDB (free registration).
 - Created MongoDB Database & installation and practised code (https://www.w3schools.com/python/python_mongodb_query.asp)
+
+## Week 4
+- Created One Pull Request: Pull Request #114
+- Opened some Issues:
+   - https://github.com/bounswe/2021SpringGroup8/issues/112
+   - https://github.com/bounswe/2021SpringGroup8/issues/92
+- Assigned to many issues:
+   - https://github.com/bounswe/2021SpringGroup8/issues/91
+   - https://github.com/bounswe/2021SpringGroup8/issues/104
+   - https://github.com/bounswe/2021SpringGroup8/issues/109
+   - https://github.com/bounswe/2021SpringGroup8/issues/117
+   - https://github.com/bounswe/2021SpringGroup8/issues/119
+- Implemented many functionalities at backend side
+- Had many meetings with Gökhan whom I am working with in the backend team
+- Reviewed Gökhan’s database code and tested it. If there are bugs, I report them to Gökhan. He fixed them.
+- Created mini-HTML pages to test the backend server.
+- Gökhan and I prepared the backend successfully for the customer meeting as planned.
+- Wrote endpoint documentation for our team. https://github.com/bounswe/2021SpringGroup8/blob/master/backend/Endpoints/Readme.md
+- Wrote documentation for the backend server. https://github.com/bounswe/2021SpringGroup8/blob/master/backend/README.md 
+
+
+## Week 5
+- Prepared Delivery Status Table in Milestone1
+- Wrote Requirements Addressed in this Milestone1.
+- Wrote a paragraph in backend tools section in Milestone1
+- Updated RAM plan in Milestone1
+- Updated my wiki page
+- Opened an issue after the presentation: https://github.com/bounswe/2021SpringGroup8/issues/121
+
+
 
 # Time Tracking for 352
 ## Week 1
