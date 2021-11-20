@@ -67,7 +67,7 @@ I am a computer engineer from CmpE 451 course at Boğaziçi University. I have b
 - Updated RAM plan in Milestone1
 - Updated my wiki page
 - Opened an issue after the presentation: https://github.com/bounswe/2021SpringGroup8/issues/121
-
+- Had a group meeting and many meetings with Gökhan
 
 
 # Time Tracking for 352
