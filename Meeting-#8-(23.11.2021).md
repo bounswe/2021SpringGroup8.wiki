@@ -21,6 +21,7 @@
 
 ## Meeting Notes 
 - General improvements have been discussed. 
+- Project will be integrated fully to backend. It will be tested. 
 - Sign up page will be changed including name and surname on frontend and mobile.
 - Profile page will be created on mobile and frontend. It will include functionalities such as updating the name, surname, city, birthdate, and profile picture. Profile page will show subscribed communities. 
 - App should route to main feed after sign up.
