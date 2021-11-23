@@ -9,7 +9,7 @@
 - [x] Emre Demir
 - [x] Mustafa Can Aydın
 - [ ] Selahaddin Şentop
-- [ ] Mehmet Temizel
+- [x] Mehmet Temizel
 - [x] Muhammet Cavus
 - [x] Gokhan Uysal
 - [ ] Ibrahim Bugra Elmas
