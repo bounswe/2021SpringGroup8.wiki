@@ -52,7 +52,15 @@ Contact me:
 
 ### Week 5
 * Deployed backend and frontend applications on AWS
-* Worked on cors policy issues and tried to solve this for hours. It couldn'be fixed. Since the backend team did not help to solve the issue, we decided to write our backend server with node.js with Mustafa Can Aydın.
+* Worked on cors policy issues and tried to solve this for hours. It couldn'be fixed.
 * Fixed unneccesary fields on signup page and implement the backend integration.
 * Attending weekly meeting with Mustafa Can Aydın and Muhammed Çavuş.
 * Reviewed issues and codes implemented. Gave neccessary feedbacks ([Issue](https://github.com/bounswe/2021SpringGroup8/issues/115))
+
+### Week 6
+* Worked on CORS policy issue and solved on my local computer.( [commit](https://github.com/bounswe/2021SpringGroup8/commit/626dbd7e85a2ceed99c8a4ff8491375bb71745da) )
+* Worked on backend integration on frontend in sign up page and home page. Made a global design so other team members also can use it ([commit](https://github.com/bounswe/2021SpringGroup8/commit/626dbd7e85a2ceed99c8a4ff8491375bb71745da))
+* Worked on home page, added session check mechanism and added communities to sidebar ([commit](https://github.com/bounswe/2021SpringGroup8/commit/626dbd7e85a2ceed99c8a4ff8491375bb71745da))
+* Wrote personal milestone 1
+* Contributed and edited milestone 2
+* Made a meeting with Mustafa Can Aydın to discuss cons on the customer demo and frontend project plan for frontend.
