@@ -16,8 +16,8 @@
 
 
 ## Agenda
-
+- Discussion about last working version of the project. 
 
 
 ## Meeting Notes 
-
+- General improvements have been discussed. 
