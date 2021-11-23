@@ -31,5 +31,6 @@
 - Update function will be implemented for user profiles in backend.
 - Community will not allow users to post without subscription this functionality will be implemented on backend.
 - Bug of double subscription on backend will be fixed.
+- External location apis will be added to backend.
 
 
