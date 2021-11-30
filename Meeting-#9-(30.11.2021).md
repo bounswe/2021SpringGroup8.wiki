@@ -6,12 +6,12 @@
 
 ## Attendees  
 - [ ] Akif Faruk Nane  
-- [ ] Emre Demir
-- [ ] Mustafa Can Aydın
-- [ ] Selahaddin Şentop
+- [x] Emre Demir
+- [x] Mustafa Can Aydın
+- [x] Selahaddin Şentop
 - [ ] Mehmet Temizel
-- [ ] Muhammet Cavus
-- [ ] Gokhan Uysal
+- [x] Muhammet Cavus
+- [x] Gokhan Uysal
 - [ ] Ibrahim Bugra Elmas
 
 
