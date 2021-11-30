@@ -16,10 +16,14 @@
 
 
 ## Agenda
-- 
+- Task allocation
 
 
 ## Meeting Notes 
-
-
+- Emre Demir --> Community post listing and dynamic linking 
+- Emre  Demir --> Subscribe button will be implemented in each community page 
+- Mustafa Can Aydin --> Profile page will include update name, surname, City, birthdate, and profile photo fields.
+- Muhammet Cavus --> Profile page will include update name, surname, City, birthdate, and profile photo fields.
+- Selahaddin Sentop --> Subscribe button will be implemented,  community post listing. 
+- Backend --> External location apis will be added to backend.
 
