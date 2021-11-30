@@ -46,6 +46,8 @@
 * [Meeting #5 (08.11.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%235-(08.11.2021))
 * [Meeting #6 (09.11.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%236-(09.11.2021))
 * [Meeting #7 (15.11.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%237-(15.11.2021))
+- [Meeting #8 (23.11.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%238-(23.11.2021))
+- [Meeting #9 (30.11.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%239-(30.11.2021))
 </details>
 
 ## 💼  Project
