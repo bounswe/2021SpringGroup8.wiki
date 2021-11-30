@@ -25,5 +25,5 @@
 - Mustafa Can Aydin --> Profile page will include update name, surname, City, birthdate, and profile photo fields.
 - Muhammet Cavus --> Profile page will include update name, surname, City, birthdate, and profile photo fields.
 - Selahaddin Sentop --> Subscribe button will be implemented,  community post listing. 
-- Backend --> External location apis will be added to backend.
+- Backend --> External location apis will be added to backend. It should be able to support multiple locations at the same time. It will fetch GPS locations of the given name and show it on the maps. 
 
