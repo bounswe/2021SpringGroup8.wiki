@@ -69,7 +69,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - I did inform my teammates about the need for discussion related to deployments options and responsibilities. Related [issue](https://github.com/bounswe/2021SpringGroup8/issues/112) can be found here.
 
 #### Week 6
-
+- Customer Presentation
 
 #### Week 7
 - Allocated tasks of the week as communicator of the group
