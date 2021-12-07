@@ -82,6 +82,47 @@ Screenshot of the app is here:
 > Type of work : Enhancement and Design
 ***
 
+## Week 4
+
+***
+> Task : Attended the lab
+
+> Duration : 2 hours
+
+> Type of work : Communication 
+***
+
+> Task : Changed SignUp page on Android to implement new inputs to sign up, I added name,surname, birthdate,city and pplink inputs. 
+
+> Duration : 3 hours
+
+> Type of work : Enhancement and Design
+***
+
+## Week 5-6
+
+***
+> Task : Attended the 2 labs
+
+> Duration : 4 hours
+
+> Type of work : Communication 
+***
+
+> Task : With Emre Demir we deployed the backend and frontend to cloud but we faced some problems, [issue of the bug](https://github.com/bounswe/2021SpringGroup8/issues/133) 
+
+> Duration : 1 hour
+
+> Type of work : Deployement
+***
+
+> Task : I implement the maps functionality to app. I used Google Maps and used that to choose locations from user. 
+
+> Duration : 10 hours
+
+> Type of work : Implementation, Design
+***
+
 # TIME TRACKING FOR 352
 ## Week 1
 
