@@ -30,7 +30,7 @@
 - Backend --> Unit tests need to be implemented and before merge into master branch unit tests should be run and accordingly merge should be concluded. Notes: Postponed to next week.
 - Before pull request manual UI test should be made on frontend and mobile. 
 
-#### 
+#### This week's tasks 
 - Backend -->  Unit tests need to be implemented and before merge into master branch unit tests should be run and accordingly merge should be concluded.
 - Emre Demir (Frontend)--> Community pages' improvement: Subscription and post functionalities will be added.
 - Emre Demir (Frontend) --> Home feed post listing
