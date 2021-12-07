@@ -53,7 +53,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Did resolved the conflicts about packages that we use in frontend page with Emre Demir. We resolved the conflicts and rewrote the code accordingly and push the changes to master branch. Related commit can be found [here](https://github.com/bounswe/2021SpringGroup8/commit/85530d1e834911b48617edc7dd4e9d5f433938f7)
 - Did review the mobile improvements and implementations for login and sign up page. Gave my feedback about improvements and questions in a related [issue](https://github.com/bounswe/2021SpringGroup8/issues/96)
 
-#### Week 5
+#### Week 5 
 - Allocated tasks of the week as communicator of the group
 - Created weekly meeting notes for the sixth meeting
 - Gave my feedback for the backend code after i did check it out and saw omitted features that needs implementation. Related issue [here](https://github.com/bounswe/2021SpringGroup8/issues/104)
@@ -68,17 +68,19 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Did review the backend code and found out collision of markdown files with the same names in non-case sensitive OS. So I did change the the names appropriately. Related [commit1](https://github.com/bounswe/2021SpringGroup8/commit/59403bd683e4578641e5c18954a9bb74e1b10f98), [commit2](https://github.com/bounswe/2021SpringGroup8/commit/c1d2361cb01c0e74e025a82c0044b075ed63d11a), [commit3](https://github.com/bounswe/2021SpringGroup8/commit/bd0d90b3283e88e4bcef827aea58aae222ba15cd) here. 
 - I did inform my teammates about the need for discussion related to deployments options and responsibilities. Related [issue](https://github.com/bounswe/2021SpringGroup8/issues/112) can be found here.
 
-#### Week 6
+#### Week 6 (23.11.21  - 16.11.21)
 - Customer Presentation
+- Milestone report's writing with the group members for group report.
+- I did write the individual report for the M1
 
-#### Week 7
+#### Week 7 (30.11.21 - 23.11.21)
 - Allocated tasks of the week as communicator of the group
 - Created weekly meeting notes for the seventh meeting
 - Added the agreed upon team logo for everyone to react easily to Img folder. Related [commit](https://github.com/bounswe/2021SpringGroup8/commit/3e68c04c32826451873c4b61bb1d120ee5a5733e)
 - Completed frontend & Backend integration has been revised. Related issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/128) 
 - Did review and take part in the improvement of sign up page of frontend. Related issue is [here](https://github.com/bounswe/2021SpringGroup8/issues/118) 
 - Made critique of customer presentation with my teammates.  
-#### Week 8
+#### Week 8 (07.12.21 - 30.11.21)
 - Allocated tasks of the week as communicator of the group
 - Created weekly meeting notes for the eighth meeting
 - Work on frontend development : 
