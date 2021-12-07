@@ -69,13 +69,16 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - I did inform my teammates about the need for discussion related to deployments options and responsibilities. Related [issue](https://github.com/bounswe/2021SpringGroup8/issues/112) can be found here.
 
 #### Week 6
+
+
+#### Week 7
 - Allocated tasks of the week as communicator of the group
 - Created weekly meeting notes for the seventh meeting
 - Added the agreed upon team logo for everyone to react easily to Img folder. Related [commit](https://github.com/bounswe/2021SpringGroup8/commit/3e68c04c32826451873c4b61bb1d120ee5a5733e)
 - Completed frontend & Backend integration has been revised. Related issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/128) 
 - Did review and take part in the improvement of sign up page of frontend. Related issue is [here](https://github.com/bounswe/2021SpringGroup8/issues/118) 
 - Made critique of customer presentation with my teammates.  
-#### Week 7
+#### Week 8
 - Allocated tasks of the week as communicator of the group
 - Created weekly meeting notes for the eighth meeting
 - Work on frontend development : 
