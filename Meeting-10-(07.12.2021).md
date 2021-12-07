@@ -41,3 +41,6 @@
 - Muhammed Cavus (Mobile) --> Profile Picture upload, information about the user will be listed.
 - Bugra Elmas (Mobile) --> Home Feed post listing 
 
+
+Notes: App's Name and logo in the login and welcome page should be visible 
+
