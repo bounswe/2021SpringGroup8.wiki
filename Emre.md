@@ -64,3 +64,11 @@ Contact me:
 * Wrote personal milestone 1
 * Contributed and edited milestone 2
 * Made a meeting with Mustafa Can Aydın to discuss cons on the customer demo and frontend project plan for frontend.
+
+### Week 7
+* Backend integration for sign up is implemented ([commit](https://github.com/bounswe/2021SpringGroup8/commit/626dbd7e85a2ceed99c8a4ff8491375bb71745da))
+* Worked on signup page and fixed some user experience ([commit](https://github.com/bounswe/2021SpringGroup8/commit/626dbd7e85a2ceed99c8a4ff8491375bb71745da))
+* Created related issue regarding above ([issue](https://github.com/bounswe/2021SpringGroup8/issues/128))
+* Worked on home feed sidebar ([commit](https://github.com/bounswe/2021SpringGroup8/commit/626dbd7e85a2ceed99c8a4ff8491375bb71745da))
+* Register token issue is created ([issue](https://github.com/bounswe/2021SpringGroup8/issues/122))
+* Team logo problem issue created ([issue](https://github.com/bounswe/2021SpringGroup8/issues/123))
