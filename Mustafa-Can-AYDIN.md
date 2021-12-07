@@ -71,8 +71,10 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 #### Week 6
 - Allocated tasks of the week as communicator of the group
 - Created weekly meeting notes for the seventh meeting
-
-
+- Added the agreed upon team logo for everyone to react easily to Img folder. Related [commit](https://github.com/bounswe/2021SpringGroup8/commit/3e68c04c32826451873c4b61bb1d120ee5a5733e)
+- Completed frontend & Backend integration has been revised. Related issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/128) 
+- Did review and take part in the improvement of sign up page of frontend. Related issue is [here](https://github.com/bounswe/2021SpringGroup8/issues/118) 
+- Made critique of customer presentation with my teammates.  
 #### Week 7
 - Allocated tasks of the week as communicator of the group
 - Created weekly meeting notes for the eighth meeting
@@ -82,3 +84,4 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
   - Implemented a new profile page which show user's relevant information such as name, surname, username, email, city, birthdate. Also, implemented a navigation bar in user's profile which includes username of the currently logged in user and log out button.
 - Above-mentioned development related [commit](https://github.com/bounswe/2021SpringGroup8/pull/135/commits/fe3842194ff4ed3d86c2d49b1ccbf65450a7be8b) , [pull request](https://github.com/bounswe/2021SpringGroup8/pull/135), [issue1](https://github.com/bounswe/2021SpringGroup8/issues/130) , [issue2](https://github.com/bounswe/2021SpringGroup8/issues/134)
 - Solved the communication problem which existed in the deployed application between frontend and backend. After I solved the problem I deployed latest version of the application to AWS EC2 instance and informed my teammates in the [issue](https://github.com/bounswe/2021SpringGroup8/issues/133) about the solution of the problem. 
+- Informed teammates about improvements on the frontend, and addressed their concerns about past problems that the frontend had. Relevant issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/121)
