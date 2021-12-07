@@ -68,4 +68,17 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Did review the backend code and found out collision of markdown files with the same names in non-case sensitive OS. So I did change the the names appropriately. Related [commit1](https://github.com/bounswe/2021SpringGroup8/commit/59403bd683e4578641e5c18954a9bb74e1b10f98), [commit2](https://github.com/bounswe/2021SpringGroup8/commit/c1d2361cb01c0e74e025a82c0044b075ed63d11a), [commit3](https://github.com/bounswe/2021SpringGroup8/commit/bd0d90b3283e88e4bcef827aea58aae222ba15cd) here. 
 - I did inform my teammates about the need for discussion related to deployments options and responsibilities. Related [issue](https://github.com/bounswe/2021SpringGroup8/issues/112) can be found here.
 
+#### Week 6
+- Allocated tasks of the week as communicator of the group
+- Created weekly meeting notes for the seventh meeting
 
+
+#### Week 7
+- Allocated tasks of the week as communicator of the group
+- Created weekly meeting notes for the eighth meeting
+- Work on frontend development : 
+  - Improved login functionality for frontend so as to hold information of the logged in user in the browsers cache.
+  - Implemented log out functionality for frontend which enables users to log in with multiple accounts.
+  - Implemented a new profile page which show user's relevant information such as name, surname, username, email, city, birthdate. Also, implemented a navigation bar in user's profile which includes username of the currently logged in user and log out button.
+- Above-mentioned development related [commit](https://github.com/bounswe/2021SpringGroup8/pull/135/commits/fe3842194ff4ed3d86c2d49b1ccbf65450a7be8b) , [pull request](https://github.com/bounswe/2021SpringGroup8/pull/135), [issue1](https://github.com/bounswe/2021SpringGroup8/issues/130) , [issue2](https://github.com/bounswe/2021SpringGroup8/issues/134)
+- Solved the communication problem which existed in the deployed application between frontend and backend. After I solved the problem I deployed latest version of the application to AWS EC2 instance and informed my teammates in the [issue](https://github.com/bounswe/2021SpringGroup8/issues/133) about the solution of the problem. 
