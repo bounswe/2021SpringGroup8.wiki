@@ -30,7 +30,7 @@
 - [Meeting #7 (15.11.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%237-(15.11.2021))
 - [Meeting #8 (23.11.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%238-(23.11.2021))
 - [Meeting #9 (30.11.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%239-(30.11.2021))
-- [Meeting #10 (07.12.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%240-(07.12.2021))
+- [Meeting #10 (07.12.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-10-(07.12.2021))
 ## 📝 352 Meeting Notes
 - [Meeting #1 (27.03.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231-(27.03.2021))
 - [Meeting #2 (03.04.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%232)
