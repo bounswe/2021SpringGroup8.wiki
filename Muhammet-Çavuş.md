@@ -150,7 +150,7 @@ Screenshot of the app is here:
 > Type of work : Communication 
 ***
 
-> Task : I finished to work on Google Maps functionality on Android app. I added markers and made marker draggable across map. 
+> Task : I finished to work on Google Maps functionality on Android app. I added markers and made marker draggable across map. [Related Issue](https://github.com/bounswe/2021SpringGroup8/issues/136)
 
 > Duration : 4 hour
 
@@ -168,7 +168,7 @@ Screenshot of the app is here:
 ***
 
 > Task : I improved the communities page on mobile app. I connected them to server, now it has real data. Also, a user can create
-new community in that page with dialog screen.
+new community in that page with dialog screen. Details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/139)
 
 > Duration : 4 hour
 
