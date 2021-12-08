@@ -99,29 +99,113 @@ Screenshot of the app is here:
 > Type of work : Enhancement and Design
 ***
 
-## Week 5-6
+## Week 5
 
 ***
-> Task : Attended the 2 labs
+> Task : Attended the lab
 
-> Duration : 4 hours
+> Duration : 2 hours
 
 > Type of work : Communication 
 ***
 
-> Task : With Emre Demir we deployed the backend and frontend to cloud but we faced some problems, [issue of the bug](https://github.com/bounswe/2021SpringGroup8/issues/133) 
+> Task : I implemented Communities Page activity on mobile app, and tested it with mocked data.
 
-> Duration : 1 hour
-
-> Type of work : Deployement
-***
-
-> Task : I implement the maps functionality to app. I used Google Maps and used that to choose locations from user. 
-
-> Duration : 10 hours
+> Duration : 3 hour
 
 > Type of work : Implementation, Design
 ***
+
+> Task : I tried to implement the maps functionality to app. I used Google Maps and used that to choose locations from user. 
+
+> Duration : 4 hours
+
+> Type of work : Implementation, Design
+***
+
+## Week 6
+
+***
+> Task : Attended the lab
+
+> Duration : 2 hours
+
+> Type of work : Communication 
+***
+
+> Task : I continued to work on Google Maps functionality on Android app. I added search bar on the app so that a user can search a place. 
+
+> Duration : 4 hour
+
+> Type of work : Implementation, Feature
+***
+
+## Week 7
+
+***
+> Task : Attended the lab
+
+> Duration : 2 hours
+
+> Type of work : Communication 
+***
+
+> Task : I finished to work on Google Maps functionality on Android app. I added markers and made marker draggable across map. 
+
+> Duration : 4 hour
+
+> Type of work : Implementation, Feature
+***
+
+## Week 8
+
+***
+> Task : Attended the lab
+
+> Duration : 2 hours
+
+> Type of work : Communication 
+***
+
+> Task : I improved the communities page on mobile app. I connected them to server, now it has real data. Also, a user can create
+new community in that page with dialog screen.
+
+> Duration : 4 hour
+
+> Type of work : Implementation, Feature
+***
+
+> Task : Mustafa Can Aydın showed us how to prettify our commits with commit templates.
+
+> Duration : 1 hour
+
+> Type of work : Design
+***
+
+## Week 9
+
+***
+> Task : Attended the lab
+
+> Duration : 2 hours
+
+> Type of work : Communication 
+***
+
+> Task : I added a button on every community in Communities page, so that a user can go inside of a community. For now only title, description and creator of community is visivle but in future in that page all posts specific with that community will be listed. It took me a lot of time to arrange a dynamic page, so that single page represents different concents every time it opened.
+
+> Duration : 5 hour
+
+> Type of work : Implementation, Feature, Design
+***
+
+> Task : I implemented home page for android app. Further details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/142)
+
+> Duration : 2 hour
+
+> Type of work : Implementation, Feature, Design
+***
+
 
 # TIME TRACKING FOR 352
 ## Week 1
