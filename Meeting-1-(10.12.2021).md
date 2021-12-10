@@ -12,10 +12,11 @@
 
 
 ## Agenda
-
+- Discussion about frontend's project structure 
 
 
 ## Meeting Notes 
+- Redux structure of the project explained
 
 
 #### This week's tasks 
