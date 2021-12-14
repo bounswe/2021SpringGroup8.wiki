@@ -239,7 +239,7 @@ new community in that page with dialog screen. Details are in that [issue](https
 
 > Task : I designed my code so that my other mobile teammate, Selahaddin Şentop, can continue from there to implement some functionlities. Further informations are in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/cd103999b9911fd0d6d97b84592b23000a8a083e)
 
-> Duration : 4 hour
+> Duration : 1 hour
 
 > Type of work : Improvement, Revision
 ***
