@@ -44,15 +44,52 @@ Hi, I'm Mehmet. I'm a senior computer engineering student at Boğaziçi Universi
 * Generated and edited my personal wiki page.
 * Understood the revision of non-functional requirements.
 * Examined the repository of my old team.
-* Added a member list for an issue.
+* Added a member list for an [issue](https://github.com/bounswe/2021SpringGroup8/issues/74).
 
 ## Week2
 
 * Attended the meeting.
-* Generated an issue about my task.
+* Generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/90) about my task.
 * Updated my personal wiki page.
 
 ## Week3
 
 * Revised and corrected some meeting notes.
 * Updated my personal wiki page.
+
+## Week4
+
+* Attended the meeting.
+* Researched some documents and videos about the implementation of navigation bar.
+* Looked at some topics about git branches.
+
+## Week5
+
+* Attended the meeting.
+
+## Week6
+
+* Attended the meeting.
+* Wrote individual milestone 1.
+* Wrote some part of the group milestone 1.
+
+## Week7
+
+* Attended the meeting.
+* Superficially revised a commit.
+
+## Week8
+
+* Attended the meeting.
+* Researched redux tutorials again to contribute to my team(frontend team).
+
+## Week9
+
+* Attended the meeting.
+* Commented about new logo design. 
+
+## Week10
+
+* Attended the meeting.
+* Updated my personal wiki page.
+* I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/161) to update my personal wiki page.
