@@ -195,6 +195,63 @@ new community in that page with dialog screen. Details are in that [issue](https
 
 > Type of work : Implementation, Feature, Design
 ***
+## Week 9
+
+***
+> Task : Attended the lab
+
+> Duration : 2 hours
+
+> Type of work : Communication 
+***
+
+
+> Task : I implemented profile page for android app. Now after login, a user can go see infos. And a user can see his/her location when he signed up. Further details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/142)
+
+> Duration : 4 hour
+
+> Type of work : Implementation, Feature, Design
+***
+> Task : I designed a logo for our app and set it as our new logo. Further information is in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/144)
+> Duration : 1 hour
+
+> Type of work : Design
+***
+
+> Task : With Mustafa Can Aydın we set a meeting and compared mobile and web applications of our programs. Further informations are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/149) 
+> Duration : 2 hour
+
+> Type of work : Communication
+***
+> Task : Backend updated some of functionalities. So I re-designed my code to make it compatible. Further informations are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/150)  and in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/18afcb6e4dbba9c92faac09a64de7e91e293ffe4)
+
+> Duration : 2 hour
+
+> Type of work : Improvement, Revision
+***
+
+> Task : Create Data Types functionality is implemented for mobile app. Further informations are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/151) and in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/cd103999b9911fd0d6d97b84592b23000a8a083e)
+
+> Duration : 4 hour
+
+> Type of work : Improvement, Revision
+***
+
+> Task : I designed my code so that my other mobile teammate, Selahaddin Şentop, can continue from there to implement some functionlities. Further informations are in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/cd103999b9911fd0d6d97b84592b23000a8a083e)
+
+> Duration : 4 hour
+
+> Type of work : Improvement, Revision
+***
+
+> Task : Set a meeting with Selahaddin Şentop to make our codes compatbile. We reviewd his code and merged it with mine. Further info is in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/155)
+
+> Duration : 4 hour
+
+> Type of work : Improvement, Revision
+***
+
+
 
 
 # TIME TRACKING FOR 352
