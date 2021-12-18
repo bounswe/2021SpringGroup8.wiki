@@ -69,6 +69,17 @@ I am a computer engineer from CmpE 451 course at Boğaziçi University. I have b
 - Opened an issue after the presentation: https://github.com/bounswe/2021SpringGroup8/issues/121
 - Had a group meeting and many meetings with Gökhan
 
+## Week 6 - X
+- Attended lab meetings, followed the plan while implementing the backend side.
+- Fixed bugs at backend side (Backend Tasks · Issue #124 · bounswe/2021SpringGroup8 (github.com)).
+- Implemented data type.
+- Changed create post endpoint.
+- Implemented data fields such as bool, int, location (for maps), string.
+- Changed city field to location field in user profile. Now, a user profile can contain a location object with real word coordinates. This is optional field for users.
+- Updated signup endpoint.
+- Updated update profile endpoint.
+- Prepared most of the backend side paragraphs in milestone 2.
+
 
 # Time Tracking for 352
 ## Week 1
