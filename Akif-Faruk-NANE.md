@@ -74,7 +74,7 @@ I am a computer engineer from CmpE 451 course at Boğaziçi University. I have b
 - Fixed bugs at backend side (Backend Tasks · Issue #124 · bounswe/2021SpringGroup8 (github.com)).
 - Implemented data type.
 - Changed create post endpoint.
-- Implemented data fields such as bool, int, location (for maps), string.
+- Implemented data fields such as bool, int, location (for maps), string, datetime.
 - Changed city field to location field in user profile. Now, a user profile can contain a location object with real word coordinates. This is optional field for users.
 - Updated signup endpoint.
 - Updated update profile endpoint.
