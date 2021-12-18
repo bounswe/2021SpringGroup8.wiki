@@ -43,6 +43,34 @@ Here are some links to see some of my previous works and contact me:
 * Created issues for [community page creation](https://github.com/bounswe/2021SpringGroup8/issues/110) and [mobile team coordination](https://github.com/bounswe/2021SpringGroup8/issues/111).
 * Downloaded Android Studio and started to work on it.
 
+## Week 6
+
+* Attended the team meeting for Milestone I.
+* Worked on my tasks for the milestone.
+* Reviewed the implementations on mobile part and started to work on them.
+
+## Week 7
+
+* Since I could not contribute to the mobile application development in regard to implementation, I worked on the current state of the implementation for the week.
+* Reviewed the feedbacks of our and other teams' costumer demos.
+
+## Week 8
+
+* Attended the team meeting.
+* Created the [issue](https://github.com/bounswe/2021SpringGroup8/issues/132) for the implementation tasks that I got assigned to.
+* Started working on my tasks while also keeping the application up-to-date.
+
+## Week 9
+
+* Attended the team meeting.
+* Created the [issue](https://github.com/bounswe/2021SpringGroup8/issues/155) to request a review for my updates on the mobile app.
+* Had hours of multiple meetings as mobile team to complete the tasks that we were scheduled to complete.
+* Created the following features:
+  - listing the posts in a community
+  - subscribing to a community
+  - viewing inside of a post while displaying its fields
+  - adding menu bar to all pages to provide returning to home page
+
 ## 📄 Effort Tracking for CMPE 352
 
 ## Week 1
