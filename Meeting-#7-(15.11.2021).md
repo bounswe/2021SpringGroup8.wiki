@@ -1,6 +1,6 @@
 ## Meeting Notes 
 ## Details
-📆 Date: 09.11.2021  
+📆 Date: 15.11.2021  
 🕣 Time : 15:00-17:00
 💻 Platform: Zoom
 
