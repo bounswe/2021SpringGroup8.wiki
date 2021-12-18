@@ -107,6 +107,72 @@
 
 ***
 
+### Week6
+
+***
+
+> Attended after class lab meeting.
+
+> Had meeting with backendTeam(With Akif Faruk Nane).
+
+> fixed bug on updateUser function in database.
+
+> changed the user preview as we decided in meeting.
+
+> fixed bugs in signin and signup functions as well as findUser function no longer returns password of user .
+
+> Added is_sunscribed function to database to check if the user already subscribed or not.
+
+***
+
+### Week7
+
+***
+
+> Attended after class lab meeting.
+
+> Prepared project plan according to lab meeting.
+
+> At this week I was so busy at my work and projects.
+
+***
+
+### Week8
+
+***
+
+> Attended after class lab meeting.
+
+> Attended backend team meeting(with Akif Faruk Nane).
+
+> updated project plan according to meetings.
+
+> Added dataType functionality to database.
+
+> Changed post architecture to creat post with datatype fields.
+
+> Fixed some bugs about dataType and creating post.
+
+> checked wheter the geolocation is working in database or not without changing anything in code(and it works).
+
+> filled database with some communities, users, datatypes and posts.
+
+***
+
+### Week9
+
+***
+
+> Attended customer meetings.
+
+> updated personal wiki page.
+
+> Prepeared some part of group Milestone2 report(example api calls part, status of requirements parts and etc..).
+
+> Prepeared Individual report.
+
+***
+
 ## 📄 Effort Tracking for CMPE 352
 
 ### Week1
