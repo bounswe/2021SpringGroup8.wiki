@@ -75,14 +75,14 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 
 #### Week 7 (30.11.21 - 23.11.21)
 - Allocated tasks of the week as communicator of the group
-- Created weekly meeting notes for the seventh meeting
+- Created weekly meeting notes for the eigth meeting. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%238-(23.11.2021))
 - Added the agreed upon team logo for everyone to react easily to Img folder. Related [commit](https://github.com/bounswe/2021SpringGroup8/commit/3e68c04c32826451873c4b61bb1d120ee5a5733e)
 - Completed frontend & Backend integration has been revised. Related issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/128) 
 - Did review and take part in the improvement of sign up page of frontend. Related issue is [here](https://github.com/bounswe/2021SpringGroup8/issues/118) 
 - Made critique of customer presentation with my teammates.  
 #### Week 8 (07.12.21 - 30.11.21)
 - Allocated tasks of the week as communicator of the group
-- Created weekly meeting notes for the eighth meeting
+- Created weekly meeting notes for the ninth meeting. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%239-(30.11.2021))
 - Work on frontend development : 
   - Improved login functionality for frontend so as to hold information of the logged in user in the browsers cache.
   - Implemented log out functionality for frontend which enables users to log in with multiple accounts.
@@ -99,6 +99,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Some color changes, image resizing, and concealing of the field that are only relevant during development has been made for the welcome page, and profile page of the frontend. Related [commit](https://github.com/bounswe/2021SpringGroup8/commit/d82552618c627f69e6ae328e36c4f6164898c94c). 
 - Implemented the a button to route from profile to the community page. Its previous implementation had bugs causing button to not work when I initially implement it. In this iteration I have solved the bug and implemented functionality correctly. Related commit can be found [here](https://github.com/bounswe/2021SpringGroup8/commit/2110cd45ac0ddf994120a6c77d89cf8f7347e643).
 - Implemented community creation functionality from profile page. Related commit can be found [here](https://github.com/bounswe/2021SpringGroup8/tree/Frontend/Create-community-profile-page). 
+- I did create meeting notes for 10th meeting. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-10-(07.12.2021))
 #### Week 10 [21.12.2021 - 14.12.2021] 
 - Organized M2 milestone group report's writing process by allocating task and creating a google docs for the group. I did lead the meeting we had in 16.12.2021 and allocated tasks to each member of the group.  
 - I wrote individual report for Milestone 2. 
