@@ -92,5 +92,5 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Informed teammates about improvements on the frontend, and addressed their concerns about past problems that the frontend had. Relevant issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/121)
 - Merged frontend implementations with Emre Demir in a meeting we had. Related pull request can be found [here](https://github.com/bounswe/2021SpringGroup8/pull/137)
 
-#### Week 9 
+#### Week 9 [14.12.2021 - 07.12.2021] 
 - Muhammed Cavus and I made a meeting about the mobile and frontend applications' design principles and discussed possible improvements. Meeting [notes](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-11-(11.12.2021)) and related issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/149)
