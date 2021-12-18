@@ -157,6 +157,8 @@
 
 > filled database with some communities, users, datatypes and posts.
 
+> Revied backend server codes(Akif Faruk Nane's codes).
+
 ***
 
 ### Week9
