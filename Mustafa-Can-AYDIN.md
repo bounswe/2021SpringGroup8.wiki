@@ -94,3 +94,15 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 
 #### Week 9 [14.12.2021 - 07.12.2021] 
 - Muhammed Cavus and I made a meeting about the mobile and frontend applications' design principles and discussed possible improvements. Meeting [notes](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-11-(11.12.2021)) and related issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/149)
+- Updated the welcome page of the application with enhanced navigation bar, main body which includes description about the app and logo of the application along with encouragement to join to user base of the app, and footer for the detailed information to be found by the visitors. Related [commit](https://github.com/bounswe/2021SpringGroup8/commit/4f73dbc12a7508725c6f5ff2dbe5555b3009215e) [issue](https://github.com/bounswe/2021SpringGroup8/issues/147) , and [pull request](https://github.com/bounswe/2021SpringGroup8/pull/159)
+- Some color changes, image resizing, and concealing of the field that are only relevant during development has been made for the welcome page, and profile page of the frontend. Related [commit](https://github.com/bounswe/2021SpringGroup8/commit/d82552618c627f69e6ae328e36c4f6164898c94c). 
+- Implemented the a button to route from profile to the community page. Its previous implementation had bugs causing button to not work when I initially implement it. In this iteration I have solved the bug and implemented functionality correctly. Related commit can be found [here](https://github.com/bounswe/2021SpringGroup8/commit/2110cd45ac0ddf994120a6c77d89cf8f7347e643).
+- Implemented community creation functionality from profile page. Related commit can be found [here](https://github.com/bounswe/2021SpringGroup8/tree/Frontend/Create-community-profile-page). 
+#### Week 10 [21.12.2021 - 14.12.2021] 
+- Organized M2 milestone group report's writing process by allocating task and creating a google docs for the group. I did lead the meeting we had in 16.12.2021 and allocated tasks to each member of the group.  
+- I wrote individual report for Milestone 2. 
+- I wrote parts of the group report for Milestone 2. 
+-
+-
+-
+-
