@@ -100,3 +100,6 @@ Contact me:
 * Community data type creation is implemented ([related issue](https://github.com/bounswe/2021SpringGroup8/issues/164)) ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/efea3aec187da54eb15d3f1fa33fd61030375533)) 
 * Community post creation is implemented ([related issue](https://github.com/bounswe/2021SpringGroup8/issues/165)) ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/4c708e631744d792f9a63bcf8b6cc38b9597f68f)) 
 * Pull request for the implementations stated above ([pull request](https://github.com/bounswe/2021SpringGroup8/pull/158))
+* Attended customer demo meeting
+* Shared and allocated tasks between my teammates
+* Updated personal wiki page
