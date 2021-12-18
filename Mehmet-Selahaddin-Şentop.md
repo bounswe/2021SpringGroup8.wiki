@@ -70,7 +70,8 @@ Here are some links to see some of my previous works and contact me:
   - subscribing to a community
   - viewing inside of a post while displaying its fields
   - adding menu bar to all pages to provide returning to home page
-
+* Created the [pull request](https://github.com/bounswe/2021SpringGroup8/pull/157) to merge my changes in the app with the master branch.
+* Merged the [pull request](https://github.com/bounswe/2021SpringGroup8/pull/153) with the master branch after reviewing it.
 ## 📄 Effort Tracking for CMPE 352
 
 ## Week 1
