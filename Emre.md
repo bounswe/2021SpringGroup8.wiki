@@ -50,14 +50,14 @@ Contact me:
 * Did reviewed the frontend code for community feed page's frontend implementation. Did gave my feedback in related [issue 1](https://github.com/bounswe/2021SpringGroup8/issues/101), [issue 2](https://github.com/bounswe/2021SpringGroup8/issues/107) and [pull request](https://github.com/bounswe/2021SpringGroup8/pull/105) 
 * Did resolved the conflicts about packages that we use in frontend page with Mustafa Can Aydın. We resolved the conflicts and rewrote the code accordingly and push the changes to master branch. Related commit can be found [here](https://github.com/bounswe/2021SpringGroup8/commit/85530d1e834911b48617edc7dd4e9d5f433938f7)
 
-### Week 5
+#### Week 5
 * Deployed backend and frontend applications on AWS
 * Worked on cors policy issues and tried to solve this for hours. It couldn'be fixed.
 * Fixed unneccesary fields on signup page and implement the backend integration.
 * Attending weekly meeting with Mustafa Can Aydın and Muhammed Çavuş.
 * Reviewed issues and codes implemented. Gave neccessary feedbacks ([Issue](https://github.com/bounswe/2021SpringGroup8/issues/115))
 
-### Week 6
+#### Week 6
 * Worked on CORS policy issue and solved on my local computer.( [commit](https://github.com/bounswe/2021SpringGroup8/commit/626dbd7e85a2ceed99c8a4ff8491375bb71745da) )
 * Worked on backend integration on frontend in sign up page and home page. Made a global design so other team members also can use it ([commit](https://github.com/bounswe/2021SpringGroup8/commit/626dbd7e85a2ceed99c8a4ff8491375bb71745da))
 * Worked on home page, added session check mechanism and added communities to sidebar ([commit](https://github.com/bounswe/2021SpringGroup8/commit/626dbd7e85a2ceed99c8a4ff8491375bb71745da))
@@ -65,10 +65,38 @@ Contact me:
 * Contributed and edited milestone 2
 * Made a meeting with Mustafa Can Aydın to discuss cons on the customer demo and frontend project plan for frontend.
 
-### Week 7
+#### Week 7
 * Backend integration for sign up is implemented ([commit](https://github.com/bounswe/2021SpringGroup8/commit/626dbd7e85a2ceed99c8a4ff8491375bb71745da))
 * Worked on signup page and fixed some user experience ([commit](https://github.com/bounswe/2021SpringGroup8/commit/626dbd7e85a2ceed99c8a4ff8491375bb71745da))
 * Created related issue regarding above ([issue](https://github.com/bounswe/2021SpringGroup8/issues/128))
 * Worked on home feed sidebar ([commit](https://github.com/bounswe/2021SpringGroup8/commit/626dbd7e85a2ceed99c8a4ff8491375bb71745da))
 * Register token issue is created ([issue](https://github.com/bounswe/2021SpringGroup8/issues/122))
 * Team logo problem issue created ([issue](https://github.com/bounswe/2021SpringGroup8/issues/123))
+
+#### Week 8 
+* Communities Page is implemented ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/5d36ad236bd178dec148b40d028d829301ba31d1))
+* Attended meetings
+* Fixed bugs
+* Above related issues ([related issue](https://github.com/bounswe/2021SpringGroup8/issues/129))
+
+#### Week 9
+* Deployed the backend and frontend applications to the cloud with Muhammet Cavus ([related issue](https://github.com/bounswe/2021SpringGroup8/issues/133))
+* Community details page is partially implemented([related commit](https://github.com/bounswe/2021SpringGroup8/commit/c0d9ce6954b995e48108f854db725053aa79f9ec)) 
+* Attended meetings
+* Updated wiki page
+
+#### Week 10
+* Community details page is implemented including subscribing a community show community details with styled design ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/f54b7ac828a6c2e99ff9fb1b22794ca1868fa90d)) ([related issue](https://github.com/bounswe/2021SpringGroup8/issues/138))
+* Pull request is created regarding community page and its functions ([pull request](https://github.com/bounswe/2021SpringGroup8/pull/137))
+* Reviewed profile and logout pull request ([pull request](https://github.com/bounswe/2021SpringGroup8/pull/135))
+* Attended meetings 
+* Showed appropriate way to code in react to the frontend team
+
+#### Week 11 
+
+* Reviewed pull request #148 ([pull request](https://github.com/bounswe/2021SpringGroup8/pull/148))
+* Leave a good mark on new logo issue ([related issue](https://github.com/bounswe/2021SpringGroup8/issues/144))
+* Community posts dynamically rendering is implemented ([related issue](https://github.com/bounswe/2021SpringGroup8/issues/163)) ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/01be725602c35c11c07b6fbd4f8df9080588ee37)) 
+* Community data type creation is implemented ([related issue](https://github.com/bounswe/2021SpringGroup8/issues/164)) ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/efea3aec187da54eb15d3f1fa33fd61030375533)) 
+* Community post creation is implemented ([related issue](https://github.com/bounswe/2021SpringGroup8/issues/165)) ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/4c708e631744d792f9a63bcf8b6cc38b9597f68f)) 
+* Pull request for the implementations stated above ([pull request](https://github.com/bounswe/2021SpringGroup8/pull/158))
