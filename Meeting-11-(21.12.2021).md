@@ -36,8 +36,8 @@
 - Dynamic Resizing of the screen will be tested and available screen sizes will be provided (Mustafa)
 - Edit profile will be implemented (Mustafa)
 - Search functionality will be implemented(Mehmet)
-
-
+- My communities & Subscribed communities (Mustafa)
+- Test (Mustafa)
 
 #### Backend
 - Filter, search, tagging functionality
@@ -46,11 +46,13 @@
 
 #### Mobile
 - System Requirements need to be written 
-- Community, Posts, Profile, Feed, Welcome Pages' Design
+- Community, Posts, Profile, Feed, Welcome Pages' Designs will be reviewed 
 - Dynamic Resizing of the screen will be tested and available screen sizes will be provided
 - Installation instructions need to be added to wiki
-- Create post and view posts will be implemented
-- Edit profile will be implemented 
-- Search functionality will be implemented
+- Create post and view posts will be implemented (Selehaddin) 
+- Edit profile will be implemented (Cavus)
+- Search functionality will be implemented. (Posts & Communities) (Cavus)
+- My communities & Subscribed communities 
+- Testing ()
 
 
