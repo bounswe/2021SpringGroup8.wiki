@@ -49,10 +49,10 @@
 - Community, Posts, Profile, Feed, Welcome Pages' Designs will be reviewed 
 - Dynamic Resizing of the screen will be tested and available screen sizes will be provided
 - Installation instructions need to be added to wiki
-- Create post and view posts will be implemented (Selehaddin) 
+- Create post and view posts will be implemented (Selahaddin) 
 - Edit profile will be implemented (Cavus)
 - Search functionality will be implemented. (Posts & Communities) (Cavus)
-- My communities & Subscribed communities 
+- My communities & Subscribed communities (Selahaddin)
 - Testing ()
 
 
