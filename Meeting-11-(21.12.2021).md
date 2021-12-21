@@ -20,6 +20,11 @@
 - Tests for the application
 - Mobile & Frontend Design Integration
 - Editing requirements according to end product that we are planning to release
+- Search
+  * Community names and descriptions' search
+  * Posts names, descriptions, data types' search
+  * Data types will be filtered
+  
 
 ## Meeting Notes 
 
@@ -32,6 +37,7 @@
 - Edit profile will be implemented 
 
 #### Backend
+- Filter, search, tagging functionality
 - Profile picture upload functionality
 
 
