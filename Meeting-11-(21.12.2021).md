@@ -17,6 +17,29 @@
 
 ## Agenda
 - Task allocation
-
+- Tests for the application
+- Mobile & Frontend Design Integration
+- Editing requirements according to end product that we are planning to release
 
 ## Meeting Notes 
+
+
+#### Frontend 
+- Map will be implemented 
+- Community, Posts, Profile, Feed, Welcome Pages' Design
+- System Requirements need to be written 
+- Dynamic Resizing of the screen will be tested and available screen sizes will be provided
+- Edit profile will be implemented 
+
+#### Backend
+- Profile picture upload functionality
+
+
+#### Mobile
+- System Requirements need to be written 
+- Community, Posts, Profile, Feed, Welcome Pages' Design
+- Dynamic Resizing of the screen will be tested and available screen sizes will be provided
+- Installation instructions need to be added to wiki
+- Create post and view posts will be implemented
+- Edit profile will be implemented 
+
