@@ -30,11 +30,14 @@
 
 
 #### Frontend 
-- Map will be implemented 
-- Community, Posts, Profile, Feed, Welcome Pages' Design
-- System Requirements need to be written 
-- Dynamic Resizing of the screen will be tested and available screen sizes will be provided
-- Edit profile will be implemented 
+- Map will be implemented (Emre)
+- Community, Posts, Profile, Feed, Welcome Pages' Design (Mustafa)
+- System Requirements need to be written (Mustafa)
+- Dynamic Resizing of the screen will be tested and available screen sizes will be provided (Mustafa)
+- Edit profile will be implemented (Mustafa)
+- Search functionality will be implemented(Mehmet)
+
+
 
 #### Backend
 - Filter, search, tagging functionality
@@ -48,4 +51,6 @@
 - Installation instructions need to be added to wiki
 - Create post and view posts will be implemented
 - Edit profile will be implemented 
+- Search functionality will be implemented
+
 
