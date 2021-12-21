@@ -8,7 +8,7 @@
 - [x] Akif Faruk Nane  
 - [x] Emre Demir
 - [x] Mustafa Can Aydın
-- [ ] Selahaddin Şentop
+- [x] Selahaddin Şentop
 - [x] Mehmet Temizel
 - [ ] Muhammet Cavus
 - [x] Gokhan Uysal
