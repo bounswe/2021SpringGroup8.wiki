@@ -111,5 +111,5 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - I did review implementation data type creation for the posts that the users can send in a community. The issue in which I write my response and includes the commit that I review can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/164)
 - I tested and reviewed the implementation of post creation functionality for frontend. I did write the future improvements and the results of my tests in the issue which asks for the review of the implementation. Mentioned issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/165)
 #### Week 11 [28.12.2021 - 21.12.2021]
--  
+-  Has written the meeting notes for [meeting #11](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-11-(21.12.2021)) . 
  
