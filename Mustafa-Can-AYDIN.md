@@ -11,7 +11,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 
 ### Time-tracking for Cmpe451
 
-#### Week 1
+#### Week 1 [12.10.2021 - 18.10.2021] 
 
 - Allocated tasks of the week as communicator of the group
 - Updated my personal wiki page
@@ -19,7 +19,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Created weekly meeting notes for the first week
 - Reviewed functional user requirements wiki page's update.
 
-#### Week 2
+#### Week 2 [19.10.2021 - 26.10.2021]
 
 - Allocated tasks of the week as communicator of the group
 - Updated my personal wiki page
@@ -30,7 +30,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Studied react to use in the frontend development of the web application
 - Updated on the non functional requirements have been reviewed. 
 
-#### Week 3
+#### Week 3 [26.10.2021 - 02.11.2021]
 
 - Allocated tasks of the week as communicator of the group
 - Created weekly meeting notes for the third week
@@ -40,7 +40,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Created login page using react and committed my code for the review of the frontend team. 
 - Reviewed the code of the frontend teammate which included the sign up page for the application.
 
-#### Week 4 
+#### Week 4 [02.11.2021 - 09.11.2021] 
 - Allocated tasks of the week as communicator of the group
 - Created weekly meeting notes for the fourth week
 - Created a commit template for more readable commits and informed my teammates about the template and how to use it. 
@@ -53,7 +53,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Did resolved the conflicts about packages that we use in frontend page with Emre Demir. We resolved the conflicts and rewrote the code accordingly and push the changes to master branch. Related commit can be found [here](https://github.com/bounswe/2021SpringGroup8/commit/85530d1e834911b48617edc7dd4e9d5f433938f7)
 - Did review the mobile improvements and implementations for login and sign up page. Gave my feedback about improvements and questions in a related [issue](https://github.com/bounswe/2021SpringGroup8/issues/96)
 
-#### Week 5 
+#### Week 5 [09.11.2021 - 16.11.2021]
 - Allocated tasks of the week as communicator of the group
 - Created weekly meeting notes for the sixth meeting
 - Gave my feedback for the backend code after i did check it out and saw omitted features that needs implementation. Related issue [here](https://github.com/bounswe/2021SpringGroup8/issues/104)
@@ -68,19 +68,19 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Did review the backend code and found out collision of markdown files with the same names in non-case sensitive OS. So I did change the the names appropriately. Related [commit1](https://github.com/bounswe/2021SpringGroup8/commit/59403bd683e4578641e5c18954a9bb74e1b10f98), [commit2](https://github.com/bounswe/2021SpringGroup8/commit/c1d2361cb01c0e74e025a82c0044b075ed63d11a), [commit3](https://github.com/bounswe/2021SpringGroup8/commit/bd0d90b3283e88e4bcef827aea58aae222ba15cd) here. 
 - I did inform my teammates about the need for discussion related to deployments options and responsibilities. Related [issue](https://github.com/bounswe/2021SpringGroup8/issues/112) can be found here.
 
-#### Week 6 (23.11.21  - 16.11.21)
+#### Week 6 [16.11.2021 - 23.11.2021]
 - Customer Presentation
 - Milestone report's writing with the group members for group report.
 - I did write the individual report for the M1
 
-#### Week 7 (30.11.21 - 23.11.21)
+#### Week 7 (23.11.21 - 30.11.21 )
 - Allocated tasks of the week as communicator of the group
 - Created weekly meeting notes for the eigth meeting. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%238-(23.11.2021))
 - Added the agreed upon team logo for everyone to react easily to Img folder. Related [commit](https://github.com/bounswe/2021SpringGroup8/commit/3e68c04c32826451873c4b61bb1d120ee5a5733e)
 - Completed frontend & Backend integration has been revised. Related issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/128) 
 - Did review and take part in the improvement of sign up page of frontend. Related issue is [here](https://github.com/bounswe/2021SpringGroup8/issues/118) 
 - Made critique of customer presentation with my teammates.  
-#### Week 8 (07.12.21 - 30.11.21)
+#### Week 8 (30.11.21 - 07.12.21)
 - Allocated tasks of the week as communicator of the group
 - Created weekly meeting notes for the ninth meeting. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%239-(30.11.2021))
 - Work on frontend development : 
@@ -92,7 +92,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Informed teammates about improvements on the frontend, and addressed their concerns about past problems that the frontend had. Relevant issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/121)
 - Merged frontend implementations with Emre Demir in a meeting we had. Related pull request can be found [here](https://github.com/bounswe/2021SpringGroup8/pull/137)
 
-#### Week 9 [14.12.2021 - 07.12.2021] 
+#### Week 9 [07.12.2021 - 14.12.2021] 
 - Made a meeting with Mehmet Temizel in which I explained the project's structure, redux, and how react works in our application. Related meeting's notes can be found [here](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-1-(10.12.2021))
 - Muhammed Cavus and I made a meeting about the mobile and frontend applications' design principles and discussed possible improvements. Meeting [notes](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-11-(11.12.2021)) and related issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/149)
 - Updated the welcome page of the application with enhanced navigation bar, main body which includes description about the app and logo of the application along with encouragement to join to user base of the app, and footer for the detailed information to be found by the visitors. Related [commit](https://github.com/bounswe/2021SpringGroup8/commit/4f73dbc12a7508725c6f5ff2dbe5555b3009215e) [issue](https://github.com/bounswe/2021SpringGroup8/issues/147) , and [pull request](https://github.com/bounswe/2021SpringGroup8/pull/159)
@@ -100,7 +100,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Implemented the a button to route from profile to the community page. Its previous implementation had bugs causing button to not work when I initially implement it. In this iteration I have solved the bug and implemented functionality correctly. Related commit can be found [here](https://github.com/bounswe/2021SpringGroup8/commit/2110cd45ac0ddf994120a6c77d89cf8f7347e643).
 - Implemented community creation functionality from profile page. Related commit can be found [here](https://github.com/bounswe/2021SpringGroup8/tree/Frontend/Create-community-profile-page). 
 - I did create meeting notes for 10th meeting. Meeting notes can be found [here](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-10-(07.12.2021))
-#### Week 10 [21.12.2021 - 14.12.2021] 
+#### Week 10 [14.12.2021 - 21.12.2021 ] 
 - Organized M2 milestone group report's writing process by allocating task and creating a google docs for the group. I did lead the meeting we had in 16.12.2021 and allocated tasks to each member of the group.  
 - I wrote individual report for Milestone 2. 
 - I wrote parts of the group report for Milestone 2. 
@@ -110,6 +110,6 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - I did inform my implementation of navigation bar need of which is requested in a issue. The issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/162)
 - I did review implementation data type creation for the posts that the users can send in a community. The issue in which I write my response and includes the commit that I review can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/164)
 - I tested and reviewed the implementation of post creation functionality for frontend. I did write the future improvements and the results of my tests in the issue which asks for the review of the implementation. Mentioned issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/165)
-#### Week 11 [28.12.2021 - 21.12.2021]
+#### Week 11 [21.12.2021 - 28.12.2021]
 -  Has written the meeting notes for [meeting #11](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-11-(21.12.2021)) . 
  
