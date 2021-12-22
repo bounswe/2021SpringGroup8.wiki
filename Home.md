@@ -32,7 +32,7 @@
 - [Meeting #9 (30.11.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%239-(30.11.2021))
 - [Meeting #10 (07.12.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-10-(07.12.2021))
 - [Frontend Meeting #1 (10.12.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-1-(10.12.2021))
-- [Mobile and Frontend Meeting #1 (11.12.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-11-(11.12.2021))
+- [Mobile and Frontend Meeting #1 (11.12.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Mobile-and-Frontend-Meeting-%231-(11.12.2021))
 - [Meeting #11 (21.12.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-11-(21.12.2021))
 ## 📝 352 Meeting Notes
 - [Meeting #1 (27.03.2021)](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-%231-(27.03.2021))
