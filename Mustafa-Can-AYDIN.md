@@ -104,7 +104,12 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Organized M2 milestone group report's writing process by allocating task and creating a google docs for the group. I did lead the meeting we had in 16.12.2021 and allocated tasks to each member of the group.  
 - I wrote individual report for Milestone 2. 
 - I wrote parts of the group report for Milestone 2. 
--
--
--
--
+- I did review the issue regarding the problem of navigation between the pages and informed my teammates about its resolution. Issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/160)
+- I did cleaned the redundant branches of the project in order to make following and understanding them easier. The related issue in which demand for the reduction of unused branches is made can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/166)
+- I did reviewed the code of Emre Demir in which he implemented community page listings. The issue including the commit I was requested to review and my response about my review can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/163)
+- I did inform my implementation of navigation bar need of which is requested in a issue. The issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/162)
+- I did review implementation data type creation for the posts that the users can send in a community. The issue in which I write my response and includes the commit that I review can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/164)
+- I tested and reviewed the implementation of post creation functionality for frontend. I did write the future improvements and the results of my tests in the issue which asks for the review of the implementation. Mentioned issue can be found [here](https://github.com/bounswe/2021SpringGroup8/issues/165)
+#### Week 11 [28.12.2021 - 21.12.2021]
+-  
+ 
