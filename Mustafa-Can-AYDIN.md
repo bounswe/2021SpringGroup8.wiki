@@ -114,6 +114,6 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 -  Has written the meeting notes for [meeting #11](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-11-(21.12.2021)) .
 - Updated the README.md of the application to include logo of the app to make people who visit our application's repository familiar with the app. Commit can be found [here](https://github.com/bounswe/2021SpringGroup8/commit/cb34bb6742cb6b48a7f531e8f1563b2626682f5f) .  
 - I did implement creating community functionality from user's profile page. Its previous implementation had bugs which have been resolved. It now is free of bugs. Related [commit](https://github.com/bounswe/2021SpringGroup8/commit/6e343980d752f60a0649e772fc092b8dd817d825) and [pull request](https://github.com/bounswe/2021SpringGroup8/pull/177).  
- - 
+ - I did implement editing information belonging to user from user's profile page. User can change his.her email and get a new one for instance. Related [commit](https://github.com/bounswe/2021SpringGroup8/commit/7ca669ba13294070a85a3d62c1ce248008965575) , [issue](https://github.com/bounswe/2021SpringGroup8/issues/168), and [pull request](https://github.com/bounswe/2021SpringGroup8/pull/179) . 
 
 
