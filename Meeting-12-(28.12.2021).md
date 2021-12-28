@@ -23,7 +23,7 @@
 
 Week 11's tasks still relevant. One might check meeting 11's notes from [here](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-11-(21.12.2021))
 
-## Additional Tasks in addition to meeting 11 are listed below 
+## Tasks in addition to meeting 11 are listed below 
 #### Frontend 
 - Testing(Emre & Mustafa)
 - Tagging functionality( Emre) 
