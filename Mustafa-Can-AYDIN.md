@@ -116,4 +116,7 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - I did implement creating community functionality from user's profile page. Its previous implementation had bugs which have been resolved. It now is free of bugs. Related [commit](https://github.com/bounswe/2021SpringGroup8/commit/6e343980d752f60a0649e772fc092b8dd817d825) and [pull request](https://github.com/bounswe/2021SpringGroup8/pull/177).  
  - I did implement editing information belonging to user from user's profile page. User can change his.her email and get a new one for instance. Related [commit](https://github.com/bounswe/2021SpringGroup8/commit/7ca669ba13294070a85a3d62c1ce248008965575) , [issue](https://github.com/bounswe/2021SpringGroup8/issues/168), and [pull request](https://github.com/bounswe/2021SpringGroup8/pull/179) . 
 
+#### Week 12 [28.12.2021 - 04.01.2022]
+- Written meeting notes for the meeting 12. One can check meeting notes from [here](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-12-(28.12.2021)) . 
+- 
 
