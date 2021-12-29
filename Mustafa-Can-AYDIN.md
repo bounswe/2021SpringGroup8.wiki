@@ -119,4 +119,5 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 #### Week 12 [28.12.2021 - 04.01.2022]
 - Written meeting notes for the meeting 12. One can check meeting notes from [here](https://github.com/bounswe/2021SpringGroup8/wiki/Meeting-12-(28.12.2021)) . 
 - Reviewed the map functionality implemented by Emre Demir. I found functionality to be working without any bugs. I wrote a comment about my thoughts while merging the [pull request](https://github.com/bounswe/2021SpringGroup8/pull/181) and in this [issue](https://github.com/bounswe/2021SpringGroup8/issues/182).  
+- Reviewed design changes made by Mehmet Temizel related [pull request](https://github.com/bounswe/2021SpringGroup8/pull/185) and [issue](https://github.com/bounswe/2021SpringGroup8/issues/176) are here. 
 
