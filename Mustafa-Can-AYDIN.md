@@ -121,4 +121,5 @@ I am a computer engineer at Boğaziçi University. I have been studying in the a
 - Reviewed the map functionality implemented by Emre Demir. I found functionality to be working without any bugs. I wrote a comment about my thoughts while merging the [pull request](https://github.com/bounswe/2021SpringGroup8/pull/181) and in this [issue](https://github.com/bounswe/2021SpringGroup8/issues/182).  
 - Reviewed design changes made by Mehmet Temizel related [pull request](https://github.com/bounswe/2021SpringGroup8/pull/185) and [issue](https://github.com/bounswe/2021SpringGroup8/issues/176) are here. 
 - Did review the backend pull request since it included improvements that I requested in this [issue](https://github.com/bounswe/2021SpringGroup8/issues/170). Related pull request can be found [here](https://github.com/bounswe/2021SpringGroup8/pull/187)
+- I did review mobile profile page editing implementation by Muhammed Cavus,  related pull request can be found [here](https://github.com/bounswe/2021SpringGroup8/pull/189)
 
