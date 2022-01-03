@@ -119,3 +119,18 @@ Contact me:
 * Mapping functionality is added to post view ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/c1ccd081756610eda2313d8f941090a18779b46b))
 * Mapping functionality is added to post create page ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/ae543aa9d80642dac7c67d411f22870de5884347))
 * Mapping related pull request can be found here ([related pull request](https://github.com/bounswe/2021SpringGroup8/issues/182))
+
+#### Week 14
+
+* Attended group meeting and allocated task between frontend team
+* Dynamic data type creation form is implemented ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/c561aa1c7215a0d1108a7041483a735bf0760df8))
+> *  Fixed bugs and styles for related feature ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/5021d2594d38dc463aecda59bf8f2fea45bec2f3))
+> * Related issue can be found here ([related issue](https://github.com/bounswe/2021SpringGroup8/issues/195)) 
+> * Also related pull request is opened ([related pull request](https://github.com/bounswe/2021SpringGroup8/issues/194))
+* Fixed bugs and styles for mapping functionality and post view ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/41a7eeb33ba54debf1b760743babf87a55457938))
+* Reviewed and merged pull request for dockerization ([related pull request](https://github.com/bounswe/2021SpringGroup8/issues/191))
+* Implement unit tests for new and old features ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/adf35ea9c4cecad1a56606ca2394ff1108c8b84f))
+* Reviewed and merged pull request for community descriptions display ([related pull request](https://github.com/bounswe/2021SpringGroup8/issues/202)
+* Reviewed and merged pull request for subscribed communities and created communities lists ([related pull request](https://github.com/bounswe/2021SpringGroup8/pull/197)
+* Project refactoring is done for better performance and code quality and created a pull request ([related pull request](https://github.com/bounswe/2021SpringGroup8/pull/220)
+* Advanced Post Search is implemented commits can be found inside issue ([related issue](https://github.com/bounswe/2021SpringGroup8/issues/202)
