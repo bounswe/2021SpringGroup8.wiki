@@ -103,3 +103,19 @@ Contact me:
 * Attended customer demo meeting
 * Shared and allocated tasks between my teammates
 * Updated personal wiki page
+
+#### Week 12
+
+* Deployed application to my own server because the original server was not able to build the frontend application due to lack of memory
+* Wrote personal milestone
+* Contributed to group milestone and its management
+* Fixed bugs for the application ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/67d743a0e4fb3261216cd3752f9cb3c97f1ee8aa))
+* Attended group meeting and discuss what should be done
+* New issue is created for better project management ([related issue](https://github.com/bounswe/2021SpringGroup8/issues/166)) 
+
+#### Week 13
+
+* Attended group meeting and allocated task between frontend team
+* Mapping functionality is added to post view ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/c1ccd081756610eda2313d8f941090a18779b46b))
+* Mapping functionality is added to post create page ([related commit](https://github.com/bounswe/2021SpringGroup8/commit/ae543aa9d80642dac7c67d411f22870de5884347))
+* Mapping related pull request can be found here ([related pull request](https://github.com/bounswe/2021SpringGroup8/issues/182))
