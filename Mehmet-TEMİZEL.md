@@ -60,7 +60,7 @@ Hi, I'm Mehmet. I'm a senior computer engineering student at Boğaziçi Universi
 ## Week4
 
 * Attended the meeting.
-* Researched some documents and videos about the implementation of navigation bar.
+* Researched some documents and videos about the implementation of the navigation bar.
 * Looked at some topics about git branches.
 
 ## Week5
@@ -93,3 +93,22 @@ Hi, I'm Mehmet. I'm a senior computer engineering student at Boğaziçi Universi
 * Attended the meeting.
 * Updated my personal wiki page.
 * I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/161) to update my personal wiki page.
+
+## Week11
+
+* Attended the meeting.
+* I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/175) to implement the search feature of our app.
+* I researched how I can add the search feature to our app.
+* I investigated the material UI for adding search features to the communities page and post page. 
+* I look at some icons to use for search.
+* I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/176) for better design -> coherence of navbar background-color.
+* I generated a [pull request](https://github.com/bounswe/2021SpringGroup8/pull/185) for [this issue](https://github.com/bounswe/2021SpringGroup8/issues/176)
+
+
+## Week12
+
+* Attended the meeting.
+* Updated my personal wiki page.
+* I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/201) for better design. -> display description of a community. You can find the related [pull request](https://github.com/bounswe/2021SpringGroup8/pull/202) here.
+* I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/248) to handle a mistake on the post page. You can find the related [pull request](https://github.com/bounswe/2021SpringGroup8/pull/249) here. 
+* I finished the search feature and generated a[pull request](https://github.com/bounswe/2021SpringGroup8/pull/205). You can find the [related issue](https://github.com/bounswe/2021SpringGroup8/issues/175) 
