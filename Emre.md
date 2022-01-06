@@ -134,3 +134,9 @@ Contact me:
 * Reviewed and merged pull request for subscribed communities and created communities lists ([related pull request](https://github.com/bounswe/2021SpringGroup8/pull/197))
 * Project refactoring is done for better performance and code quality and created a pull request ([related pull request](https://github.com/bounswe/2021SpringGroup8/pull/220))
 * Advanced Post Search is implemented commits can be found inside issue ([related issue](https://github.com/bounswe/2021SpringGroup8/issues/202))
+* Community search implementation is reviewed  and merged with my implementations([related pull request](https://github.com/bounswe/2021SpringGroup8/pull/205)(commits can be seen in the pull request)) 
+* Attended meetings and constantly allocated tasks between teammates and checked the improvements
+* Fixed bugs they have created
+* Revert merged pull request due to bags and lack of tests ([related pull request](https://github.com/bounswe/2021SpringGroup8/pull/204))
+* Organized a scenario and customer demo preparation meeting
+ 
