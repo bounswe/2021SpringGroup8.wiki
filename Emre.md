@@ -139,4 +139,5 @@ Contact me:
 * Fixed bugs they have created
 * Revert merged pull request due to bags and lack of tests ([related pull request](https://github.com/bounswe/2021SpringGroup8/pull/204))
 * Organized a scenario and customer demo preparation meeting
+* Attended customer demo meeting with Furkan nane, Muhammet Çavuş so we tested all frontend, backend and mobile teams and talked on possible scenarios and database dumps
  
