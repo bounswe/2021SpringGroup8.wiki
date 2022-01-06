@@ -100,7 +100,7 @@ Hi, I'm Mehmet. I'm a senior computer engineering student at Boğaziçi Universi
 * I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/175) to implement the search feature of our app.
 * I researched how I can add the search feature to our app.
 * I investigated the material UI for adding search features to the communities page and post page. 
-* I look at some icons to use for search.
+* I looked at some icons to use for search.
 * I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/176) for better design -> coherence of navbar background-color.
 * I generated a [pull request](https://github.com/bounswe/2021SpringGroup8/pull/185) for [this issue](https://github.com/bounswe/2021SpringGroup8/issues/176)
 
@@ -111,4 +111,8 @@ Hi, I'm Mehmet. I'm a senior computer engineering student at Boğaziçi Universi
 * Updated my personal wiki page.
 * I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/201) for better design. -> display description of a community. You can find the related [pull request](https://github.com/bounswe/2021SpringGroup8/pull/202) here.
 * I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/248) to handle a mistake on the post page. You can find the related [pull request](https://github.com/bounswe/2021SpringGroup8/pull/249) here. 
-* I finished the search feature and generated a[pull request](https://github.com/bounswe/2021SpringGroup8/pull/205). You can find the [related issue](https://github.com/bounswe/2021SpringGroup8/issues/175) 
+* I finished the search feature and generated a [pull request](https://github.com/bounswe/2021SpringGroup8/pull/205). You can find the [related issue](https://github.com/bounswe/2021SpringGroup8/issues/175) here. 
+* I superficially reviewed a [pull request](https://github.com/bounswe/2021SpringGroup8/issues/192).
+* I reviewed a [pull request](https://github.com/bounswe/2021SpringGroup8/pull/235) and gave feedback for better implementation.
+* I reviewed a [pull request](https://github.com/bounswe/2021SpringGroup8/pull/220) and commented about it.
+* I reviewed a [pull request](https://github.com/bounswe/2021SpringGroup8/pull/212) and merge it to master.
