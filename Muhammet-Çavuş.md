@@ -354,6 +354,14 @@ new community in that page with dialog screen. Details are in that [issue](https
 
 ***
 
+> Task : My teammate was facing some bugs in Maps Page. I helped him to fix it by debugging and re-design the code. Details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/222) and in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/60ebf85823816fb289b6a460fbf146b088623e96) .
+
+> Duration : 2 hour
+
+> Type of work : Bug, Feature, Mobile
+
+***
+
 > Task : There were unnecessary bottom panel in Inside Post page. And I removed it. Details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/244) and in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/ffa9cca9f494d496ef70379ad4bc83c58d6cdf7e)
 
 > Duration : 0.5 hours
@@ -371,13 +379,6 @@ new community in that page with dialog screen. Details are in that [issue](https
 ***
 
 
-> Task : My teammate was facing some bugs in Maps Page. I helped him to fix his code. Details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/222) and in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/60ebf85823816fb289b6a460fbf146b088623e96) .
-
-> Duration : 0.5 hours
-
-> Type of work : Bug, Feature, Mobile
-
-***
 
 
 
