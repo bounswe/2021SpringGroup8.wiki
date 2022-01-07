@@ -97,12 +97,12 @@ Hi, I'm Mehmet. I'm a senior computer engineering student at Boğaziçi Universi
 ## Week11
 
 * Attended the meeting.
-* I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/175) to implement the search feature of our app.
+* I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/175) to implement the search feature of our app. You can find the [first meaningful commit](https://github.com/bounswe/2021SpringGroup8/commit/26bcd4bcf53f13a6b79993b3d9a3f2dc461bfa83) about it.
 * I researched how I can add the search feature to our app.
 * I investigated the material UI for adding search features to the communities page and post page. 
 * I looked at some icons to use for search.
-* I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/176) for better design -> coherence of navbar background-color.
-* I generated a [pull request](https://github.com/bounswe/2021SpringGroup8/pull/185) for [this issue](https://github.com/bounswe/2021SpringGroup8/issues/176)
+* I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/176) for better design -> coherence of navbar background-color. You can find [the commit](https://github.com/bounswe/2021SpringGroup8/commit/97a699a7f3e91be01f0e2ef8b581b9ca41102c2c) about it.
+* I generated a [pull request](https://github.com/bounswe/2021SpringGroup8/pull/185) for [this issue](https://github.com/bounswe/2021SpringGroup8/issues/176).
 
 
 ## Week12
@@ -110,9 +110,12 @@ Hi, I'm Mehmet. I'm a senior computer engineering student at Boğaziçi Universi
 * Attended the meeting.
 * Updated my personal wiki page.
 * I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/201) for better design. -> display description of a community. You can find the related [pull request](https://github.com/bounswe/2021SpringGroup8/pull/202) here.
-* I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/248) to handle a mistake on the post page. You can find the related [pull request](https://github.com/bounswe/2021SpringGroup8/pull/249) here. 
-* I finished the search feature and generated a [pull request](https://github.com/bounswe/2021SpringGroup8/pull/205). You can find the [related issue](https://github.com/bounswe/2021SpringGroup8/issues/175) here. 
+* I generated an [issue](https://github.com/bounswe/2021SpringGroup8/issues/248) to handle a mistake on the post page. You can find the related [pull request](https://github.com/bounswe/2021SpringGroup8/pull/249) and [commit](https://github.com/bounswe/2021SpringGroup8/commit/79e3c2ffe3f920175541e349e70367fda2e477a7) here. 
+* I checked and merged a [pull request](https://github.com/bounswe/2021SpringGroup8/commit/ca2aabbc48816946a890a092c70e708a24ebc715) to master.
+* I handled basic search feature for post page, and you can find the [related commit](https://github.com/bounswe/2021SpringGroup8/commit/a72ea466d7f4663b933e6009d46fd39b8a1f27ba) here.
+* I finished the search feature and generated a [pull request](https://github.com/bounswe/2021SpringGroup8/pull/205). You can find the [related issue](https://github.com/bounswe/2021SpringGroup8/issues/175) and [commit](https://github.com/bounswe/2021SpringGroup8/commit/431a8c60990961fd34e739511ecd69eddebd82a3) here. 
 * I superficially reviewed a [pull request](https://github.com/bounswe/2021SpringGroup8/issues/192).
 * I reviewed a [pull request](https://github.com/bounswe/2021SpringGroup8/pull/235) and gave feedback for better implementation.
 * I reviewed a [pull request](https://github.com/bounswe/2021SpringGroup8/pull/220) and commented about it.
 * I reviewed a [pull request](https://github.com/bounswe/2021SpringGroup8/pull/212) and merge it to master.
+* I tried to write an [unit test](https://github.com/bounswe/2021SpringGroup8/blob/Frontend/Search-feature/frontend/src/public-content/Components/__tests__/UnitTestForCommunitiesPage.test.js) for communities page.
