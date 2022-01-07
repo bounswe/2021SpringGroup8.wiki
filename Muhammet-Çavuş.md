@@ -253,6 +253,125 @@ new community in that page with dialog screen. Details are in that [issue](https
 
 
 
+## Week 10
+
+***
+> Task : Attended the lab
+
+> Duration : 2 hours
+
+> Type of work : Communication 
+***
+
+> Task : Set a discord meeting with Akif Faruk to solve backend server crashing problem. Details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/167) 
+
+> Duration : 1 hour
+
+> Type of work : Bug, meeting
+***
+> Task : UI for Edit Profile Page in mobile is preapared but not connected to backend server.  
+
+> Duration : 2 hour
+
+> Type of work : Feature, mobile
+***
+
+## Week 11
+
+***
+> Task : Attended the lab
+
+> Duration : 2 hours
+
+> Type of work : Communication 
+***
+
+> Task : Edit Profile Page is completed in mobile and connected to server. Further details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/186) and in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/bb86e881e28b697b4dad54b56857b09295aa9ee9)
+
+> Duration : 2 hour
+
+> Type of work : Feature, Mobile
+***
+
+## Week 12
+
+***
+
+> Task : Advanced Filtering for mobile app is implemented. Further details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/196) and in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/00a8deff47824f037818edcbdc8ba445f69259fb)
+
+> Duration : 8 hours
+
+> Type of work : Feature, Mobile
+***
+
+> Task : Set a discord meeting with Selahattin to resolve conflicts for my [pull request](https://github.com/bounswe/2021SpringGroup8/pull/210) since he was last person that merged his branch to master. Details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/209)
+
+> Duration : 0.5 hour
+
+> Type of work : Bug, Mobile, Meeting
+***
+
+> Task : Search of Communities for mobile app is implemented. Further details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/211), in that [commit](https://github.com/bounswe/2021SpringGroup8/pull/212/commits/996ac9448e5604ad11c22648c42ed48b1e7ad321) and in that [pull request](https://github.com/bounswe/2021SpringGroup8/pull/212)
+
+> Duration : 3 hours
+
+> Type of work : Feature, Mobile
+
+***
+
+> Task : I re-designed the search bar for communities. It was inefficient and terrible. Details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/217) and in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/e2619ffa1e1ccc2508b2b09e8c86f053a650c87e)
+
+> Duration : 0.5 hour
+
+> Type of work : Fearure, Design, Mobile
+
+
+***
+
+> Task : I found a bug in my teammate's code and corrected it. Details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/223) and in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/39f8a024a7cd5857216f0aff791d1366c0eab46b)
+
+> Duration : 2 hours
+
+> Type of work : Bug, Feature, Mobile
+
+***
+
+> Task : I have found a bug in my own code(Filtering Post functionality) and fixed it. Details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/226) and in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/a4af9197d65c31543508c5de7072a65f956fc98e)
+
+> Duration : 2 hours
+
+> Type of work : Bug, Feature, Mobile
+
+***
+
+
+
+> Task : I wrote automated ui test for mobile that tries to go different pages of app automatically. Details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/232) and in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/ffa9cca9f494d496ef70379ad4bc83c58d6cdf7e)
+
+> Duration : 5 hours
+
+> Type of work : Testing, Mobile
+
+***
+
+> Task : There were unnecessary bottom panel in Inside Post page. And I removed it. Details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/244) and in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/ffa9cca9f494d496ef70379ad4bc83c58d6cdf7e)
+
+> Duration : 0.5 hours
+
+> Type of work : Bug, Feature, Mobile
+
+***
+
+> Task : There were unnecessary Toast alert messages nearly in all pages. They were used for debugging but no more neccesary. I purged all of them and we finalized the mobile application. Details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/245), in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/ffa9cca9f494d496ef70379ad4bc83c58d6cdf7e) and in that [pull request](https://github.com/bounswe/2021SpringGroup8/pull/246)
+
+> Duration : 0.5 hours
+
+> Type of work : Bug, Feature, Mobile
+
+***
+
+
+
 
 # TIME TRACKING FOR 352
 ## Week 1
