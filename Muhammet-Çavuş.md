@@ -336,6 +336,14 @@ new community in that page with dialog screen. Details are in that [issue](https
 
 ***
 
+> Task : Create Post functionality was missing. A finalized it. Details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/224) and in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/197e9bd72e884b2b54a694822d3fe9140f88148a)
+
+> Duration : 2 hours
+
+> Type of work : Bug, Feature, Mobile
+
+***
+
 > Task : I have found a bug in my own code(Filtering Post functionality) and fixed it. Details are in that [issue](https://github.com/bounswe/2021SpringGroup8/issues/226) and in that [commit](https://github.com/bounswe/2021SpringGroup8/commit/a4af9197d65c31543508c5de7072a65f956fc98e)
 
 > Duration : 2 hours
