@@ -80,6 +80,21 @@ I am a computer engineer from CmpE 451 course at Boğaziçi University. I have b
 - Updated update profile endpoint.
 - Prepared most of the backend side paragraphs in milestone 2.
 
+## Week Milestone 2 - Milestone 3
+- I have implemented features, fixed lots of bugs, documented endpoints and wrote unit tests. 
+- I fixed a bug occurring when existing usertokens should be deleted from server. 
+- I implemented community search endpoint.
+- Also, I implemented advanced post search where a user can specify in which fields he or she wants to do search 
+- I fixed a bug in boolean data type, it seemed that everything is perceived as true value.
+- I documented two endpoints search community and search post, also documented 9 filters that our backend supports. Those 9 filters can also work with several types. For example, greater filter can both work with numbers and strings (alphabetical order). 
+- I wrote 7 unit tests for backend.
+- I fixed a typo in the response of an endpoint.
+- As requested, a user now automatically subscribes the community he or she created. 
+- I created the piano community and posts for the customer meeting. 
+- I also helped mobile and frontend teams in integration with backend. 
+- I created dump files of database for milestone 3. 
+- Also, created some posts in the app to reach out to 100 posts are requested in milestone 3. 
+
 
 # Time Tracking for 352
 ## Week 1
