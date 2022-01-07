@@ -1,5 +1,12 @@
 # Welcome to Group 8 of CmpE 451.02 2021 Spring
 
+## Project Description
+FaceSpace, is a Purposeful Online Community (POC) platform. 
+
+It helps you connect with people. 
+We aimed FaceSpace to bring you closer to people and things that you are interested in. Here, you can inspire people by creating communities 
+or may find new areas to be interested. All you need to do is, register today,create your own community, send a post or join others and make life more fun.
+
 ## Team Members
 
 #### Frontend 
