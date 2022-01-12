@@ -68,16 +68,15 @@ In a Community Page, users can subscribe to that community, see all posts in tha
 - To create a Data Type, the user must click the CREATE DATATYPE button. After the user clicks that, a new page opens. In that page users can create DataType by adding variables(fields) and their types. Users can add as many fields as they want in 5 categories, which are str, int, bool, location and dateTime. After adding fields, users either can reset the fields by clicking the reset button or can click a green plus button which will add the DataType to the current community. If the user clicks the red X button, no actions will be performed and the user will be directed back to the community page.
 - To create a post in that community, the user must first select a DataType from the spinner which is in the top-right part of the page. After selecting a DataType there, the user can see fields of that Datatype if he clicks the SHOW FIELDS button, and the user can create a post in that datatype. User has to click the create post button on the bottomPanel of the page. User will be directed to a new page, where he/she can create a post. To do that the user must fill all the values for all fields in that PostType. After that user can reset the fields or upload that post to the community by clicking the green plus button. Or abort the page by clicking the red X button.
 - To perform Advanced Search inside posts of a community, the user must click the Search button on the bottom part of the Community page. After clicking the button, the user will be directed to the search page. In that page user must;
- * Choose Data Type. That will filter Posts which have selected DataType.
-* Choose a Field. There will be available fields of selected Data Type. Users must select one to search posts according to that filter.
-* Choose Filter Type. Users must select one comparison type to filter posts. Such as “search text” or “greater than” vs. .
-* Enter Filter Query. Users must enter a value to filter posts. For example if “search text” is selected as Filter Type, the posts that have entered query inside of that selected field will be returned. Or if “greater than” is selected as Filter Type, the posts whose selected field is greater than the entered value will be returned.
-After that users can add that Filter. And users can add as many filters as they want.
-After the user adds all Filters, he/she can click the search button, he/she will  see filtered posts.
+     * Choose Data Type. That will filter Posts which have selected DataType.
+     * Choose a Field. There will be available fields of selected Data Type. Users must select one to search posts according to that filter.
+     * Choose Filter Type. Users must select one comparison type to filter posts. Such as “search text” or “greater than” vs. .
+     * Enter Filter Query. Users must enter a value to filter posts. For example if “search text” is selected as Filter Type, the posts that have entered query inside of that selected field will be returned. Or if “greater than” is selected as Filter Type, the posts whose selected field is greater than the entered value will be returned. After that users can add that Filter. And users can add as many filters as they want. 
+     * After the user adds all Filters, he/she can click the search button, he/she will  see filtered posts.
 
-To see a specific post, users must click the View Post button. That button will direct the user to the Post Page.
+- To see a specific post, users must click the View Post button. That button will direct the user to the Post Page.
 
-Post Page
+## Post Page
 In the Post Page, the user can see all information about the post. He can click the map button if the post has a location field. That button will show a Maps Page which will be centered in post location.
 
 
