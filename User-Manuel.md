@@ -1,4 +1,4 @@
-#FRONTEND
+# FRONTEND
 ## Welcome Page
 
 Application directly starts with welcome page. On the top bar users can see communities, sign up and login buttons. Users can navigate thorugh application using top bar.
